@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corridas Já — carro, moto e entregas em Natal/RN</title>
+<meta name="description" content="Corridas Já: peça carro, moto e entregas em Natal/RN com Gemini, mapa grande, Waze dentro do app, satélite e Pix. Baixe o APK Android.">
+<style>
+:root{--orange:#E65100;--navy:#10243E;--bg:#FFF7ED;--card:#fff;--muted:#5B6B82}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--navy)}
+header{background:linear-gradient(135deg,var(--navy),#1D4E89);color:#fff;padding:56px 20px 44px;text-align:center}
+h1{font-size:2.6rem;margin:0 0 8px}h1 span{color:#FFB74D}.tag{font-size:1.15rem;opacity:.92;max-width:640px;margin:0 auto 26px;line-height:1.5}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:900;font-size:1.15rem;padding:16px 34px;border-radius:99px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.btn:active{transform:scale(.97)}.ver{margin-top:14px;opacity:.85;font-size:.95rem}
+.langs{margin-top:22px}.langs button{border:2px solid rgba(255,255,255,.5);background:transparent;color:#fff;border-radius:99px;padding:8px 16px;font-weight:800;cursor:pointer;margin:0 4px}
+.langs button[aria-pressed="true"]{background:#fff;color:var(--navy)}
+main{max-width:960px;margin:0 auto;padding:34px 18px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border-radius:20px;padding:22px;box-shadow:0 4px 18px rgba(16,36,62,.08)}
+.card h3{margin:0 0 8px;font-size:1.15rem}.card p{margin:0;color:var(--muted);line-height:1.55}
+h2{text-align:center;margin:38px 0 18px}
+.steps{max-width:640px;margin:0 auto;color:var(--muted);line-height:1.7;font-size:1.05rem}
+footer{text-align:center;color:var(--muted);padding:36px 18px 48px;line-height:1.6}
+</style>
+</head>
+<body>
+<header>
+  <h1>🏍️ Corridas <span>Já</span></h1>
+  <p class="tag" data-i18n="tag">Carro, moto e entregas em Natal/RN — peça do seu jeito, com Gemini, mapa grande, Waze dentro do app e Pix sem travar o pedido.</p>
+  <!-- O botão abaixo aponta para o APK mais novo; o endereço é atualizado a cada build. -->
+  <a class="btn" id="downloadBtn" href="https://muse.ai/files/1539193309274375/1218766050809540/9661l7qzqezik8p59p2dq74m/corridas-ja-3.6.6-oficial.apk" data-i18n="download">⬇️ Baixar o app (Android)</a>
+  <p class="ver" data-i18n="ver">Versão 3.6.6 oficial · build 68 · instala por cima das versões anteriores</p>
+  <div class="langs" role="group" aria-label="Idioma / Language / Idioma">
+    <button type="button" data-lang="pt" aria-pressed="true">🇧🇷 Português</button>
+    <button type="button" data-lang="en" aria-pressed="false">🇺🇸 English</button>
+    <button type="button" data-lang="es" aria-pressed="false">🇪🇸 Español</button>
+  </div>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><h3>✨ Gemini</h3><p data-i18n="f1">Descreva o lugar do seu jeito — “hospital no alecrim”, um CEP, as iniciais MM — e o Gemini acha e preenche embarque/destino.</p></div>
+    <div class="card"><h3>🚙 Waze + 🛰️ satélite</h3><p data-i18n="f2">Mapa bem grande com Waze dentro do app (sem sair da tela), foto de satélite, Street View e busca de rua ligada ao Gemini.</p></div>
+    <div class="card"><h3>💠 Pix do seu jeito</h3><p data-i18n="f3">Pix pré-pago é só uma opção: pague na entrega, em dinheiro com troco, cartão na maquininha ou carteira Pix com QR Code.</p></div>
+    <div class="card"><h3>🎨 Temas</h3><p data-i18n="f4">Material 1, Material You, Material 3, Material 3 Expressive, HyperOS e One UI 6 — claro, escuro ou seguindo o celular.</p></div>
+    <div class="card"><h3>📴 Funciona offline</h3><p data-i18n="f5">Base com 1.600+ lugares do RN e atlas offline de Natal para achar endereços mesmo sem internet.</p></div>
+    <div class="card"><h3>🔄 Atualiza sozinho</h3><p data-i18n="f6">O app avisa quando sai versão nova e baixa a atualização por dentro — sem caçar arquivo.</p></div>
+  </div>
+  <h2 data-i18n="how">Como instalar</h2>
+  <ol class="steps">
+    <li data-i18n="s1">Toque em “Baixar o app” aqui em cima.</li>
+    <li data-i18n="s2">Abra o arquivo baixado e toque em Instalar (o Android pode pedir para permitir a instalação — é normal fora da loja).</li>
+    <li data-i18n="s3">Crie sua conta de cliente ou motoboy e peça sua primeira corrida!</li>
+  </ol>
+</main>
+<footer>
+  <p data-i18n="foot">Corridas Já · Natal/RN · Português · English · Español</p>
+</footer>
+<script>
+var I18N={
+ en:{tag:"Car, motorcycle and deliveries in Natal/RN, Brazil — order your way, with Gemini, a big map, Waze inside the app and Pix that never blocks your order.",download:"⬇️ Download the app (Android)",ver:"Version 3.6.6 official · build 68 · installs over previous versions",f1:"Describe the place your way — “hospital in Alecrim”, a ZIP code, initials like MM — and Gemini finds it and fills pickup/destination.",f2:"A big map with Waze inside the app (no leaving the screen), satellite photo, Street View and street search connected to Gemini.",f3:"Prepaid Pix is just one option: pay on delivery, cash with change, card on the driver's machine or Pix wallet with QR code.",f4:"Material 1, Material You, Material 3, Material 3 Expressive, HyperOS and One UI 6 — light, dark or following your phone.",f5:"A base with 1,600+ places in RN and an offline atlas of Natal to find addresses even without internet.",f6:"The app tells you when a new version is out and downloads the update from inside — no hunting for files.",how:"How to install",s1:"Tap “Download the app” above.",s2:"Open the downloaded file and tap Install (Android may ask to allow the install — normal outside the store).",s3:"Create your customer or courier account and request your first ride!",foot:"Corridas Já · Natal/RN, Brazil · Português · English · Español"},
+ es:{tag:"Auto, moto y entregas en Natal/RN, Brasil — pide a tu manera, con Gemini, mapa grande, Waze dentro de la app y Pix sin bloquear tu pedido.",download:"⬇️ Descargar la app (Android)",ver:"Versión 3.6.6 oficial · build 68 · se instala sobre las versiones anteriores",f1:"Describe el lugar a tu manera — “hospital en Alecrim”, un código postal, iniciales como MM — y Gemini lo encuentra y completa recogida/destino.",f2:"Mapa bien grande con Waze dentro de la app (sin salir de la pantalla), foto satelital, Street View y búsqueda de calles conectada a Gemini.",f3:"Pix anticipado es solo una opción: paga al entregar, efectivo con cambio, tarjeta en la maquinita o billetera Pix con QR.",f4:"Material 1, Material You, Material 3, Material 3 Expressive, HyperOS y One UI 6 — claro, oscuro o siguiendo tu teléfono.",f5:"Base con más de 1.600 lugares de RN y atlas offline de Natal para encontrar direcciones sin internet.",f6:"La app avisa cuando sale una versión nueva y descarga la actualización por dentro — sin buscar archivos.",how:"Cómo instalar",s1:"Toca “Descargar la app” arriba.",s2:"Abre el archivo descargado y toca Instalar (Android puede pedir permiso — es normal fuera de la tienda).",s3:"Crea tu cuenta de cliente o repartidor y pide tu primer viaje.",foot:"Corridas Já · Natal/RN, Brasil · Português · English · Español"}
+};
+var PT={};
+document.querySelectorAll("[data-i18n]").forEach(function(el){PT[el.dataset.i18n]=el.textContent;});
+document.querySelectorAll("[data-lang]").forEach(function(b){
+  b.addEventListener("click",function(){
+    var lang=b.dataset.lang, dict=lang==="pt"?PT:(I18N[lang]||PT);
+    document.querySelectorAll("[data-i18n]").forEach(function(el){if(dict[el.dataset.i18n])el.textContent=dict[el.dataset.i18n];});
+    document.querySelectorAll("[data-lang]").forEach(function(x){x.setAttribute("aria-pressed",String(x===b));});
+    document.documentElement.lang=lang==="pt"?"pt-BR":lang;
+  });
+});
+</script>
+</body>
+</html>
