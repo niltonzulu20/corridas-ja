@@ -1,0 +1,6 @@
+{
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-2.1/leitor-url.apk",
+  "notes": "Leitor URL 2.1: 🔄 atualização automática (verifica ao abrir e quando a internet volta, com botão Verificar agora e interruptor liga/desliga), verificador de bugs reforçado sem apagar cadastros, sessão e URLs recentes, e cache zerado no automático."
+}
