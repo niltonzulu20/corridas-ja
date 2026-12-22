@@ -1,6 +1,1 @@
-{
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-2.1/leitor-url.apk",
-  "notes": "Leitor URL 2.1: 🔄 atualização automática (verifica ao abrir e quando a internet volta, com botão Verificar agora e interruptor liga/desliga), verificador de bugs reforçado sem apagar cadastros, sessão e URLs recentes, e cache zerado no automático."
-}
+{"versionCode": 14, "versionName": "2.3", "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-2.3/leitor-url.apk", "notes": "Leitor URL 2.3: Admin com e-mail do dono + senha pedida TODA vez que entrar como admin: sessão só na memória (fechar o painel/app ou recarregar pede de novo). Enquanto não personalizar neste aparelho, vale a senha padrão definida pelo usuário (guardada só como hash no APK, sem texto puro), com aviso para trocar no painel em Trocar senha do admin; depois de personalizar, a padrão não entra mais (sem bypass) e a nova não pode ser igual à padrão. Trocar senha no painel continua (atual + nova mínimo 6 + confirmar, só hash+salt neste celular, sem recuperação por servidor). Botão Fechar painel admin trava e pede senha ao voltar. Mantém abrir URL, cache zerado automático, atualização automática, cadastro e bloquear/desbloquear."}
