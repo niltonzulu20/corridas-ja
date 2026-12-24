@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.1/nilton-wifi.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.1/nilton-wifi-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.1/nilton-wifi-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.1/nilton-wifi-linux.tar.gz",
-  "notes": "📶 WIFI 2026/27 (PAGO) 1.1: logo novo verde/azul com casa e roteador no ícone do aparelho e dentro do app; painel de clientes WiFi — cadastrar cliente com WhatsApp, login e senha gerados, planos com preço e dias, bloquear/desbloquear, online/offline, vencimento e renovação, QR Pix para cobrar o plano, exportar lista (texto/CSV/MikroTik/JSON) e guia do portal cativo. Honesto: o app é o painel; precisa de internet contratada (fibra/rádio/satélite) + roteador com hotspot/portal cativo ou PC servidor para liberar/bloquear de verdade. Admin só telefone 84921591003 + código WhatsApp. ☰ Mais do lado esquerdo, abaixo do logo, com 🔄 Atualização automática e 🐞 Verificador de bugs. 📜 Termos só por último na Mais. Android + Windows + Linux."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.2/nilton-wifi.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.2/nilton-wifi-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.2/nilton-wifi-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.2/nilton-wifi-linux.tar.gz",
+  "notes": "📶 WIFI 2026/27 (PAGO) 1.2: guia completo dentro do app, do início ao fim — o que comprar (roteador TP-Link/Intelbras, cabo e internet), contratar 200/500 Mega ou link dedicado, caixinha de fibra na porta WAN azul, configurar em 192.168.0.1 com aviso para trocar admin/admin, rede WI-FI com senha forte WPA2/WPA3, sinal forte no meio da casa em lugar alto e vender para vizinhos com MikroTik/HotSpot, login e senha para cada cliente, Pix e aviso honesto da Anatel (SCM). Checklist de 20 itens com progresso salvo neste aparelho. Painel de clientes, planos, bloquear/desbloquear, online/offline, QR Pix e exportar lista. Admin só telefone 84921591003 + código WhatsApp. ☰ Mais esquerda abaixo do logo com atualização automática + verificador. Termos só por último. Android + Windows + Linux."
 }
