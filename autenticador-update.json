@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.2/nilton-autenticador.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.2/nilton-autenticador-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.2/nilton-autenticador-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.2/nilton-autenticador-linux.tar.gz",
-  "notes": "🔐 NILTON Autenticador 1.2: tema azul escuro no topo e nos botões. Código gigante de 6 números que muda a cada 30 segundos em todas as contas, contagem de 30s, QR Code otpauth ou segredo manual, copiar com um toque, editar/excluir conta, backup criptografado com senha. Admin só telefone 84921591003 + código WhatsApp. ☰ Mais no canto superior esquerdo, 📜 Termos só por último, bloqueador de anúncios ligado, Pix ajuda. Android + Windows 10/11 + Linux (Windows zip pelo Edge, não .exe)."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.3/nilton-autenticador.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.3/nilton-autenticador-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.3/nilton-autenticador-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.3/nilton-autenticador-linux.tar.gz",
+  "notes": "🔐 NILTON Autenticador 1.3: logo novo NILTON Autenticador (cadeado dourado em azul escuro) no ícone do aparelho e dentro do app. Código gigante de 6 números que muda a cada 30 segundos, QR Code otpauth ou segredo manual, copiar com um toque, editar/excluir conta, backup criptografado com senha. Admin só telefone 84921591003 + código WhatsApp. ☰ Mais no canto superior esquerdo, 📜 Termos só por último, bloqueador de anúncios ligado, Pix ajuda. Android + Windows 10/11 + Linux (Windows zip pelo Edge, não .exe)."
 }
