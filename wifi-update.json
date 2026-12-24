@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.2/nilton-wifi.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.2/nilton-wifi-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.2/nilton-wifi-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.2/nilton-wifi-linux.tar.gz",
-  "notes": "📶 WIFI 2026/27 (PAGO) 1.2: guia completo dentro do app, do início ao fim — o que comprar (roteador TP-Link/Intelbras, cabo e internet), contratar 200/500 Mega ou link dedicado, caixinha de fibra na porta WAN azul, configurar em 192.168.0.1 com aviso para trocar admin/admin, rede WI-FI com senha forte WPA2/WPA3, sinal forte no meio da casa em lugar alto e vender para vizinhos com MikroTik/HotSpot, login e senha para cada cliente, Pix e aviso honesto da Anatel (SCM). Checklist de 20 itens com progresso salvo neste aparelho. Painel de clientes, planos, bloquear/desbloquear, online/offline, QR Pix e exportar lista. Admin só telefone 84921591003 + código WhatsApp. ☰ Mais esquerda abaixo do logo com atualização automática + verificador. Termos só por último. Android + Windows + Linux."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.3/nilton-wifi.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.3/nilton-wifi-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.3/nilton-wifi-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.3/nilton-wifi-linux.tar.gz",
+  "notes": "📶 WIFI 2026/27 (PAGO) 1.3: 👤 Login do cliente dentro da aba ☰ Mais — login e senha cadastrados pelo administrador, mostra valor manual, dias, vencimento e dias restantes, aviso de bloqueado/vencido, QR Pix com o valor do cliente + chave/copia-e-cola para renovar, botão para enviar comprovante ao administrador e 🚪 Sair só manual (continua logado ao fechar/reabrir). Sem planos: valor e dias são manuais em cada cliente. Mantém painel de clientes, bloquear/desbloquear, online/offline, guia completo, exportar lista, admin só telefone 84921591003 + código WhatsApp, ☰ Mais esquerda abaixo do logo com atualização automática + verificador e Termos só por último. Android + Windows + Linux."
 }
