@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.5/nilton-autenticador.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.5/nilton-autenticador-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.5/nilton-autenticador-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.5/nilton-autenticador-linux.tar.gz",
-  "notes": "🔐 NILTON Autenticador 1.5: ☰ Mais do lado esquerdo, abaixo do logo, gaveta abre da esquerda, com 🔄 Atualização automática e 🐞 Verificador de bugs visíveis na Mais. Logo verde-limão ao redor do cadeado e no nome NILTON AUTENTICADOR. Código de 6 números a cada 30 segundos, QR otpauth/manual, copiar, backup criptografado. Admin só telefone 84921591003 + código WhatsApp. 📜 Termos só por último na Mais. Android + Windows + Linux."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.6/nilton-autenticador.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.6/nilton-autenticador-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.6/nilton-autenticador-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.6/nilton-autenticador-linux.tar.gz",
+  "notes": "🔐 NILTON Autenticador 1.6: reconhece o serviço automático pelo QR (issuer/rótulo), e-mail ou domínio — preenche Nome do serviço sozinho com selo de cor e iniciais (Gmail, Instagram, Facebook, WhatsApp, Nubank e outros), sempre editável. Código de 6 números a cada 30 segundos, QR otpauth/manual, copiar, backup criptografado. ☰ Mais do lado esquerdo, abaixo do logo, com 🔄 Atualização automática e 🐞 Verificador de bugs. Admin só telefone 84921591003 + código WhatsApp. 📜 Termos só por último na Mais. Android + Windows + Linux."
 }
