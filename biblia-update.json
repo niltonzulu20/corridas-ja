@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.1/nilton-biblia-catolica.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.1/nilton-biblia-catolica-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.1/nilton-biblia-catolica-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.1/nilton-biblia-catolica-linux.tar.gz",
-  "notes": "📖 Bíblia Sagrada 1.1: nome novo, ☰ Mais no canto superior direito com 🌐 Idiomas de A a Z (English Douay-Rheims 1899 domínio público e Português Matos Soares 1956; Español ainda indisponível), deslize o dedo ◀ ▶ no leitor para trocar de capítulo, atualização baixa sozinha ao abrir (Android pede confirmar), 73 livros católicos offline, busca, favoritos ⭐ e letra até 25. 🔄 Atualização automática e 🐞 Verificador de bugs na Mais. Admin só telefone 84921591003 + código WhatsApp. 📜 Termos só por último na Mais. Android + Windows + Linux."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.2/nilton-biblia-catolica.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.2/nilton-biblia-catolica-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.2/nilton-biblia-catolica-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.2/nilton-biblia-catolica-linux.tar.gz",
+  "notes": "📖 Bíblia Sagrada 1.2: ☰ Mais do lado esquerdo, abaixo do logo, gaveta abre da esquerda, com 🌐 Idiomas de A a Z (English Douay-Rheims 1899 domínio público e Português Matos Soares 1956; Español ainda indisponível), 🔄 Atualização automática e 🐞 Verificador de bugs visíveis na Mais, deslize o dedo ◀ ▶ no leitor para trocar de capítulo, atualização baixa sozinha ao abrir (Android pede confirmar), 73 livros católicos offline, busca, favoritos ⭐ e letra até 25. Admin só telefone 84921591003 + código WhatsApp. 📜 Termos só por último na Mais. Android + Windows + Linux."
 }
