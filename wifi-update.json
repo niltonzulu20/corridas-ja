@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.4/nilton-wifi.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.4/nilton-wifi-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.4/nilton-wifi-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.4/nilton-wifi-linux.tar.gz",
-  "notes": "📶 WIFI 2026/27 (PAGO) 1.4: 📡 Conectar servidor na aba ☰ Mais — IP/endereço, porta, usuário e senha do MikroTik/roteador/servidor salvos só neste aparelho (abre só com admin), botão Testar conexão com status 🟢 online/🔴 offline honesto (teste de alcance, sem login automático), abrir página do servidor e guia MikroTik 192.168.88.1/HotSpot. Mantém login do cliente na Mais, sem planos (valor/dias manuais), painel de clientes, bloquear/desbloquear, Pix QR/copia-e-cola, guia completo, exportar MikroTik, admin só telefone 84921591003 + código WhatsApp, atualização automática + verificador na Mais e Termos só por último. Android + Windows + Linux."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.5/nilton-wifi.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.5/nilton-wifi-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.5/nilton-wifi-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.5/nilton-wifi-linux.tar.gz",
+  "notes": "📶 WIFI 2026/27 (PAGO) 1.5: 🔗 Link contratado na aba ☰ Mais — cadastre a empresa do link de internet (fibra/rádio/satélite/dedicado), plano/velocidade, valor mensal, dia do vencimento com contagem de dias, número do contrato, suporte telefone/WhatsApp com botões ligar/WhatsApp, status ativo/suspenso/cancelado/negociando e observações; salvo só neste aparelho, abre só com admin. Mantém conectar servidor, login do cliente na Mais, sem planos (valor/dias manuais), painel de clientes, bloquear/desbloquear, Pix QR/copia-e-cola, guia completo, exportar MikroTik, admin só telefone 84921591003 + código WhatsApp, atualização automática + verificador na Mais e Termos só por último. Android + Windows + Linux."
 }
