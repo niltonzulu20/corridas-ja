@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.0/nilton-autenticador.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.0/nilton-autenticador-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.0/nilton-autenticador-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.0/nilton-autenticador-linux.tar.gz",
-  "notes": "🔐 NILTON Autenticador 1.0: escaneie o QR Code otpauth ou digite o segredo, código gigante de 6 números que muda a cada 15 segundos, contagem de 15s, copiar com um toque, editar/excluir conta, backup criptografado com senha. Admin só telefone 84921591003 + código WhatsApp. ☰ Mais no canto superior esquerdo, 📜 Termos só por último, bloqueador de anúncios ligado, Pix ajuda. Android + Windows 10/11 + Linux (Windows zip pelo Edge, não .exe)."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.1/nilton-autenticador.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.1/nilton-autenticador-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.1/nilton-autenticador-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.1/nilton-autenticador-linux.tar.gz",
+  "notes": "🔐 NILTON Autenticador 1.1: código gigante de 6 números que muda a cada 30 segundos em todas as contas, contagem de 30s, QR Code otpauth ou segredo manual, copiar com um toque, editar/excluir conta, backup criptografado com senha. Admin só telefone 84921591003 + código WhatsApp. ☰ Mais no canto superior esquerdo, 📜 Termos só por último, bloqueador de anúncios ligado, Pix ajuda. Android + Windows 10/11 + Linux (Windows zip pelo Edge, não .exe)."
 }
