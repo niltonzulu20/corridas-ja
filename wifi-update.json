@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.0/nilton-wifi.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.0/nilton-wifi-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.0/nilton-wifi-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.0/nilton-wifi-linux.tar.gz",
-  "notes": "📶 WIFI 2026/27 (PAGO) 1.0: painel de clientes WiFi — cadastrar cliente com WhatsApp, login e senha gerados, planos com preço e dias, bloquear/desbloquear, online/offline, vencimento e renovação, QR Pix para cobrar o plano, exportar lista (texto/CSV/MikroTik/JSON) e guia do portal cativo. Honesto: o app é o painel; precisa de internet contratada (fibra/rádio/satélite) + roteador com hotspot/portal cativo ou PC servidor para liberar/bloquear de verdade. Admin só telefone 84921591003 + código WhatsApp. ☰ Mais do lado esquerdo, abaixo do logo, com 🔄 Atualização automática e 🐞 Verificador de bugs. 📜 Termos só por último na Mais. Android + Windows + Linux."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.1/nilton-wifi.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.1/nilton-wifi-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.1/nilton-wifi-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.1/nilton-wifi-linux.tar.gz",
+  "notes": "📶 WIFI 2026/27 (PAGO) 1.1: logo novo verde/azul com casa e roteador no ícone do aparelho e dentro do app; painel de clientes WiFi — cadastrar cliente com WhatsApp, login e senha gerados, planos com preço e dias, bloquear/desbloquear, online/offline, vencimento e renovação, QR Pix para cobrar o plano, exportar lista (texto/CSV/MikroTik/JSON) e guia do portal cativo. Honesto: o app é o painel; precisa de internet contratada (fibra/rádio/satélite) + roteador com hotspot/portal cativo ou PC servidor para liberar/bloquear de verdade. Admin só telefone 84921591003 + código WhatsApp. ☰ Mais do lado esquerdo, abaixo do logo, com 🔄 Atualização automática e 🐞 Verificador de bugs. 📜 Termos só por último na Mais. Android + Windows + Linux."
 }
