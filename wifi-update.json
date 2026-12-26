@@ -1,10 +1,10 @@
 {
   "app": "Nilton Wi-Fi",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 32,
-  "versionName": "3.3",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-site.apk",
-  "tamanho": 303968,
-  "sha256": "6198a7d0d8b0fef74f03e0accdc896ed33fd9d081b0c2e7bd4de855a741941bf",
-  "notes": "Site niltonchat.com.br dentro do APK: portal embutido conectado ao servidor do APK, conferencia se o dominio responde, clientes online/offline. Dominio .com.br precisa registro no Registro.br e hospedagem na conta do Nilton; site sozinho nao cria internet. Mantem QR exato, roteador com internet, salvar, Pix R$30, contato liberado, WPA3, controle dos pais. Atualizacao sem expulsar."
+  "versionCode": 33,
+  "versionName": "3.4",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-qr-rede.apk",
+  "tamanho": 308064,
+  "sha256": "dfa459135f39b9e2ef088f017b9368135695927590d1c402fd8f57237a47516e",
+  "notes": "QR da rede corrigido: estado grande rede transmitindo com internet ou rede nao esta no ar, QR so liberado depois do teste de internet passar, QR simples WIFI:T:WPA;S:Nilton Wi-Fi;P:senha;; decodificado e conferido, Corrigir sincroniza nome/senha salvos e QR, passo unico ligar roteador nome/senha exatos 2,4GHz ocultar desligado dados do chip. APK nao cria internet. Mantem site niltonchat.com.br, portal, salvar, Pix R$30, contato liberado, WPA3, controle dos pais. Atualizacao sem expulsar, tempo indeterminado."
 }
