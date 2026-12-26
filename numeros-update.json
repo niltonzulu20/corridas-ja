@@ -1,11 +1,11 @@
 {
   "app": "Nilton Números Virtuais",
   "package": "com.nilton.numeros",
-  "versionCode": 14,
-  "versionName": "1.13",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-termos-final.apk",
-  "tamanho": 94755,
-  "sha256": "251d689300613ca375d949670f41260d6dd81a1f4e1de0d60745a2fe73e704e9",
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-termos-so-mais.apk",
+  "tamanho": 98851,
+  "sha256": "70f36c888219cc5bf9235bd7847f71065a13c36df1e019c9a50ea0eb37dea8ff",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
