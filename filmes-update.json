@@ -1,11 +1,11 @@
 {
   "app": "Nilton Filmes e Séries",
   "package": "com.nilton.filmes",
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-filmes-termos-final.apk",
-  "tamanho": 70177,
-  "sha256": "ff4effa1b16fa6c56c9c18f3ef92f51538d2d89a79dc3106c791f15f3c841a87",
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-filmes-termos-so-mais.apk",
+  "tamanho": 74273,
+  "sha256": "820913813ba7fbcbf244f1e0f060bf03d972ee46638eb5ef2f19c09534df3a58",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
