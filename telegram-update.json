@@ -1,10 +1,11 @@
 {
   "app": "Nilton Telegram",
   "package": "com.nilton.telegram",
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-por-cima.apk",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-sem-tela-sync.apk",
   "tamanho": 148657,
-  "sha256": "51e282be46a860121b7e7c876facbadc62f4cb1f4c8ffd9737778eaf8a70c149",
-  "notes": "Atualiza por cima: mesmo pacote e mesma chave da versao anterior, versionCode maior, nao cria outro APK nem duplica, mantem os dados. Se ainda houver icone antigo duplicado de antes das atualizacoes, desinstalar so o antigo uma unica vez (passo a passo no = Mais, letra A). Conta em no maximo 2 aparelhos: o terceiro nao entra ate sair de um dos atuais, lista de aparelhos na sincronizacao, sair so deste aparelho libera 1 vaga, os 2 nunca sao expulsos, admin e usuario sincronizam sempre. Modo claro/escuro deslizante sol/lua na aba = Mais A-Z letra M (esquerda claro, direita escuro, toque alterna), salvo neste aparelho. Termos A-Z letra T: exclusao/banimento sem aviso previo por furto ou compartilhar com nao titular, maximo 2 aparelhos terceiro nao entra, tentativa com CPF diferente pode banir, verificacao nome/email/CPF/numero de contato mascarado via Google/Microsoft sem expor CPF inteiro, lembrete de aceite para cadastrados. Atualizacao automatica imediata ao abrir sem expulsar. Suporte e atualizacoes por 5 anos, aviso em ate 2 segundos ao abrir ou quando a internet voltar, sempre, sem expulsar. Sincronizacao automatica em segundo plano, sem botao visivel. Tempo indeterminado, APK nao vence. Transmitir para TV tipo Chromecast na aba = Mais letra T, permissao antes, depende do aparelho/TV na mesma rede."
+  "sha256": "ef601c7b903c97755d5fe4fc6b92000cc441e7bdda91f553149ce83526a1b6d7",
+  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
+  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
 }
