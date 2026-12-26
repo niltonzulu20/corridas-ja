@@ -1,10 +1,10 @@
 {
   "app": "Nilton Wi-Fi",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 34,
-  "versionName": "3.5",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-cadastro-site.apk",
+  "versionCode": 35,
+  "versionName": "3.6",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-qr-fixo.apk",
   "tamanho": 312160,
-  "sha256": "15f221fd0e80933373b45b2a34706ebfcfb7e310c22987a04ce1e9d6d2b0240b",
-  "notes": "Cliente que se cadastrar no site acessa o APK e o meu Wi-Fi: cadastro no site niltonchat.com.br (portal embutido) cria a mesma conta do portal, mesmo login/senha entra no APK, QR da rede apos teste e sites/apps do Brasil liberados conforme pagamento. Pix R$30 continua para nao cadastrado/nao pago, contato isento nao paga nem e bloqueado, admin ve cadastrados no site online/offline e bloqueia/desbloqueia, sem acesso via chip. Cadastro local neste aparelho; sincronizar aparelhos diferentes depende do site hospedado/servidor. Mantem QR ler abrir rede, portal, salvar, WPA3, controle dos pais. Atualizacao sem expulsar, tempo indeterminado."
+  "sha256": "96c8f81ffab4aef70fa3f3d6f880a0ce4651e23701e5819caf136e32b1c1f118",
+  "notes": "QR unico fixo que nao muda para conexao via APK+site certo https://niltonchat.com.br, site ja colocado no espaco Servidor do admin para conexao direta, QR decodificado e conferido, rede Wi-Fi nome/senha em texto abaixo, Corrigir QR visivel, sem acesso via chip. Cadastro no site acessa APK e meu Wi-Fi, Pix R$30 nao pago, isento liberado, admin online/offline. Se dominio nao hospedado, QR abre endereco e portal dentro APK funciona sem travar. Tempo indeterminado."
 }
