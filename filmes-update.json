@@ -1,10 +1,10 @@
 {
   "app": "Nilton Filmes e Séries",
   "package": "com.nilton.filmes",
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-filmes-sincroniza2.apk",
-  "tamanho": 53793,
-  "sha256": "a786d328438cccf8d3a1c88becebea590f2ca64495040e121116bd785370f223",
-  "notes": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-filmes-atualiza-imediato.apk",
+  "tamanho": 57889,
+  "sha256": "1a4d9b22163eede1429b461c87137c36aabb2b64135f76eca24b6f7ff6246299",
+  "notes": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
 }

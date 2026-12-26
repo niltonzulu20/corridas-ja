@@ -1,10 +1,10 @@
 {
   "app": "Rádio Natal RN",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10047,
-  "versionName": "4.16",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-sincroniza2.apk",
+  "versionCode": 10048,
+  "versionName": "4.17",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-atualiza-imediato.apk",
   "tamanho": 4822262,
-  "sha256": "b1e5a38848a8071620b0088984fce3d6692a1d4aaca842f4902cf8bc4fd8b196",
-  "notes": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
+  "sha256": "e6c1ceac5b7cef1e8a1bad887f36bed5fcf2eccdcae97740c6ef5c8a3ef343ed",
+  "notes": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
 }

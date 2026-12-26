@@ -1,8 +1,8 @@
 {
-  "versionCode": 131,
-  "versionName": "2.100",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-sincroniza2.apk",
+  "versionCode": 132,
+  "versionName": "2.101",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-atualiza-imediato.apk",
   "tamanho": 513262,
-  "sha256": "071cfb6aa1e93ac34a631ffc813ba92848f6e1409a2cfdcabaf8fbb082a6f33c",
-  "notas": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
+  "sha256": "de50926d7363b36c49458e268eed164c6f876eadb176e05443c12a3fff6b9ced",
+  "notas": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
 }

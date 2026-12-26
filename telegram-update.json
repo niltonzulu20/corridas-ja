@@ -1,0 +1,10 @@
+{
+  "app": "Nilton Telegram",
+  "package": "com.nilton.telegram",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram.apk",
+  "tamanho": 132273,
+  "sha256": "37b3c9a312b0c1ab0aefc2e6cdcfd13698554981eb9843083759f7fabd5ef2b7",
+  "notes": "Nilton Telegram vc1: organizacao igual a do Telegram X (icone proprio), canais, grupos, conversas, chamadas voz/video com permissao sempre antes, midia, busca, contatos A-Z, perfil, configuracoes, temas e notificacoes. Seguranca: gesto invisivel livre, facial/biometria com permissao, PIN, codigo SMS/WhatsApp e senha com minusculas/MAIUSCULAS. Mesma conta e servidor do Nilton Chat APK + Web, sincronizacao de conta por codigo de 6 digitos + QR, controle dos pais so admin, admin ve clientes online/offline e bloqueia/desbloqueia, atualizacao automatica imediata sem expulsar da conta, chip 2G/3G/4G/5G e Wi-Fi 2.4/5GHz. Tempo indeterminado, APK nao vence."
+}

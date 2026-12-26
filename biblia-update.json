@@ -1,10 +1,10 @@
 {
   "app": "Nilton Bíblia Católica",
   "package": "com.nilton.biblia.gesto",
-  "versionCode": 14,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-sincroniza2.apk",
-  "tamanho": 3072868,
-  "sha256": "3f81f6216fb33465fcc5a2a273aed5e3bd8daaa0bc9ecd0cf6a3964eb6ba331d",
-  "notes": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
+  "versionCode": 15,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-atualiza-imediato.apk",
+  "tamanho": 3076964,
+  "sha256": "c59e70756683b08d9406a0031e24a1f3747f458f6a89815096e11e4fcd306c86",
+  "notes": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
 }

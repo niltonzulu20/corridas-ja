@@ -1,10 +1,10 @@
 {
   "app": "Nilton Números Virtuais",
   "package": "com.nilton.numeros",
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-sincroniza2.apk",
-  "tamanho": 57891,
-  "sha256": "5f939786325370f60bfd159d687e6dfa16d32d466f2f668c2a6397bcae6e819d",
-  "notes": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-cadastro-provedor.apk",
+  "tamanho": 66083,
+  "sha256": "172a7545c94b8f8e3660c64312d813caadf5403ec6229b63b41db6abade6fc37",
+  "notes": "Correcao cadastro com WhatsApp brasileiro normalizado (+55, DDD, espacos, parenteses, com/sem 9, erro claro sem apagar o digitado) e aquisicao R$15: categoria/app, Pix do admin, pedido aguardando, admin confirma e entrega numero real do estoque ou do provedor conectado (API generica configuravel no admin, chave so no aparelho), Meus produtos com copiar numero/codigo, links WhatsApp/Telegram/Facebook/Instagram/outras redes e codigo SMS do provedor ou colado manualmente. Numero EXEMPLO nao vendavel e nao registra conta real. Sem provedor/estoque: aguardando provedor/admin, sem numero inventado. Atualizacao imediata, sync conta, gesto e controle pais preservados, sem expulsar. Tempo indeterminado, APK nao vence."
 }
