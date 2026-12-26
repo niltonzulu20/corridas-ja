@@ -1,11 +1,11 @@
 {
   "app": "Corridas Já",
   "package": "com.corridasja.app.novo",
-  "versionCode": 230,
-  "versionName": "3.25",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasja-itens-1a7.apk",
+  "versionCode": 231,
+  "versionName": "3.26",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasja-esqueci-config.apk",
   "tamanho": 24657275,
-  "sha256": "aec203bf04bae54bd0c7fc794598bb2fdadfd577ae10c3aab5c3235efeb15f41",
+  "sha256": "6236e9d5fc2f95cc31c376a889ebee300ada08682a0e2f3b05f82616fa37a259",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
