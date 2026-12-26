@@ -1,11 +1,11 @@
 {
   "app": "Caça-Palavras AZ",
   "package": "com.cacapalavras.az.gesto",
-  "versionCode": 44,
-  "versionName": "1.29",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/caca-palavras-sem-tela-sync.apk",
-  "tamanho": 123421,
-  "sha256": "f2b2b2cdbe0586c810413ca15947104265687b92cea0149add85975b217cf7e8",
-  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
-  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
+  "versionCode": 45,
+  "versionName": "1.30",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/caca-palavras-codigo-whatsapp.apk",
+  "tamanho": 127517,
+  "sha256": "7aa4aa69c81185e07493b517fd907801cb476074531689093bf3d2f0233e5247",
+  "notas": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
+  "notes": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
