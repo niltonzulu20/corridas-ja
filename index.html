@@ -3776,4 +3776,66 @@ function iniciar(){garantir();setInterval(garantir,400);
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",iniciar);else iniciar();
 })();
 </script>
+<!-- correcao-bugs-mais-v1: item na aba = Mais -->
+<style id="correcao-bugs-css">
+.nbugs-mais-btn{width:100%;margin:8px 0;padding:14px;border-radius:14px;background:#fff8db;color:#5b4300;border:2px solid #d9a400!important;font-weight:900;font-size:16px;text-align:left;cursor:pointer}
+#nbugs-modal{position:fixed;inset:0;z-index:2147483646;background:rgba(0,0,0,.62);display:none;align-items:center;justify-content:center;padding:18px;box-sizing:border-box}
+#nbugs-card{background:#fff;color:#14213d;width:min(430px,100%);max-height:92vh;overflow:auto;border-radius:22px;padding:22px;box-sizing:border-box;box-shadow:0 18px 55px rgba(0,0,0,.4);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+#nbugs-card h2{margin:0 0 10px;font-size:24px}#nbugs-card p{font-size:16px;line-height:1.45}
+.nbugs-acao{width:100%;margin:9px 0;padding:15px;border:0;border-radius:15px;font-size:17px;font-weight:900;cursor:pointer}
+#nbugs-update{background:#9be815;color:#102b00}#nbugs-fix{background:#1479ff;color:#fff}#nbugs-close{background:#edf1f5;color:#14213d}
+#nbugs-status{min-height:24px;font-weight:800;color:#0b5c2e}
+</style>
+<div id="nbugs-modal" role="dialog" aria-modal="true" aria-labelledby="nbugs-title">
+ <div id="nbugs-card">
+  <h2 id="nbugs-title">🛠️ Correção de bugs e atualizações</h2>
+  <p>Verifique se existe uma versão nova ou corrija travamentos e telas desatualizadas.</p>
+  <p><strong>Não apaga</strong> conta, conversas, cadastros nem dados. A atualização só avisa e nunca expulsa ninguém.</p>
+  <div id="nbugs-status"></div>
+  <button type="button" class="nbugs-acao" id="nbugs-update">🔄 Verificar atualização agora</button>
+  <button type="button" class="nbugs-acao" id="nbugs-fix">🛠️ Corrigir bugs agora</button>
+  <button type="button" class="nbugs-acao" id="nbugs-close">Fechar</button>
+ </div>
+</div>
+<script id="correcao-bugs-js">
+(function(){"use strict";if(window.__NBUGS_MAIS__)return;window.__NBUGS_MAIS__=1;
+function texto(e){return (e.textContent||"").replace(/\s+/g," ").trim()}
+function status(t){var e=document.getElementById("nbugs-status");if(e)e.textContent=t}
+function abrir(){var m=document.getElementById("nbugs-modal");if(m){m.style.display="flex";status(navigator.onLine?"✔️ Internet detectada. Pronto para verificar.":"❌ Sem internet agora. A correção local ainda funciona.")}}
+function fechar(){var m=document.getElementById("nbugs-modal");if(m)m.style.display="none"}
+function garantir(){
+ var box=document.getElementById("nmais-conteudo");if(!box||document.getElementById("nbugs-mais-btn"))return;
+ var b=document.createElement("button");b.type="button";b.id="nbugs-mais-btn";b.className="nbugs-mais-btn";
+ b.textContent="C • 🛠️ Correção de bugs e atualizações";b.onclick=abrir;
+ var ref=null;[...box.children].forEach(function(e){if(!ref&&/Avisos de segurança/.test(texto(e)))ref=e});
+ if(ref)box.insertBefore(b,ref);else box.appendChild(b);
+}
+function ligar(){
+ var u=document.getElementById("nbugs-update"),f=document.getElementById("nbugs-fix"),c=document.getElementById("nbugs-close"),m=document.getElementById("nbugs-modal");
+ if(c)c.onclick=fechar;
+ if(m)m.onclick=function(e){if(e.target===m)fechar()};
+ if(u)u.onclick=function(){
+   fechar();var p=document.getElementById("nmais-limpo");if(p)p.style.display="none";
+   setTimeout(function(){
+     var alvo=document.getElementById("aa-fab");
+     if(alvo){alvo.click();return}
+     var seg=null;document.querySelectorAll("button").forEach(function(e){if(!seg&&(/Atualizações e segurança/.test(texto(e))||/^A • 🔄 Atualização$/.test(texto(e))))seg=e});
+     if(seg)seg.click();else alert("Não foi possível abrir o verificador agora. Confira a internet e tente de novo.");
+   },100);
+ };
+ if(f)f.onclick=async function(){
+   f.disabled=true;status("Corrigindo… limpando somente arquivos temporários.");
+   try{
+     if(window.caches&&caches.keys){var ks=await caches.keys();await Promise.all(ks.map(function(k){return caches.delete(k)}))}
+     if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations){var rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(function(r){return r.unregister()}))}
+   }catch(e){}
+   status("✔️ Correção feita. Reabrindo sem apagar seus dados…");
+   setTimeout(function(){location.reload()},800);
+ };
+ garantir();setInterval(garantir,400);
+ try{new MutationObserver(function(){setTimeout(garantir,40)}).observe(document.body,{childList:true,subtree:true})}catch(e){}
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",ligar);else ligar();
+})();
+</script>
 </body></html>
