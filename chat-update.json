@@ -1,8 +1,8 @@
 {
-  "versionCode": 132,
-  "versionName": "2.101",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-atualiza-imediato.apk",
+  "versionCode": 133,
+  "versionName": "2.102",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-abre-chromebook.apk",
   "tamanho": 513262,
-  "sha256": "de50926d7363b36c49458e268eed164c6f876eadb176e05443c12a3fff6b9ced",
-  "notas": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
+  "sha256": "b3ccf7a80d405af925af24b16c27ce49916981a3165d4c94fe36f3ad2a332ed6",
+  "notas": "Nilton Chat vc133 (2.102): volta a abrir (base vc131 que abria no celular), APP_VERSION/APP_CODE/cfg alinhados 2.102/133, atualizacao automatica imediata na primeira fonte, sem snooze, sem throttle, sem expulsar da conta, checker protegido para nunca travar a abertura, modal com Enter/Escape/foco, tela grande Chromebook/PC com mouse e teclado. Tempo indeterminado, APK nao vence."
 }

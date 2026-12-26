@@ -1,10 +1,10 @@
 {
   "app": "Caça-Palavras AZ",
   "package": "com.cacapalavras.az.gesto",
-  "versionCode": 40,
-  "versionName": "1.25",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/caca-palavras-atualiza-imediato.apk",
-  "tamanho": 119325,
-  "sha256": "1ce2f672dc11d68e2908436bf1e311656bbb287f7e4abe4de200c9aad6dab4dc",
-  "notes": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
+  "versionCode": 41,
+  "versionName": "1.26",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/caca-palavras-chromebook-pc.apk",
+  "tamanho": 115229,
+  "sha256": "9ddcd1cf5bae18bad999ed7c56ae1f4d75090b0e42b735b6238ebb23743cd150",
+  "notes": "Atualizacao automatica tambem no Chromebook e no PC Android: tela grande responsiva, janela redimensionavel, mouse (hover/clique) e teclado (Enter atualiza, Escape fecha, foco visivel). Aviso imediato ao abrir/entrar, sem expulsar da conta, em qualquer rede. Tempo indeterminado, APK nao vence."
 }

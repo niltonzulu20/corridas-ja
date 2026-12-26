@@ -1,10 +1,10 @@
 {
   "app": "Rádio Natal RN",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10048,
-  "versionName": "4.17",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-atualiza-imediato.apk",
+  "versionCode": 10049,
+  "versionName": "4.18",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-chromebook-pc.apk",
   "tamanho": 4822262,
-  "sha256": "e6c1ceac5b7cef1e8a1bad887f36bed5fcf2eccdcae97740c6ef5c8a3ef343ed",
-  "notes": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
+  "sha256": "150fe8d76504a2329133a4df33f9c76f89d5d118893412f831f21b371601cb38",
+  "notes": "Atualizacao automatica tambem no Chromebook e PC Android: tela grande responsiva, teclado (Enter/Esc/Tab/foco), mouse (hover/clique), aviso imediato ao abrir/entrar sem expulsar da conta, instalacao por cima sem apagar dados. Tempo indeterminado, APK nao vence."
 }

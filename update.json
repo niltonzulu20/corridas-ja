@@ -1,10 +1,10 @@
 {
   "app": "Corridas Já",
   "package": "com.corridasja.app.novo",
-  "versionCode": 215,
-  "versionName": "3.10",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasja-atualiza-imediato.apk",
-  "tamanho": 24481147,
-  "sha256": "3f143819aa43b0492c6231b3e6e36dcda0f121595bb39f028012fb3a8ba9137e",
-  "notes": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
+  "versionCode": 216,
+  "versionName": "3.11",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasja-chromebook-pc.apk",
+  "tamanho": 24472955,
+  "sha256": "13f3989286c2b4e195214258676a134c50f942e286f38bc10e535f924a33165d",
+  "notes": "Atualizacao automatica tambem no Chromebook e PC Android: tela grande responsiva, teclado (Enter/Esc/Tab/foco), mouse (hover/clique), aviso imediato ao abrir/entrar sem expulsar da conta, instalacao por cima sem apagar dados. Tempo indeterminado, APK nao vence."
 }

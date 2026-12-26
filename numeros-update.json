@@ -1,10 +1,10 @@
 {
   "app": "Nilton Números Virtuais",
   "package": "com.nilton.numeros",
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-cadastro-provedor.apk",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-chromebook-pc.apk",
   "tamanho": 66083,
-  "sha256": "172a7545c94b8f8e3660c64312d813caadf5403ec6229b63b41db6abade6fc37",
-  "notes": "Correcao cadastro com WhatsApp brasileiro normalizado (+55, DDD, espacos, parenteses, com/sem 9, erro claro sem apagar o digitado) e aquisicao R$15: categoria/app, Pix do admin, pedido aguardando, admin confirma e entrega numero real do estoque ou do provedor conectado (API generica configuravel no admin, chave so no aparelho), Meus produtos com copiar numero/codigo, links WhatsApp/Telegram/Facebook/Instagram/outras redes e codigo SMS do provedor ou colado manualmente. Numero EXEMPLO nao vendavel e nao registra conta real. Sem provedor/estoque: aguardando provedor/admin, sem numero inventado. Atualizacao imediata, sync conta, gesto e controle pais preservados, sem expulsar. Tempo indeterminado, APK nao vence."
+  "sha256": "09d16dbad775a4db9c763c11784b5f4ef7cce2c5fba2f7c796787388e1bea147",
+  "notes": "Atualizacao automatica tambem no Chromebook e no PC Android: tela grande responsiva, janela redimensionavel, mouse (hover/clique) e teclado (Enter atualiza, Escape fecha, foco visivel). Aviso imediato ao abrir/entrar, sem expulsar da conta, em qualquer rede. Tempo indeterminado, APK nao vence. Cadastro WhatsApp brasileiro, aquisicao R$15, Pix do admin, provedor/estoque e Meus produtos preservados; sem provedor/estoque fica aguardando, sem numero inventado."
 }

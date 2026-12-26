@@ -1,10 +1,10 @@
 {
   "app": "Nilton Wi-Fi",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 40,
-  "versionName": "3.11",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-atualiza-imediato.apk",
+  "versionCode": 41,
+  "versionName": "3.12",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-chromebook-pc.apk",
   "tamanho": 320352,
-  "sha256": "be5317d5dd221634da06f743bf325ce703bfdfd82cd1f8f8e3444bbc5c6c7071",
-  "notes": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
+  "sha256": "8f45904890e2e8d5a3a188b8e8086a81fd304c58d8343f9b11e1ba83676fa1f3",
+  "notes": "Atualizacao automatica tambem no Chromebook e PC Android: tela grande responsiva, teclado (Enter/Esc/Tab/foco), mouse (hover/clique), aviso imediato ao abrir/entrar sem expulsar da conta, instalacao por cima sem apagar dados. Tempo indeterminado, APK nao vence."
 }

@@ -1,10 +1,10 @@
 {
   "app": "Nilton Bíblia Católica",
   "package": "com.nilton.biblia.gesto",
-  "versionCode": 15,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-atualiza-imediato.apk",
+  "versionCode": 16,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-chromebook-pc.apk",
   "tamanho": 3076964,
-  "sha256": "c59e70756683b08d9406a0031e24a1f3747f458f6a89815096e11e4fcd306c86",
-  "notes": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
+  "sha256": "e195ca5f84405fdd748c1de863af6517c73786916cbff7a14e3bfd73007ada84",
+  "notes": "Atualizacao automatica tambem no Chromebook e PC Android: tela grande responsiva, teclado (Enter/Esc/Tab/foco), mouse (hover/clique), aviso imediato ao abrir/entrar sem expulsar da conta, instalacao por cima sem apagar dados. Tempo indeterminado, APK nao vence."
 }

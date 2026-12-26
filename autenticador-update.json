@@ -1,10 +1,10 @@
 {
   "app": "Nilton Autenticador",
   "package": "com.nilton.autenticador.gesto",
-  "versionCode": 20,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-atualiza-imediato.apk",
-  "tamanho": 303976,
-  "sha256": "dfc95d31d39af0db48444f70a475f1f6e0ddd4c7b265d435d37b1722cd3c84e1",
-  "notes": "Atualizacao automatica imediata corrigida: aviso aparece de imediato ao abrir/entrar (primeira fonte valida, sem esperar as outras, sem snooze de 10min, sem throttle de 60s), Atualizar agora baixa de primeira com download conferido e instalador, sem expulsar da conta, para todos os usuarios online em qualquer rede. Tempo indeterminado, APK nao vence."
+  "versionCode": 21,
+  "versionName": "1.12",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-chromebook-pc.apk",
+  "tamanho": 299880,
+  "sha256": "b2e2c88eabfea4e64179160380a234fd046180b0c1cdc1f9afbbda655308a1b6",
+  "notes": "Atualizacao automatica tambem no Chromebook e PC Android: tela grande responsiva, teclado (Enter/Esc/Tab/foco), mouse (hover/clique), aviso imediato ao abrir/entrar sem expulsar da conta, instalacao por cima sem apagar dados. Tempo indeterminado, APK nao vence."
 }
