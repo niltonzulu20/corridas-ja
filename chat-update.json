@@ -1,9 +1,9 @@
 {
-  "versionCode": 140,
-  "versionName": "2.109",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-mais-esquerda.apk",
+  "versionCode": 141,
+  "versionName": "2.110",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-termos-final.apk",
   "tamanho": 529646,
-  "sha256": "041f4a9c82be1f4574026ee15d326a34fd35815d68cbe6599ed0ab7c70cc0690",
+  "sha256": "2ad68d946c94bc8fc5b9c83554ab3a87eeafb7a538a52f2d6748396235742c73",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "package": "com.nilton.chat.novo"
 }
