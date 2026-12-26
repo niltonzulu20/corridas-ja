@@ -1,11 +1,11 @@
 {
   "app": "Leitor URL",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 61,
-  "versionName": "4.22",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-sem-tela-sync.apk",
-  "tamanho": 229921,
-  "sha256": "8fb314e1c768026d28056d42827c7518347fb7c59633d7520648ebb1940aa92d",
-  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
-  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
+  "versionCode": 62,
+  "versionName": "4.23",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-codigo-whatsapp.apk",
+  "tamanho": 234017,
+  "sha256": "1d635c1e765eed9a155e28878737e5cf6a93455fe8691f57fd2fc0b50402b3db",
+  "notas": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
+  "notes": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
