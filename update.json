@@ -1,10 +1,11 @@
 {
   "app": "Corridas Já",
   "package": "com.corridasja.app.novo",
-  "versionCode": 218,
-  "versionName": "3.13",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasja-por-cima.apk",
-  "tamanho": 24489339,
-  "sha256": "7ab9d6cffa6ace6ae9683bab57678b0220198a61b72976945cfbae652998507c",
-  "notes": "Atualiza por cima: mesmo pacote e mesma chave da versao anterior, versionCode maior, nao cria outro APK nem duplica, mantem os dados. Se ainda houver icone antigo duplicado de antes das atualizacoes, desinstalar so o antigo uma unica vez (passo a passo no = Mais, letra A). Conta em no maximo 2 aparelhos: o terceiro nao entra ate sair de um dos atuais, lista de aparelhos na sincronizacao, sair so deste aparelho libera 1 vaga, os 2 nunca sao expulsos, admin e usuario sincronizam sempre. Modo claro/escuro deslizante sol/lua na aba = Mais A-Z letra M (esquerda claro, direita escuro, toque alterna), salvo neste aparelho. Termos A-Z letra T: exclusao/banimento sem aviso previo por furto ou compartilhar com nao titular, maximo 2 aparelhos terceiro nao entra, tentativa com CPF diferente pode banir, verificacao nome/email/CPF/numero de contato mascarado via Google/Microsoft sem expor CPF inteiro, lembrete de aceite para cadastrados. Atualizacao automatica imediata ao abrir sem expulsar. Suporte e atualizacoes por 5 anos, aviso em ate 2 segundos ao abrir ou quando a internet voltar, sempre, sem expulsar. Sincronizacao automatica em segundo plano, sem botao visivel. Tempo indeterminado, APK nao vence. Transmitir para TV tipo Chromecast na aba = Mais letra T, permissao antes, depende do aparelho/TV na mesma rede."
+  "versionCode": 219,
+  "versionName": "3.14",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasja-sem-tela-sync.apk",
+  "tamanho": 24493435,
+  "sha256": "e2bb5af57aa25cad37bb0010407bb2109c45f524caadf285a46089d0b24ddbd3",
+  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
+  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
 }
