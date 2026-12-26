@@ -3579,4 +3579,201 @@ function iniciar(){arrumar();ordenarFim();setInterval(ordenarFim,400);setInterva
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",iniciar);else iniciar();
 })();
 </script>
+<!-- atualizacoes-seguranca-mais-v1: item na aba = Mais em todos -->
+<style id="atualizacoes-seguranca-mais-css">
+#natualizacoes-seguranca-btn{width:100%;margin:8px 0;padding:14px;border:0;border-radius:14px;background:#128c4a;color:#fff;font-weight:900;font-size:16px;text-align:left;cursor:pointer}
+#natualizacoes-seguranca-btn small{display:block;font-weight:700;font-size:13px;margin-top:3px}
+#natualizacoes-seguranca-fundo{position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:14px;box-sizing:border-box;font-family:system-ui,sans-serif}
+#natualizacoes-seguranca-card{background:#fff;color:#111;border-radius:20px;padding:22px;max-width:480px;width:100%;max-height:92dvh;overflow:auto;box-sizing:border-box;text-align:left}
+#natualizacoes-seguranca-card button{width:100%;padding:14px;border:0;border-radius:12px;font-weight:900;font-size:16px;margin:7px 0;cursor:pointer}
+#natualizacoes-seguranca-verificar{background:#128c4a;color:#fff}
+#natualizacoes-seguranca-avisos{background:#eafff1;color:#0b5c2e;border:2px solid #128c4a!important}
+#natualizacoes-seguranca-fechar{background:#374151;color:#fff}
+</style>
+<script id="atualizacoes-seguranca-mais-js">
+(function(){"use strict";if(window.__NATUALIZACOES_SEGURANCA__)return;window.__NATUALIZACOES_SEGURANCA__=1;
+function fechar(){var f=document.getElementById("natualizacoes-seguranca-fundo");if(f)f.remove()}
+function clicarExistente(seletores,textos){
+ var i,e;
+ for(i=0;i<seletores.length;i++){e=document.querySelector(seletores[i]);if(e&&e.id!=="natualizacoes-seguranca-btn"){e.click();return true}}
+ var bs=document.querySelectorAll("button,a,[role='button']");
+ for(i=0;i<bs.length;i++){e=bs[i];var t=(e.textContent||"").replace(/\s+/g," ").trim();
+  if(e.id==="natualizacoes-seguranca-btn"||e.closest("#natualizacoes-seguranca-fundo"))continue;
+  for(var j=0;j<textos.length;j++)if(t===textos[j]||t.indexOf(textos[j])===0){e.click();return true}}
+ return false;
+}
+function abrir(){
+ fechar();
+ var f=document.createElement("div");f.id="natualizacoes-seguranca-fundo";
+ f.innerHTML='<div id="natualizacoes-seguranca-card" role="dialog" aria-modal="true"><h2 style="margin:0 0 10px">🛡️ Atualizações e segurança</h2>'+
+ '<p>Confira se há <b>atualização de segurança</b> nova. A atualização só avisa aqui dentro, com <b>Atualizar agora</b> ou <b>Depois</b> — <b>nunca expulsa você da conta</b>.</p>'+
+ '<p>Também veja os <b>avisos de segurança</b>: sem vírus, sem dados bancários e sem CPF rastreado, coletado ou vendido.</p>'+
+ '<button type="button" id="natualizacoes-seguranca-verificar">🔄 Verificar atualização agora</button>'+
+ '<button type="button" id="natualizacoes-seguranca-avisos">🛡️ Avisos de segurança</button>'+
+ '<button type="button" id="natualizacoes-seguranca-fechar">Voltar</button></div>';
+ document.body.appendChild(f);
+ document.getElementById("natualizacoes-seguranca-fechar").onclick=fechar;
+ f.addEventListener("click",function(e){if(e.target===f)fechar()});
+ document.getElementById("natualizacoes-seguranca-verificar").onclick=function(){
+  fechar();
+  setTimeout(function(){clicarExistente(["#aa-fab"],["🔄 Atualização","🔄 Verificar atualização","Verificar atualização","Atualização"])},80);
+ };
+ document.getElementById("natualizacoes-seguranca-avisos").onclick=function(){
+  fechar();
+  setTimeout(function(){clicarExistente([".navisos-btn"],["A • 🛡️ Avisos de segurança","🛡️ Avisos de segurança","Avisos de segurança"])},80);
+ };
+}
+function garantir(){
+ var box=document.getElementById("nmais-conteudo");if(!box)return;
+ var b=document.getElementById("natualizacoes-seguranca-btn");
+ if(!b){
+  b=document.createElement("button");b.type="button";b.id="natualizacoes-seguranca-btn";
+  b.innerHTML="A • 🛡️ Atualizações e segurança<small>Verificar atualização de segurança e avisos</small>";
+  b.onclick=abrir;
+ }
+ if(b.parentNode!==box)box.insertBefore(b,box.firstChild);
+ else if(box.firstChild!==b)box.insertBefore(b,box.firstChild);
+}
+function iniciar(){garantir();setInterval(garantir,400);
+ try{new MutationObserver(function(){setTimeout(garantir,40)}).observe(document.body,{childList:true,subtree:true})}catch(e){}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",iniciar);else iniciar();
+window.__NATUALIZACOES_SEGURANCA_ABRIR__=abrir;
+})();
+</script>
+<!-- atualizacoes-seguranca-so-mais-v1: fora da principal, so na aba = Mais -->
+<style id="atualizacoes-seguranca-so-mais-css">
+#aa-fab,#gl-fab{display:none!important}
+.nso-mais-oculto{display:none!important}
+</style>
+<script id="atualizacoes-seguranca-so-mais-js">
+(function(){"use strict";if(window.__NSO_MAIS__)return;window.__NSO_MAIS__=1;
+function limpar(){
+ document.querySelectorAll("button,a,[role='button']").forEach(function(e){
+  if(e.closest&&e.closest("#nmais-limpo,#maisDrawer,#maisPainel,#drawer,#gaveta,#natualizacoes-seguranca-fundo"))return;
+  var t=(e.textContent||"").replace(/\s+/g," ").trim();
+  if(t==="🔄Atualização"||t==="🔄 Atualização automática")e.classList.add("nso-mais-oculto");
+ });
+ var card=document.getElementById("natualizacoes-seguranca-card");
+ if(card&&!document.getElementById("nso-mais-seguranca-app")){
+  var b=document.createElement("button");b.type="button";b.id="nso-mais-seguranca-app";
+  b.textContent="🔒 Segurança do aplicativo";
+  b.style.cssText="background:#eafff1;color:#0b5c2e;border:2px solid #128c4a!important";
+  b.onclick=function(){
+   var f=document.getElementById("natualizacoes-seguranca-fundo");if(f)f.remove();
+   setTimeout(function(){var g=document.getElementById("gl-fab");if(g)g.click();
+    else{var a=document.querySelector(".navisos-btn");if(a)a.click()}},80);
+  };
+  var fechar=document.getElementById("natualizacoes-seguranca-fechar");
+  if(fechar)card.insertBefore(b,fechar);else card.appendChild(b);
+ }
+}
+function iniciar(){limpar();setInterval(limpar,400);
+ try{new MutationObserver(function(){setTimeout(limpar,40)}).observe(document.body,{childList:true,subtree:true})}catch(e){}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",iniciar);else iniciar();
+})();
+</script>
+<!-- icones-mais-v1: Seguranca/Configuracoes/Esqueci senha fora da principal, dentro da aba = Mais -->
+<style id="icones-mais-css">
+#ncCodBtn,#gl-fab{display:none!important}
+.nicones-mais-btn{width:100%;margin:8px 0;padding:14px;border:0;border-radius:14px;background:#eafff1;color:#0b5c2e;border:2px solid #128c4a!important;font-weight:900;font-size:16px;text-align:left;cursor:pointer}
+</style>
+<script id="icones-mais-js">
+(function(){"use strict";if(window.__NICONES_MAIS__)return;window.__NICONES_MAIS__=1;
+function texto(e){return (e.textContent||"").replace(/\s+/g," ").trim()}
+function botoes(){return document.querySelectorAll("button,a,[role='button']")}
+function esconderFora(){
+ botoes().forEach(function(e){
+  if(e.closest&&e.closest("#nmais-limpo,#nmais-conteudo"))return;
+  var t=texto(e);
+  if(t==="🛡️ Segurança"||t==="🛡️Segurança"){e.style.display="none";e.setAttribute("data-nicones-oculto","seguranca")}
+ });
+}
+function fecharMais(){var f=document.getElementById("nmais-limpo");if(f)f.style.display="none"}
+function clicarAlvo(tipo){
+ fecharMais();
+ setTimeout(function(){
+  var alvo=null;
+  if(tipo==="esqueci")alvo=document.getElementById("ncCodBtn");
+  if(!alvo&&tipo==="seguranca"){
+   botoes().forEach(function(e){if(alvo)return;var t=texto(e);
+    if(e.getAttribute&&e.getAttribute("data-nicones-oculto")==="seguranca")alvo=e;
+    else if(/^🔒\s*Segurança/.test(t)&&!e.classList.contains("nicones-mais-btn"))alvo=e;});
+   if(!alvo){var g=document.getElementById("gl-fab");if(g&&/Segurança/.test(texto(g)))alvo=g}
+  }
+  if(!alvo&&tipo==="config"){
+   var g2=document.getElementById("gl-fab");if(g2&&/Configurações/.test(texto(g2)))alvo=g2;
+  }
+  if(!alvo&&tipo==="seguranca")alvo=document.querySelector(".navisos-btn");
+  if(alvo)alvo.click();
+ },90);
+}
+function garantir(){
+ esconderFora();
+ var box=document.getElementById("nmais-conteudo");if(!box)return;
+ var gl=document.getElementById("gl-fab");
+ var glTxt=gl?texto(gl):"";
+ var itens=[
+  {id:"nicones-esqueci-btn",rotulo:"E • 🔑 Esqueci senha/gesto/PIN",tipo:"esqueci"},
+ ];
+ if(/Configurações/.test(glTxt))itens.push({id:"nicones-config-btn",rotulo:"C • ⚙️ Configurações",tipo:"config"});
+ else itens.push({id:"nicones-seguranca-btn",rotulo:"S • 🔒 Segurança",tipo:"seguranca"});
+ // referencia: inserir antes de Avisos, mantendo Avisos -> Configuracoes -> Termos -> Sair no fim
+ var ref=null;
+ [...box.children].forEach(function(e){if(!ref&&/Avisos de segurança/.test(texto(e)))ref=e});
+ // se o gl-fab virou Configuracoes depois (Corridas), converte o item S em C
+ var sBtn=document.getElementById("nicones-seguranca-btn");
+ if(sBtn&&/Configurações/.test(glTxt)){sBtn.id="nicones-config-btn";sBtn.textContent="C • ⚙️ Configurações";sBtn.onclick=function(){clicarAlvo("config")}}
+ itens.forEach(function(it){
+  var b=document.getElementById(it.id);
+  if(!b){b=document.createElement("button");b.type="button";b.id=it.id;b.className="nicones-mais-btn";b.textContent=it.rotulo;
+   (function(tipo){b.onclick=function(){clicarAlvo(tipo)}})(it.tipo);}
+  if(b.parentNode!==box){if(ref)box.insertBefore(b,ref);else box.appendChild(b)}
+ });
+ ordenarFim(box);
+}
+function ordenarFim(box){
+ var filhos=[...box.children];
+ function achar(re){return filhos.find(function(e){return re.test(texto(e))})}
+ var seq=[achar(/^E • 🔑 Esqueci/),achar(/^[SC] • (🔒 Segurança|⚙️ Configurações)$/),achar(/^A • 🛡️ Avisos de segurança$/),achar(/^⚙️ Configurações$/),achar(/Termos de uso/),achar(/Sair da conta/)].filter(Boolean);
+ var idx=seq.map(function(e){return filhos.indexOf(e)});
+ var ordenado=idx.every(function(v,i){return i===0||v>idx[i-1]});
+ if(!ordenado)seq.forEach(function(e){box.appendChild(e)});
+}
+function iniciar(){garantir();setInterval(garantir,400);
+ try{new MutationObserver(function(){setTimeout(garantir,40)}).observe(document.body,{childList:true,subtree:true})}catch(e){}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",iniciar);else iniciar();
+})();
+</script>
+<!-- atualizacao-aba-mais-v1: Atualizacao do canto superior fora da principal, dentro da aba = Mais -->
+<style id="atualizacao-aba-css">
+#aa-fab{display:none!important}
+.natual-mais-btn{width:100%;margin:8px 0;padding:14px;border:0;border-radius:14px;background:#eafff1;color:#0b5c2e;border:2px solid #128c4a!important;font-weight:900;font-size:16px;text-align:left;cursor:pointer}
+</style>
+<script id="atualizacao-aba-js">
+(function(){"use strict";if(window.__NATUAL_ABA__)return;window.__NATUAL_ABA__=1;
+function texto(e){return (e.textContent||"").replace(/\s+/g," ").trim()}
+function garantir(){
+ var box=document.getElementById("nmais-conteudo");if(!box)return;
+ if(document.getElementById("natual-aba-btn"))return;
+ // se ja existe item A Atualizacao dentro (Numeros), nao duplica
+ var existe=false;[...box.children].forEach(function(e){if(/^A • 🔄 Atualização$/.test(texto(e)))existe=true});
+ if(existe)return;
+ var b=document.createElement("button");b.type="button";b.id="natual-aba-btn";b.className="natual-mais-btn";b.textContent="A • 🔄 Atualização";
+ b.onclick=function(){
+  var f=document.getElementById("nmais-limpo");if(f)f.style.display="none";
+  setTimeout(function(){
+   var alvo=document.getElementById("aa-fab");
+   if(alvo){alvo.click();return}
+   var seg=null;document.querySelectorAll("button").forEach(function(e){if(!seg&&/Atualizações e segurança/.test(texto(e)))seg=e});
+   if(seg)seg.click();
+  },90);
+ };
+ var ref=null;[...box.children].forEach(function(e){if(!ref&&/Avisos de segurança/.test(texto(e)))ref=e});
+ if(ref)box.insertBefore(b,ref);else box.appendChild(b);
+}
+function iniciar(){garantir();setInterval(garantir,400);
+ try{new MutationObserver(function(){setTimeout(garantir,40)}).observe(document.body,{childList:true,subtree:true})}catch(e){}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",iniciar);else iniciar();
+})();
+</script>
 </body></html>
