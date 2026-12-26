@@ -1,11 +1,11 @@
 {
   "app": "Caça-Palavras AZ",
   "package": "com.cacapalavras.az.gesto",
-  "versionCode": 47,
-  "versionName": "1.32",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/caca-palavras-mais-esquerda.apk",
+  "versionCode": 48,
+  "versionName": "1.33",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/caca-palavras-termos-final.apk",
   "tamanho": 127517,
-  "sha256": "c8420836e6937aa1cf263c38995e0483082de91a8941ce51bc2c2178c8062c49",
+  "sha256": "ffb5b370e5e265ee88d92882e980fc2328a9443fd0c101270ba91d867b0f6bca",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
