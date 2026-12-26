@@ -1,11 +1,11 @@
 {
   "app": "Rádio Natal RN",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10052,
-  "versionName": "4.21",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-sem-tela-sync.apk",
-  "tamanho": 4830454,
-  "sha256": "452e9c54b9fe27928871dc7f7d97c92d161da65b77c9a7310b48085ffc2f8bfd",
-  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
-  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
+  "versionCode": 10053,
+  "versionName": "4.22",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-codigo-whatsapp.apk",
+  "tamanho": 4834550,
+  "sha256": "c38696609dd9717290d5facf827ead9c6b6875fa82eb1b5e701314c411510566",
+  "notas": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
+  "notes": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
