@@ -1,9 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.4/nilton-biblia-catolica.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.4/nilton-biblia-catolica-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.4/nilton-biblia-catolica-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-1.4/nilton-biblia-catolica-linux.tar.gz",
-  "notes": "📖 Bíblia Sagrada 1.4: 💻 Chromebook e PC Android — janela redimensionável no ChromeOS, mouse (clique/rodinha) e teclado (setas ◀ ▶ / PageUp / PageDown trocam de capítulo, Tab/Enter/Esc), APK universal x86_64+ARM para PC Android (ex.: sistemas baseados em LineageOS como o Capivo OS citado; sem certificação LineageOS 24/Android 17), PWA standalone Windows/Linux. ☰ Mais à esquerda abaixo do logo, 🌐 Idiomas A–Z (Español ainda indisponível), 💻 antes do 🛟 Suporte técnico: 84921591003 e 📜 Termos por último. 73 livros offline, letra até 25, admin só telefone + código WhatsApp, sair só manual. Android + Windows + Linux."
+  "app": "Nilton Bíblia Católica",
+  "package": "com.nilton.biblia.gesto",
+  "versionCode": 11,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-27-12/nilton-biblia-atualiza-sozinho.apk",
+  "tamanho": 3052373,
+  "sha256": "2f085d9c526c693075d801cf3f3b360a5cec7411f359621f02fa8b439d125801",
+  "notes": "Atualização automática: o aplicativo verifica sozinho se há versão nova (ao abrir, ao voltar, quando a internet volta e a cada 5 minutos), mostra o aviso bem visível e baixa conferindo o tamanho inteiro antes de instalar. Nunca expulsa nem desloga: você continua na sua conta e só toca em Atualizar quando o Android pedir. Funciona em qualquer rede: chip 2G, 3G, 4G e 5G de qualquer operadora e Wi-Fi 2,4 GHz e 5 GHz."
 }

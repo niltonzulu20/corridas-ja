@@ -1,9 +1,10 @@
 {
-  "versionCode": 33,
-  "versionName": "1.32",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-1.32/caca-palavras-az.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-1.32/caca-palavras-az-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-1.32/caca-palavras-az-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-1.32/caca-palavras-az-linux.tar.gz",
-  "notes": "💻 Chromebook e PC Android: janela redimensionável (ChromeOS/ARC e PC Android x86_64 e ARM, APK universal sem biblioteca nativa; ex. sistema baseado em LineageOS como o Capivo OS citado, sem certificação LineageOS 24/Android 17). 🖱️ Mouse arrastar ou clicar início/fim; ⌨️ Tab/setas/Enter/Esc. PWA standalone Windows/Linux. 🔤 Normal G e 👴 Idosos G: 10 palavras/fase, tela cheia. 🛟 Suporte técnico: 84921591003 na ☰ Mais antes dos 📜 Termos por último. Admin só telefone 84921591003 + código WhatsApp. 🔓 Cliente só sai manualmente. 🚫 Sem selfie. ☰ Mais esquerda. 🛡️ Bloqueador ligado. 🔄 Atualiza no app."
+  "app": "Caça-Palavras AZ",
+  "package": "com.cacapalavras.az.gesto",
+  "versionCode": 36,
+  "versionName": "1.22",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-27-12/caca-palavras-atualiza-sozinho.apk",
+  "tamanho": 90650,
+  "sha256": "1471b68fb5dfc7983b9afb566ba7fdec9a8c1e45cf022ff647f85b460a930b52",
+  "notes": "Atualização automática: o aplicativo verifica sozinho se há versão nova (ao abrir, ao voltar, quando a internet volta e a cada 5 minutos), mostra o aviso bem visível e baixa conferindo o tamanho inteiro antes de instalar. Nunca expulsa nem desloga: você continua na sua conta e só toca em Atualizar quando o Android pedir. Funciona em qualquer rede: chip 2G, 3G, 4G e 5G de qualquer operadora e Wi-Fi 2,4 GHz e 5 GHz."
 }

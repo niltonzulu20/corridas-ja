@@ -1,9 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.7/nilton-wifi.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.7/nilton-wifi-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.7/nilton-wifi-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-1.7/nilton-wifi-linux.tar.gz",
-  "notes": "📶 WIFI 2026/27 (PAGO) 1.7: 💻 Suporte a Chromebook (ChromeOS) e PC Android (Capivo OS/LineageOS, x86_64/ARM) — item na ☰ Mais, janela larga redimensionável, mouse e teclado (Tab/Enter/Esc), sem exigir tela de toque. 🛟 Suporte técnico: 84921591003 antes dos 📜 Termos, que continuam por último. Mantém login do cliente na Mais, conectar servidor, link contratado, sem planos (valor/dias manuais), painel de clientes, bloquear/desbloquear, Pix QR/copia-e-cola, guia completo, exportar MikroTik, admin só telefone 84921591003 + código WhatsApp, atualização automática + verificador na Mais. Android + Windows + Linux."
+  "app": "Nilton Wi-Fi",
+  "package": "com.nilton.wifi.gesto",
+  "versionCode": 14,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-27-12/nilton-wifi-atualiza-sozinho.apk",
+  "tamanho": 189265,
+  "sha256": "34b92a2fafd68bf407a6383e70fa73e1ea4f50b509e5419f8182058832dc0f6a",
+  "notes": "Atualização automática: o aplicativo verifica sozinho se há versão nova (ao abrir, ao voltar, quando a internet volta e a cada 5 minutos), mostra o aviso bem visível e baixa conferindo o tamanho inteiro antes de instalar. Nunca expulsa nem desloga: você continua na sua conta e só toca em Atualizar quando o Android pedir. Funciona em qualquer rede: chip 2G, 3G, 4G e 5G de qualquer operadora e Wi-Fi 2,4 GHz e 5 GHz."
 }
