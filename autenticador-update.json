@@ -1,11 +1,11 @@
 {
   "app": "Nilton Autenticador",
   "package": "com.nilton.autenticador.gesto",
-  "versionCode": 24,
-  "versionName": "1.15",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-sem-tela-sync.apk",
-  "tamanho": 312168,
-  "sha256": "b0d157080f38972e08619c15bfc495a38ae3e8ce5d1b41f3eb12b35a6dde0006",
-  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
-  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
+  "versionCode": 25,
+  "versionName": "1.16",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-codigo-whatsapp.apk",
+  "tamanho": 316264,
+  "sha256": "388aae4816bdce664fa3904c8f603dadbc968f8436202076bea9946f4a7c7e52",
+  "notas": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
+  "notes": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
