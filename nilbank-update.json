@@ -1,11 +1,11 @@
 {
   "app": "NILBANK",
   "package": "com.nilton.nilbank",
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilbank.apk",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilbank-mais-esquerda.apk",
   "tamanho": 74275,
   "sha256": "7ccad8af55b1bbddae285048e4c255ff19798e0120e14e245ce4fbb9e3161cc0",
-  "notas": "NILBANK 1.0 - aplicativo de demonstracao, nao e banco real.",
-  "notes": "NILBANK 1.0 - demo app, not a real bank."
+  "notas": "Mais-esquerda: NILBANK 1.2 - aplicativo de demonstracao, nao e banco real. Tempo indeterminado, APK sem vencimento.",
+  "notes": "Mais-esquerda: NILBANK 1.2 - demo app, not a real bank."
 }
