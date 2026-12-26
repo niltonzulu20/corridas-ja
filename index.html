@@ -3879,4 +3879,81 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 garantir();forcar();setInterval(function(){garantir();forcar()},150);
 })();
 </script>
+
+<!-- teclado-celular-todos-v1: digitar sempre com o teclado do celular -->
+<style id="teclado-celular-css">
+#kb16,#kbGlobal,#secTeclado{display:none!important}
+body.kb16-aberto{padding-bottom:0!important}
+body.kbGlobalAberto{padding-bottom:0!important}
+</style>
+<script id="teclado-celular-js">
+(function(){
+"use strict";
+function modo(el){
+ var t=((el.getAttribute&&el.getAttribute("type"))||"").toLowerCase();
+ var id=((el.id||"")+" "+(el.name||"")+" "+(el.getAttribute&&el.getAttribute("placeholder")||"")).toLowerCase();
+ if(t==="tel"||/whatsapp|telefone|celular|fone/.test(id))return"tel";
+ if(t==="email"||/e-?mail/.test(id))return"email";
+ if(t==="number"||/^(pin|codigo|código)/.test(id.trim()))return"numeric";
+ if(t==="url"||/url|link|site/.test(id))return"url";
+ if(t==="search"||/busc|pesquis|procur/.test(id))return"search";
+ return"text";
+}
+function liberar(el){
+ if(!el||!/^(INPUT|TEXTAREA)$/.test(el.tagName||""))return;
+ var t=((el.getAttribute("type"))||"").toLowerCase();
+ if(/^(file|checkbox|radio|hidden|range|color|date|time|datetime-local|month|week)$/.test(t))return;
+ if(el.readOnly||el.disabled)return;
+ var m=(el.getAttribute("inputmode")||"").toLowerCase();
+ if(!m||m==="none")el.setAttribute("inputmode",modo(el));
+ if(el.dataset&&el.dataset.kbInputmode!==undefined)delete el.dataset.kbInputmode;
+}
+function liberarTodos(){document.querySelectorAll("input,textarea").forEach(liberar)}
+function esconderInternos(){
+ ["kb16","kbGlobal","secTeclado"].forEach(function(id){var e=document.getElementById(id);if(e){if(e.style.display!=="none")e.style.setProperty("display","none","important");if(e.classList.contains("aberto")||e.classList.contains("open"))e.classList.remove("aberto","open")}});
+ document.body.classList.remove("kb16-aberto","kbGlobalAberto");
+}
+function focarNativo(el){
+ liberar(el);esconderInternos();
+ try{el.focus({preventScroll:false})}catch(e){try{el.focus()}catch(_){}}
+}
+/* Chat: teclado proprio nao abre; emoji/livrinho continuam */
+var toggleOrig=window.togglePainelTexto;
+if(typeof toggleOrig==="function"&&!toggleOrig.__celular){
+ window.togglePainelTexto=function(sec){
+  if(sec==="teclado"){
+   try{if(typeof window.fecharPainelTexto==="function")window.fecharPainelTexto()}catch(e){}
+   var el=document.getElementById("msgTxt");if(el)focarNativo(el);return;
+  }
+  var r=toggleOrig.apply(this,arguments);
+  var el2=document.getElementById("msgTxt");if(el2&&el2.getAttribute("inputmode")==="none")el2.setAttribute("inputmode","text");
+  esconderInternos();return r;
+ };
+ window.togglePainelTexto.__celular=1;
+}
+window.mostrarTecladoInterno=function(){var el=document.getElementById("msgTxt");if(el)focarNativo(el)};
+window.abrirTecladoMensagem=function(){var el=document.getElementById("msgTxt");if(el)focarNativo(el)};
+window.abrirTecladoGlobal=function(el){if(el)focarNativo(el)};
+window.ligarTecladoClienteAdmin=function(){};
+/* Autenticador: teclado interno nao abre */
+if(window.__teclado16){
+ window.__teclado16.abrir=function(el){if(el)focarNativo(el)};
+ window.__teclado16.fechar=function(){esconderInternos()};
+}
+document.addEventListener("focusin",function(ev){liberar(ev.target);esconderInternos()},true);
+document.addEventListener("click",function(ev){
+ var el=ev.target&&ev.target.closest?ev.target.closest("input,textarea"):null;
+ if(el&&!el.readOnly&&!el.disabled)liberar(el);
+},true);
+try{
+ var pendente=false;
+ new MutationObserver(function(){
+  if(pendente)return;pendente=true;
+  setTimeout(function(){pendente=false;liberarTodos();esconderInternos()},400);
+ }).observe(document.body,{childList:true,subtree:true});
+}catch(e){}
+liberarTodos();esconderInternos();
+window.__tecladoCelular={liberar:liberar,liberarTodos:liberarTodos,focar:focarNativo};
+})();
+</script>
 </body></html>
