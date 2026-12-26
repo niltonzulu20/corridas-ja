@@ -1,10 +1,10 @@
 {
   "app": "Nilton Wi-Fi",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 41,
-  "versionName": "3.12",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-chromebook-pc.apk",
-  "tamanho": 320352,
-  "sha256": "8f45904890e2e8d5a3a188b8e8086a81fd304c58d8343f9b11e1ba83676fa1f3",
-  "notes": "Atualizacao automatica tambem no Chromebook e PC Android: tela grande responsiva, teclado (Enter/Esc/Tab/foco), mouse (hover/clique), aviso imediato ao abrir/entrar sem expulsar da conta, instalacao por cima sem apagar dados. Tempo indeterminado, APK nao vence."
+  "versionCode": 43,
+  "versionName": "3.14",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-por-cima.apk",
+  "tamanho": 324448,
+  "sha256": "78494d24304f0c60ec7c525129c5b01413ff87578d0308ac62094b4168cbbb82",
+  "notes": "Atualiza por cima: mesmo pacote e mesma chave da versao anterior, versionCode maior, nao cria outro APK nem duplica, mantem os dados. Se ainda houver icone antigo duplicado de antes das atualizacoes, desinstalar so o antigo uma unica vez (passo a passo no = Mais, letra A). Conta em no maximo 2 aparelhos: o terceiro nao entra ate sair de um dos atuais, lista de aparelhos na sincronizacao, sair so deste aparelho libera 1 vaga, os 2 nunca sao expulsos, admin e usuario sincronizam sempre. Modo claro/escuro deslizante sol/lua na aba = Mais A-Z letra M (esquerda claro, direita escuro, toque alterna), salvo neste aparelho. Termos A-Z letra T: exclusao/banimento sem aviso previo por furto ou compartilhar com nao titular, maximo 2 aparelhos terceiro nao entra, tentativa com CPF diferente pode banir, verificacao nome/email/CPF/numero de contato mascarado via Google/Microsoft sem expor CPF inteiro, lembrete de aceite para cadastrados. Atualizacao automatica imediata ao abrir sem expulsar. Suporte e atualizacoes por 5 anos, aviso em ate 2 segundos ao abrir ou quando a internet voltar, sempre, sem expulsar. Sincronizacao automatica em segundo plano, sem botao visivel. Tempo indeterminado, APK nao vence. Transmitir para TV tipo Chromecast na aba = Mais letra T, permissao antes, depende do aparelho/TV na mesma rede."
 }

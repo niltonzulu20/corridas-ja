@@ -1,10 +1,10 @@
 {
   "app": "Nilton Números Virtuais",
   "package": "com.nilton.numeros",
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-brasil-preco.apk",
-  "tamanho": 82464,
-  "sha256": "8e11187d5575516e4d0541ffb53d7a2055585ba32c2e7143370b7daddce87e4f",
-  "notes": "Numeros so do Brasil (+55): admin cria cada numero dentro do APK escolhendo estado (27 UF A-Z) e DDD e colocando o preco de cada um; cliente escolhe estado/DDD, ve preco de cada numero (inteiro so o admin ve), paga Pix daquele preco, numero fica reservado e admin confirma/entrega. Logo centralizado no topo, barra = Mais do lado direito A-Z com Verificar atualizacao e Sair por ultimo. Atualizacao automatica imediata ao abrir para todos, sem expulsar. Gesto invisivel corrigido: desenhar toque/mouse, criar/confirmar/entrar, traco invisivel. Honesto: numero ficticio/exemplo nao vende nem registra conta real; precisa numero real do estoque/provedor. Tempo indeterminado, APK nao vence."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-2-aparelhos.apk",
+  "tamanho": 86563,
+  "sha256": "d84cd8a68bd6a1c91ea540cf1b0489fa048eb2ae71c651f369ada9f0cf4fb1ea",
+  "notes": "Conta em no maximo 2 aparelhos: o terceiro nao entra ate sair de um dos atuais, lista de aparelhos na sincronizacao, sair so deste aparelho libera 1 vaga, os 2 nunca sao expulsos, admin e usuario sincronizam sempre. Modo claro/escuro deslizante sol/lua na aba = Mais A-Z letra M (esquerda claro, direita escuro, toque alterna), salvo neste aparelho. Termos A-Z letra T: exclusao/banimento sem aviso previo por furto ou compartilhar com nao titular, maximo 2 aparelhos terceiro nao entra, tentativa com CPF diferente pode banir, verificacao nome/email/CPF/numero de contato mascarado via Google/Microsoft sem expor CPF inteiro, lembrete de aceite para cadastrados. Atualizacao automatica imediata ao abrir sem expulsar. Suporte e atualizacoes por 5 anos, aviso em ate 2 segundos ao abrir ou quando a internet voltar, sempre, sem expulsar. Sincronizacao automatica em segundo plano, sem botao visivel. Tempo indeterminado, APK nao vence. Transmitir para TV tipo Chromecast na aba = Mais letra T, permissao antes, depende do aparelho/TV na mesma rede."
 }

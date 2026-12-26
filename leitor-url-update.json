@@ -1,10 +1,10 @@
 {
   "app": "Leitor URL",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 58,
-  "versionName": "4.19",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-chromebook-pc.apk",
-  "tamanho": 221729,
-  "sha256": "05758ba49f77c6c45eb7eef5524d37313a3ae2509d73df70e92b157c5f28e329",
-  "notes": "Atualizacao automatica tambem no Chromebook e no PC Android: tela grande responsiva, janela redimensionavel, mouse (hover/clique) e teclado (Enter atualiza, Escape fecha, foco visivel). Aviso imediato ao abrir/entrar, sem expulsar da conta, em qualquer rede. Tempo indeterminado, APK nao vence."
+  "versionCode": 59,
+  "versionName": "4.20",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-2-aparelhos.apk",
+  "tamanho": 225825,
+  "sha256": "d2a36b6a06de92a0007d8866e7f429f6c98d4b6b6845818b0ee66aac727910e9",
+  "notes": "Conta em no maximo 2 aparelhos: o terceiro nao entra ate sair de um dos atuais, lista de aparelhos na sincronizacao, sair so deste aparelho libera 1 vaga, os 2 nunca sao expulsos, admin e usuario sincronizam sempre. Modo claro/escuro deslizante sol/lua na aba = Mais A-Z letra M (esquerda claro, direita escuro, toque alterna), salvo neste aparelho. Termos A-Z letra T: exclusao/banimento sem aviso previo por furto ou compartilhar com nao titular, maximo 2 aparelhos terceiro nao entra, tentativa com CPF diferente pode banir, verificacao nome/email/CPF/numero de contato mascarado via Google/Microsoft sem expor CPF inteiro, lembrete de aceite para cadastrados. Atualizacao automatica imediata ao abrir sem expulsar. Suporte e atualizacoes por 5 anos, aviso em ate 2 segundos ao abrir ou quando a internet voltar, sempre, sem expulsar. Sincronizacao automatica em segundo plano, sem botao visivel. Tempo indeterminado, APK nao vence. Transmitir para TV tipo Chromecast na aba = Mais letra T, permissao antes, depende do aparelho/TV na mesma rede."
 }
