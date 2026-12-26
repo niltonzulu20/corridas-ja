@@ -3838,4 +3838,45 @@ function ligar(){
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",ligar);else ligar();
 })();
 </script>
+
+
+
+
+<!-- organizado-print-todos-v1: como print Numeros -->
+<style id="organizado-print-css">
+#nlim-mais-btn{position:fixed!important;left:10px!important;right:auto!important;top:calc(10px + env(safe-area-inset-top,0px))!important;bottom:auto!important;transform:none!important;z-index:2147483646!important;background:#0b5ce6!important;color:#fff!important;border:2px solid #fff!important;border-radius:12px!important;padding:10px 14px!important;font-weight:900!important;font-size:15px!important;box-shadow:0 4px 14px rgba(0,0,0,.35)!important;width:auto!important;height:auto!important}
+#nmais-limpo{justify-content:flex-start!important}
+#nmais-limpo .nmais-card{margin-left:0!important;margin-right:auto!important}
+#norg-update{position:fixed!important;right:10px!important;left:auto!important;top:calc(10px + env(safe-area-inset-top,0px))!important;bottom:auto!important;width:auto!important;height:auto!important;margin:0!important;transform:none!important;z-index:2147483646!important;background:#111827!important;color:#fff!important;border:2px solid #fff!important;border-radius:999px!important;padding:10px 14px!important;font-weight:900!important;font-size:14px!important;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+#btnMais,#maisTab,#cpBtn,#ncSenhaBtn,#ncSairWebBtn,#ncSiteBtn{display:none!important}
+#fab{top:calc(64px + env(safe-area-inset-top,0px))!important;right:10px!important;left:auto!important;bottom:auto!important}
+</style>
+<script id="organizado-print-js">
+(function(){"use strict";if(window.__NORG_PRINT__)return;window.__NORG_PRINT__=1;
+function texto(e){return (e.textContent||"").replace(/\s+/g," ").trim()}
+function atualizar(){
+ var alvo=document.getElementById("aa-fab");
+ if(alvo){alvo.click();return}
+ var seg=null;document.querySelectorAll("button").forEach(function(e){if(!seg&&(/Atualizações e segurança/.test(texto(e))||/^A • 🔄 Atualização$/.test(texto(e))))seg=e});
+ if(seg)seg.click();else alert("Não foi possível abrir o verificador agora. Confira a internet e tente de novo.");
+}
+function forcar(){
+ var m=document.getElementById("nlim-mais-btn");
+ if(m){m.style.setProperty("position","fixed","important");m.style.setProperty("left","10px","important");m.style.setProperty("right","auto","important");m.style.setProperty("top","calc(10px + env(safe-area-inset-top,0px))","important");m.style.setProperty("bottom","auto","important")}
+ var u=document.getElementById("norg-update");
+ if(u){u.style.setProperty("position","fixed","important");u.style.setProperty("right","10px","important");u.style.setProperty("left","auto","important");u.style.setProperty("top","calc(10px + env(safe-area-inset-top,0px))","important");u.style.setProperty("width","auto","important");u.style.setProperty("margin","0","important")}
+}
+function garantir(){
+ if(!document.getElementById("norg-update")){
+  var b=document.createElement("button");b.type="button";b.id="norg-update";b.textContent="🔄 Atualização";b.onclick=atualizar;document.body.appendChild(b);
+ }
+ // Wi-Fi: botao flutuante Cliente desce para nao cobrir o topo organizado
+ document.querySelectorAll("button").forEach(function(e){
+  if(texto(e)==="➕ Cliente"&&getComputedStyle(e).position==="fixed"){e.style.top="64px";e.style.right="10px"}
+ });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",garantir);else garantir();
+garantir();forcar();setInterval(function(){garantir();forcar()},150);
+})();
+</script>
 </body></html>
