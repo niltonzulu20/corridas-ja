@@ -1,11 +1,11 @@
 {
   "app": "Nilton Bíblia Católica",
   "package": "com.nilton.biblia.gesto",
-  "versionCode": 22,
-  "versionName": "1.13",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-mais-esquerda.apk",
+  "versionCode": 23,
+  "versionName": "1.14",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-termos-final.apk",
   "tamanho": 3089252,
-  "sha256": "d5e0b174fc1b79fc2ceec67258177076430954ab265d3000c27f545c768e4309",
+  "sha256": "c9f68ff0a58ef65122abff296bdae1bc292e0a84de41b0cc2540b668e89001b0",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
