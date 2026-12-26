@@ -1,10 +1,10 @@
 {
   "app": "Nilton Telegram",
   "package": "com.nilton.telegram",
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-chromebook.apk",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-mais-az.apk",
   "tamanho": 136369,
-  "sha256": "efaf2754fd7b79928bbda1386c3832df528f3d78fb68d9c13979d33aaacf3961",
-  "notes": "Nilton Telegram vc2 (1.1): atualizacao automatica imediata na primeira fonte, sem snooze, sem throttle, sem expulsar da conta, checker protegido para nunca travar a abertura, modal com Enter/Escape/foco, tela grande Chromebook/PC com mouse e teclado, mesma conta do Nilton Chat. Tempo indeterminado, APK nao vence."
+  "sha256": "aed7515d76f89a830bd281e6ee637db96dd78bf937714a7c03fa2b9143b6548c",
+  "notes": "Nilton Telegram vc3 (1.2): menu = Mais organizado de A a Z com guias de letra (B, C, M, N, P, T, V) e Sair da conta sempre por ultimo, com confirmacao e sem apagar conversas; botao Mais (tres pontinhos) abre o mesmo painel A-Z. Preserva organizacao tipo Telegram X, canais, grupos, chamadas com permissao, gesto invisivel, facial, PIN, codigo SMS/WhatsApp, senha minusculas/MAIUSCULAS, mesma conta e servidor do Nilton Chat, sincronizacao codigo 6 digitos + QR, controle dos pais so admin, atualizacao automatica imediata sem expulsar, Chromebook/PC Android. Tempo indeterminado, APK nao vence."
 }
