@@ -1,11 +1,11 @@
 {
   "app": "Rádio Natal RN",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10055,
-  "versionName": "4.24",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-mais-esquerda.apk",
+  "versionCode": 10056,
+  "versionName": "4.25",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-termos-final.apk",
   "tamanho": 4834550,
-  "sha256": "beeaec07b573cfb3647e79abd61bceb35f95fdc4bb07e5cab9ed2d5e9b64c619",
+  "sha256": "3574e4c6df569179ad09868c0abe1b66592f896547c38ab1b0892ae319661338",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
