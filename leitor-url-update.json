@@ -1,11 +1,11 @@
 {
   "app": "Leitor URL",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 62,
-  "versionName": "4.23",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-codigo-whatsapp.apk",
+  "versionCode": 64,
+  "versionName": "4.25",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-mais-esquerda.apk",
   "tamanho": 234017,
   "sha256": "1d635c1e765eed9a155e28878737e5cf6a93455fe8691f57fd2fc0b50402b3db",
-  "notas": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
-  "notes": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
+  "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
+  "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
