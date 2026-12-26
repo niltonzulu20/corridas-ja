@@ -1,11 +1,11 @@
 {
   "app": "Rádio Natal RN",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10056,
-  "versionName": "4.25",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-termos-final.apk",
-  "tamanho": 4834550,
-  "sha256": "3574e4c6df569179ad09868c0abe1b66592f896547c38ab1b0892ae319661338",
+  "versionCode": 10057,
+  "versionName": "4.26",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-termos-so-mais.apk",
+  "tamanho": 4838646,
+  "sha256": "f77354a57902e6ae0afd7b4a5fddeb26161af1b3f16da5c5c679ad257b9748e3",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
