@@ -1,10 +1,10 @@
 {
   "app": "Nilton Wi-Fi",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 35,
-  "versionName": "3.6",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-qr-fixo.apk",
+  "versionCode": 36,
+  "versionName": "3.7",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-qr-valido.apk",
   "tamanho": 312160,
-  "sha256": "96c8f81ffab4aef70fa3f3d6f880a0ce4651e23701e5819caf136e32b1c1f118",
-  "notes": "QR unico fixo que nao muda para conexao via APK+site certo https://niltonchat.com.br, site ja colocado no espaco Servidor do admin para conexao direta, QR decodificado e conferido, rede Wi-Fi nome/senha em texto abaixo, Corrigir QR visivel, sem acesso via chip. Cadastro no site acessa APK e meu Wi-Fi, Pix R$30 nao pago, isento liberado, admin online/offline. Se dominio nao hospedado, QR abre endereco e portal dentro APK funciona sem travar. Tempo indeterminado."
+  "sha256": "1756b554e3731c8923e659b6573fa62203ddb9b8b11ef4ee85986b5a54768b9a",
+  "notes": "QR unico fixo em formato valido Wi-Fi WIFI:T:WPA para scanner ler a rede Nilton Wi-Fi e oferecer Conectar, decodificado e conferido, nome/senha exatos abaixo, Corrigir tudo automaticamente, botoes flutuantes nao cobrem. Site https://niltonchat.com.br no espaco Servidor admin com teste conexao direta online/offline honesto; servidor Google so confere internet, nao cria Wi-Fi. Cadastro site acessa APK/Wi-Fi, Pix R$30, isento, admin, sem chip. Tempo indeterminado."
 }
