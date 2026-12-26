@@ -1,10 +1,10 @@
 {
   "app": "Nilton Wi-Fi",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 38,
-  "versionName": "3.9",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-sincroniza2.apk",
+  "versionCode": 39,
+  "versionName": "3.10",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-icones-fixos.apk",
   "tamanho": 316256,
-  "sha256": "8bd05e465ddb55e6fc4248159b2becadfbf1532041b72a9871efb7be05498687",
-  "notes": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
+  "sha256": "8d70710ba9c2d68d46cf6be44af35874d4d59892a0b009bcba7a3a9669cd5844",
+  "notes": "Icones pausados e fixos, sem piscar e sem animacao pulsando. Sincronizacao entre aparelhos, QR valido fixo, cadastro no site acessa APK/Wi-Fi, Pix R$30, contato isento, admin online/offline, sem acesso via chip, WPA3, controle dos pais. Atualizacao automatica sem expulsar. Tempo indeterminado, APK nao vence."
 }
