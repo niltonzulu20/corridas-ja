@@ -1,10 +1,10 @@
 {
   "app": "Nilton Autenticador",
   "package": "com.nilton.autenticador.gesto",
-  "versionCode": 17,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-controle-pais.apk",
-  "tamanho": 283481,
-  "sha256": "2209154a78ed95cc49d7bcdef8d78a3300b100cd5a92b5763812feeb831941b3",
-  "notes": "Controle dos pais: só o administrador configura (com a segurança que já existe), cliente e criança não desligam. Bloqueia adulto/pornografia, apostas, drogas, violência extrema, golpe/phishing, vírus/malware e download perigoso, por palavra/domínio e lista manual do administrador (adicionar, remover e liberar). Site bloqueado não abre, mostra aviso em português e fica registrado com site e data/hora para o administrador. Vale dentro do aplicativo; fora, no navegador, não controla. Conexão sempre: Wi-Fi 2,4 GHz e 5 GHz e chip 2G, 3G, 4G e 5G de qualquer operadora, no uso e na atualização automática, sem recusar rede lenta e sem expulsar o cliente da conta."
+  "versionCode": 18,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-sincroniza.apk",
+  "tamanho": 299880,
+  "sha256": "0122d420ace08118b3c024d047f184d98d7f91f6f7dc2b5e348383be82089d54",
+  "notes": "Sincronizacao da conta corrigida: botao Sincronizar minha conta visivel em todos os aparelhos (inclusive Redmi 13 Pro), codigo de 6 digitos + QR sempre aparece, digitar codigo de outro aparelho, aceitar conexao sem expulsar, admin e cliente sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, aparelhos abertos e online. Tempo indeterminado, APK nao vence."
 }

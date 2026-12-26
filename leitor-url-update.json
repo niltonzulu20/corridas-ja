@@ -1,10 +1,10 @@
 {
   "app": "Leitor URL",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 54,
-  "versionName": "4.15",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-pais.apk",
-  "tamanho": 205345,
-  "sha256": "42fe6f74519e6f0c5855e6d6e9e411fa38f066f0ef7e99a3d9374bbdd7361ce3",
-  "notes": "Controle dos pais (admin): painel so do administrador com a seguranca existente, cliente/crianca nao desliga. Bloqueia dentro do aplicativo adulto/pornografia, apostas, drogas, violencia extrema, golpe/phishing, virus/malware e download perigoso, por palavra/dominio e lista manual do admin (adicionar/remover/liberar). URL bloqueada nao abre: tela Site bloqueado pelo controle dos pais, com registro site+data/hora para o admin. Vale dentro do aplicativo; fora, no navegador, nao controla. Conexao sempre Wi-Fi 2,4/5 GHz e chip 2G/3G/4G/5G de qualquer operadora, sem recusar rede lenta e sem expulsar. Atualizacao automatica sem expulsar, como na vc53."
+  "versionCode": 55,
+  "versionName": "4.16",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-sincroniza.apk",
+  "tamanho": 217633,
+  "sha256": "9563a1ea26fda73fa6bb363f15605eeaae705bc575760e3461cd7f0c49319e44",
+  "notes": "Sincronizacao da conta corrigida: botao Sincronizar minha conta visivel em todos os aparelhos (inclusive Redmi 13 Pro), codigo de 6 digitos + QR sempre aparece, digitar codigo de outro aparelho, aceitar conexao sem expulsar, admin e cliente sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, aparelhos abertos e online. Tempo indeterminado, APK nao vence."
 }

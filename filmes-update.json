@@ -1,10 +1,10 @@
 {
   "app": "Nilton Filmes e Séries",
   "package": "com.nilton.filmes",
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-filmes-series.apk",
-  "tamanho": 37409,
-  "sha256": "27b8e24f01e9d9d8cefe54b0508fa52a6dc974c1f362ed6c422a0853dff35cc3",
-  "notes": "Organização tipo TV: Minha lista, Continue assistindo, Filmes, Séries e Novelas, busca e detalhes. Sem conteúdo pirata: admin adiciona títulos e links legais. Gesto invisível, controle dos pais do admin, atualização automática que só avisa e nunca expulsa, conexões 2G/3G/4G/5G e Wi-Fi 2,4/5 GHz. APK sem vencimento, tempo indeterminado."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-filmes-sincroniza.apk",
+  "tamanho": 49697,
+  "sha256": "ba70ef8d331afa833882888350818e05798b424c0a1e64640b2aa1cabf4bb8f2",
+  "notes": "Sincronizacao da conta corrigida: botao Sincronizar minha conta visivel em todos os aparelhos (inclusive Redmi 13 Pro), codigo de 6 digitos + QR sempre aparece, digitar codigo de outro aparelho, aceitar conexao sem expulsar, admin e cliente sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, aparelhos abertos e online. Tempo indeterminado, APK nao vence."
 }

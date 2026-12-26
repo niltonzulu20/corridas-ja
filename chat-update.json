@@ -1,8 +1,8 @@
 {
-  "versionCode": 129,
-  "versionName": "2.98",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-site.apk",
-  "tamanho": 505049,
-  "sha256": "79772d46f10f1922a5f057a3cb2e10175a66433ba0e3f83997c8627b74fa0782",
-  "notas": "Site niltonchat.com.br dentro do Nilton Chat: portal embutido, estado da conexao, atualizacao automatica tambem no site, sem expulsar e sem travas. Controle dos pais preservado."
+  "versionCode": 130,
+  "versionName": "2.99",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-sincroniza.apk",
+  "tamanho": 509166,
+  "sha256": "f9dc5ebddcb53041e9f16b2a2dd0f5f7030eef7132f356987f186d19d8eedc57",
+  "notas": "Sincronizacao da conta corrigida: botao Sincronizar minha conta visivel em todos os aparelhos (inclusive Redmi 13 Pro), codigo de 6 digitos + QR sempre aparece, digitar codigo de outro aparelho, aceitar conexao sem expulsar, admin e cliente sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, aparelhos abertos e online. Tempo indeterminado, APK nao vence."
 }
