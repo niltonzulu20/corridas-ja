@@ -1,11 +1,11 @@
 {
   "app": "Nilton Telegram",
   "package": "com.nilton.telegram",
-  "versionCode": 13,
-  "versionName": "1.12",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-mais-esquerda.apk",
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-termos-final.apk",
   "tamanho": 156849,
-  "sha256": "35d4dff36e1675c2fc9f1867942dc4f99ead35d425102260ab034f96c1ff5428",
+  "sha256": "c5eb4f200bbdf3eb6dca595b5ca0da2797ca4a8827c54586a09b2d3cc40ce2c6",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
