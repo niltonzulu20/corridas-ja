@@ -1,10 +1,10 @@
 {
   "app": "Nilton Números Virtuais",
   "package": "com.nilton.numeros",
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-chromebook-pc.apk",
-  "tamanho": 66083,
-  "sha256": "09d16dbad775a4db9c763c11784b5f4ef7cce2c5fba2f7c796787388e1bea147",
-  "notes": "Atualizacao automatica tambem no Chromebook e no PC Android: tela grande responsiva, janela redimensionavel, mouse (hover/clique) e teclado (Enter atualiza, Escape fecha, foco visivel). Aviso imediato ao abrir/entrar, sem expulsar da conta, em qualquer rede. Tempo indeterminado, APK nao vence. Cadastro WhatsApp brasileiro, aquisicao R$15, Pix do admin, provedor/estoque e Meus produtos preservados; sem provedor/estoque fica aguardando, sem numero inventado."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-brasil-preco.apk",
+  "tamanho": 82464,
+  "sha256": "8e11187d5575516e4d0541ffb53d7a2055585ba32c2e7143370b7daddce87e4f",
+  "notes": "Numeros so do Brasil (+55): admin cria cada numero dentro do APK escolhendo estado (27 UF A-Z) e DDD e colocando o preco de cada um; cliente escolhe estado/DDD, ve preco de cada numero (inteiro so o admin ve), paga Pix daquele preco, numero fica reservado e admin confirma/entrega. Logo centralizado no topo, barra = Mais do lado direito A-Z com Verificar atualizacao e Sair por ultimo. Atualizacao automatica imediata ao abrir para todos, sem expulsar. Gesto invisivel corrigido: desenhar toque/mouse, criar/confirmar/entrar, traco invisivel. Honesto: numero ficticio/exemplo nao vende nem registra conta real; precisa numero real do estoque/provedor. Tempo indeterminado, APK nao vence."
 }
