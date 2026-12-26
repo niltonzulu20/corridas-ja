@@ -1,11 +1,11 @@
 {
   "app": "Nilton Telegram",
   "package": "com.nilton.telegram",
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-sem-tela-sync.apk",
-  "tamanho": 148657,
-  "sha256": "ef601c7b903c97755d5fe4fc6b92000cc441e7bdda91f553149ce83526a1b6d7",
-  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
-  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-codigo-whatsapp.apk",
+  "tamanho": 152753,
+  "sha256": "c281fa2a1a825b3a47a0774b45bb2e8e88293e1b9ed2d8f8baf4fe873cf44100",
+  "notas": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
+  "notes": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
