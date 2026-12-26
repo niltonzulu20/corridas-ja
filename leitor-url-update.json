@@ -1,11 +1,11 @@
 {
   "app": "Leitor URL",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 65,
-  "versionName": "4.26",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-termos-final.apk",
-  "tamanho": 234017,
-  "sha256": "9172bca6ce7a12ec70f4f9720da8cc8b664e7577d534eeb385a38e3bbf2b35fd",
+  "versionCode": 66,
+  "versionName": "4.27",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-termos-so-mais.apk",
+  "tamanho": 238113,
+  "sha256": "a1fe57d5ac2ceb81389b4907f75e30719f439e25f004119cc54d9d4574078f51",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
