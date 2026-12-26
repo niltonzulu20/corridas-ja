@@ -1,9 +1,9 @@
 {
-  "versionCode": 137,
-  "versionName": "2.106",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-sem-tela-sync.apk",
-  "tamanho": 525550,
-  "sha256": "2c0a0c35fd00acbe82c7f8db5fb61c6ef545b66d7d4f812ab9c4b93372d51bac",
-  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
+  "versionCode": 138,
+  "versionName": "2.107",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-codigo-whatsapp.apk",
+  "tamanho": 529646,
+  "sha256": "2bfe01cb014f7caaedd628164d18dd546b75678e0b13e73166eaa7a7e43d471d",
+  "notas": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "package": "com.nilton.chat.novo"
 }
