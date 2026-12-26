@@ -1,11 +1,11 @@
 {
   "app": "Nilton Autenticador",
   "package": "com.nilton.autenticador.gesto",
-  "versionCode": 28,
-  "versionName": "1.19",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-termos-final.apk",
+  "versionCode": 29,
+  "versionName": "1.20",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-termos-so-mais.apk",
   "tamanho": 316264,
-  "sha256": "509d1a2b2284e1b34d2a3cd7620771f2fb00962808d5483b0f2b02689c1d303d",
+  "sha256": "f2fb456ad62bd2f189c33b560d0bbdda88c794bdc9385c4f629348bae9d66ae4",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
