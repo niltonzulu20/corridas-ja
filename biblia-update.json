@@ -1,10 +1,11 @@
 {
   "app": "Nilton Bíblia Católica",
   "package": "com.nilton.biblia.gesto",
-  "versionCode": 18,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-por-cima.apk",
-  "tamanho": 3081060,
-  "sha256": "335a01bac844ed67572cbb26414b4393b0111a4df63e8ad8853a95eb9c06c99f",
-  "notes": "Atualiza por cima: mesmo pacote e mesma chave da versao anterior, versionCode maior, nao cria outro APK nem duplica, mantem os dados. Se ainda houver icone antigo duplicado de antes das atualizacoes, desinstalar so o antigo uma unica vez (passo a passo no = Mais, letra A). Conta em no maximo 2 aparelhos: o terceiro nao entra ate sair de um dos atuais, lista de aparelhos na sincronizacao, sair so deste aparelho libera 1 vaga, os 2 nunca sao expulsos, admin e usuario sincronizam sempre. Modo claro/escuro deslizante sol/lua na aba = Mais A-Z letra M (esquerda claro, direita escuro, toque alterna), salvo neste aparelho. Termos A-Z letra T: exclusao/banimento sem aviso previo por furto ou compartilhar com nao titular, maximo 2 aparelhos terceiro nao entra, tentativa com CPF diferente pode banir, verificacao nome/email/CPF/numero de contato mascarado via Google/Microsoft sem expor CPF inteiro, lembrete de aceite para cadastrados. Atualizacao automatica imediata ao abrir sem expulsar. Suporte e atualizacoes por 5 anos, aviso em ate 2 segundos ao abrir ou quando a internet voltar, sempre, sem expulsar. Sincronizacao automatica em segundo plano, sem botao visivel. Tempo indeterminado, APK nao vence. Transmitir para TV tipo Chromecast na aba = Mais letra T, permissao antes, depende do aparelho/TV na mesma rede."
+  "versionCode": 19,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-sem-tela-sync.apk",
+  "tamanho": 3085156,
+  "sha256": "17e7aba85667d0424f9638056a3c1fc4c75397ecb9453a76084665682c9719bd",
+  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
+  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
 }
