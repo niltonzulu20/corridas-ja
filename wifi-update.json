@@ -1,11 +1,11 @@
 {
   "app": "Nilton Wi-Fi",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 47,
-  "versionName": "3.18",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-mais-esquerda.apk",
+  "versionCode": 48,
+  "versionName": "3.19",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-termos-final.apk",
   "tamanho": 332640,
-  "sha256": "615696eb528027764fb4fbdb81a75c5c84065c6b5f27192c384c116b0bb3eed8",
+  "sha256": "838837dadcb9b6be338d65710fee0a336bba27f5df045fd88b3adacccdc4d99d",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
