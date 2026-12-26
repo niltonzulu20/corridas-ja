@@ -1,11 +1,10 @@
 {
   "app": "NILBANK",
   "package": "com.nilton.nilbank",
-  "versionCode": 5,
-  "versionName": "1.31",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilbank-termos-so-mais.apk",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilbank-mais-direita-v2.apk",
   "tamanho": 78371,
-  "sha256": "f5b8ba6feb27d81cff73e614acbd65462da71091d688ac33ea3cd647cf975c18",
-  "notas": "Mais-esquerda: NILBANK 1.2 - aplicativo de demonstracao, nao e banco real. Tempo indeterminado, APK sem vencimento.",
-  "notes": "Mais-esquerda: NILBANK 1.2 - demo app, not a real bank."
+  "sha256": "4ec76714d29a9fda1f77a8151239cc7c223987d383782c6c3c8a5a8bdf58aba8",
+  "notes": "Aba = Mais no outro lado, superior direito, painel abrindo da direita, em todos; resto igual (Corridas itens 1-7 inferior esquerdo e logo preservados; Termos SOMENTE no = Mais depois da engrenagem e antes de Sair). Tempo indeterminado, APK nao vence. Termos de uso SOMENTE na aba = Mais, depois da engrenagem Configuracoes e antes de Sair da conta; nada de Termos na pagina principal/central. Tempo indeterminado, APK nao vence. Termos de uso fora da parte centralizada da tela; no = Mais no final, antes de Sair da conta. Tempo indeterminado, APK nao vence. Aba = Mais no lado esquerdo; icones inferiores no superior direito sempre. Tempo indeterminado, APK nao vence. Aba = Mais no lado direito; icones inferiores no superior direito sempre. Tempo indeterminado, APK nao vence. NILBANK verde-limao vc1. OBSERVACAO: POR ENQUANTO NAO E BANCO REAL, demonstracao sem dinheiro/Pix/cartao real. Criar conta CPF/nome/email/celular, senha app 8+ letras e numeros, confirmar email, documento RG/CNH, selfie com permissao, contrato digital, analise ate 5 dias uteis. Saldo olho, depositar, transferir Pix simulado, pagar boleto, caixinhas, extrato, fatura. Area Pix chaves ate 5, limites dia/noite, agendado/recorrente, Pix credito aviso juros. Cartoes fisico ativar ultimos 4 + senha 4, virtual e temporario, aproximacao, bloquear, limite, construir limite, vencimento. Seguranca 3 senhas, biometria/facial com permissao, Modo Rua, alerta golpe, defesas, autorizacao celular, notificacoes, me roubaram. Investimentos, emprestimo, seguros, shopping, conta PJ, NILBANK+. Suporte tecnico (84) 92159-1003, nunca pede senha. Conectado servidor Nilton Chat Web, sincronizacao maximo 2 aparelhos, codigo confirmacao WhatsApp senha/gesto/PIN/padrao, atualizacao automatica imediata sem expulsar, tempo indeterminado APK nao vence."
 }
