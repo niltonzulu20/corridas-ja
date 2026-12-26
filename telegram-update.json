@@ -1,10 +1,10 @@
 {
   "app": "Nilton Telegram",
   "package": "com.nilton.telegram",
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-inverter-lados.apk",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-seguranca.apk",
   "tamanho": 140465,
-  "sha256": "bb819c25073d315198455f1b5c0ae39f340385ed0577682d699282e32bfb9683",
-  "notes": "Nilton Telegram vc6 (1.5): lados invertidos na pagina principal a pedido do Nilton: arrastar a conversa para a DIREITA exclui e para a ESQUERDA arquiva, sem confirmacao e com Desfazer; dica no topo da lista e rotulos/cores acompanham (Excluir vermelho, Arquivar azul). Em Arquivadas, esquerda desarquiva e direita exclui. Backup na aba = Mais A-Z (letra B): Google Drive e Microsoft OneDrive com e-mails das contas, nunca senha, automatico/manual/semanal/mensal, backup local no aparelho, baixar arquivo, enviar abrindo pagina oficial e restaurar. Preserva menu = Mais A-Z com Sair por ultimo, organizacao tipo Telegram X, canais, grupos, chamadas com permissao, gesto invisivel, facial, PIN, codigo SMS/WhatsApp, mesma conta e servidor do Nilton Chat, sincronizacao, controle dos pais so admin, atualizacao automatica imediata sem expulsar, Chromebook/PC Android. Tempo indeterminado, APK nao vence."
+  "sha256": "f8c89530a34b8db186df613e90a5708017f57781cec0528d503317a1ccfeec05",
+  "notes": "Nilton Telegram vc7 (1.6): seguranca corrigida a pedido do Nilton. Gesto invisivel ao desenhar na tela agora pega: aceita desenho parecido (modelo do desenho), nao exige igualzinho celula a celula; traco continua invisivel, sem pontinhos. PIN opcional do cliente: errado avisa e limpa, certo entra, botao Entrar com PIN. Facial/biometria opcional pedindo permissao antes, nunca escondido, com fallback PIN/gesto/codigo/senha se o aparelho nao oferecer. Cliente pode criar, trocar e remover gesto, PIN e facial por conta propria. Nunca expulsa da conta: so sai clicando em Sair da conta no final da barra = Mais. Preserva lista direita exclui/esquerda arquiva com Desfazer, Arquivadas, Backup Drive/OneDrive na aba = Mais A-Z, menu = Mais A-Z Sair por ultimo, organizacao tipo Telegram X, canais, grupos, chamadas com permissao, codigo SMS/WhatsApp, senha, mesma conta e servidor do Nilton Chat, sincronizacao, controle dos pais so admin, atualizacao automatica imediata sem expulsar, Chromebook/PC Android. Tempo indeterminado, APK nao vence."
 }
