@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nilton Chat — Parear</title>
+<style>body{font-family:system-ui;background:#0b141a;color:#fff;text-align:center;padding:28px 18px}h1{font-size:26px}.codigo{font-size:52px;font-weight:900;letter-spacing:8px;margin:14px 0}a.btn{display:block;background:#128c4a;color:#fff;text-decoration:none;font-weight:900;font-size:19px;padding:17px;border-radius:14px;margin:12px auto;max-width:420px}a.sec{background:#1f2c34;border:1px solid #128c4a}p{color:#d7dee3;line-height:1.5}</style></head>
+<body><h1>💬 Nilton Chat</h1>
+<p>Você escaneou o QR Code do <b>Nilton Chat Web</b>.<br>Abrindo o <b>Nilton Chat APK</b> certo neste aparelho…</p>
+<div class="codigo" id="codigo">------</div>
+<a class="btn" id="abrir" href="#">📱 Abrir o Nilton Chat APK</a>
+<a class="btn sec" href="https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-sincroniza2.apk">⬇️ Baixar o Nilton Chat APK</a>
+<p>Se o aplicativo não abrir sozinho, toque no botão verde.<br>Dentro do aplicativo, toque em <b>📷 Escanear QR</b> e aponte para o QR Code novo da tela do computador, ou digite o código de 6 dígitos (ele muda a cada 5 segundos).<br>Você continua na sua conta — ninguém é expulso.</p>
+<script>
+var dados=null;try{dados=JSON.parse(decodeURIComponent(location.hash.slice(1)||""))}catch(e){}
+if(dados&&dados.codigo)document.getElementById("codigo").textContent=dados.codigo;
+var intent="intent://parear#Intent;scheme=niltonchat;package=com.nilton.chat.novo;S.browser_fallback_url="+encodeURIComponent("https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-sincroniza2.apk")+";end";
+document.getElementById("abrir").href=intent;
+if(/Android/i.test(navigator.userAgent))setTimeout(function(){location.href=intent},700);
+</script></body></html>

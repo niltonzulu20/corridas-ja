@@ -1,10 +1,10 @@
 {
   "app": "Rádio Natal RN",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10046,
-  "versionName": "4.15",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-sincroniza.apk",
-  "tamanho": 4818166,
-  "sha256": "62942a425b9ad0f6f1d6b3420700edd016ae3cb1a6485661ebf625621de86c3b",
-  "notes": "Sincronizacao da conta corrigida: botao Sincronizar minha conta visivel em todos os aparelhos (inclusive Redmi 13 Pro), codigo de 6 digitos + QR sempre aparece, digitar codigo de outro aparelho, aceitar conexao sem expulsar, admin e cliente sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, aparelhos abertos e online. Tempo indeterminado, APK nao vence."
+  "versionCode": 10047,
+  "versionName": "4.16",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-sincroniza2.apk",
+  "tamanho": 4822262,
+  "sha256": "b1e5a38848a8071620b0088984fce3d6692a1d4aaca842f4902cf8bc4fd8b196",
+  "notes": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
 }

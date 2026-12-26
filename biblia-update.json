@@ -1,10 +1,10 @@
 {
   "app": "Nilton Bíblia Católica",
   "package": "com.nilton.biblia.gesto",
-  "versionCode": 13,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-sincroniza.apk",
+  "versionCode": 14,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/biblia-sincroniza2.apk",
   "tamanho": 3072868,
-  "sha256": "ea25a2f5bb74b48beb08d564a4e124f9c063d9b998b230087cf645e1674d77f8",
-  "notes": "Sincronizacao da conta corrigida: botao Sincronizar minha conta visivel em todos os aparelhos (inclusive Redmi 13 Pro), codigo de 6 digitos + QR sempre aparece, digitar codigo de outro aparelho, aceitar conexao sem expulsar, admin e cliente sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, aparelhos abertos e online. Tempo indeterminado, APK nao vence."
+  "sha256": "3f81f6216fb33465fcc5a2a273aed5e3bd8daaa0bc9ecd0cf6a3964eb6ba331d",
+  "notes": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
 }

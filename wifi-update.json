@@ -1,10 +1,10 @@
 {
   "app": "Nilton Wi-Fi",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 37,
-  "versionName": "3.8",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-sincroniza.apk",
+  "versionCode": 38,
+  "versionName": "3.9",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-wifi-sincroniza2.apk",
   "tamanho": 316256,
-  "sha256": "e442a8c8fe857b4d6f0e093cf4adfaa787e2a51cb9f26f9f6556176bb017a94e",
-  "notes": "Sincronizacao da conta corrigida: botao Sincronizar minha conta visivel em todos os aparelhos (inclusive Redmi 13 Pro), codigo de 6 digitos + QR sempre aparece, digitar codigo de outro aparelho, aceitar conexao sem expulsar, admin e cliente sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, aparelhos abertos e online. Tempo indeterminado, APK nao vence."
+  "sha256": "8bd05e465ddb55e6fc4248159b2becadfbf1532041b72a9871efb7be05498687",
+  "notes": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
 }

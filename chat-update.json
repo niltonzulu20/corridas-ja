@@ -1,8 +1,8 @@
 {
-  "versionCode": 130,
-  "versionName": "2.99",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-sincroniza.apk",
-  "tamanho": 509166,
-  "sha256": "f9dc5ebddcb53041e9f16b2a2dd0f5f7030eef7132f356987f186d19d8eedc57",
-  "notas": "Sincronizacao da conta corrigida: botao Sincronizar minha conta visivel em todos os aparelhos (inclusive Redmi 13 Pro), codigo de 6 digitos + QR sempre aparece, digitar codigo de outro aparelho, aceitar conexao sem expulsar, admin e cliente sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, aparelhos abertos e online. Tempo indeterminado, APK nao vence."
+  "versionCode": 131,
+  "versionName": "2.100",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-sincroniza2.apk",
+  "tamanho": 513262,
+  "sha256": "071cfb6aa1e93ac34a631ffc813ba92848f6e1409a2cfdcabaf8fbb082a6f33c",
+  "notas": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
 }

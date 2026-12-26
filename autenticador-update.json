@@ -1,10 +1,10 @@
 {
   "app": "Nilton Autenticador",
   "package": "com.nilton.autenticador.gesto",
-  "versionCode": 18,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-sincroniza.apk",
+  "versionCode": 19,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticador-sincroniza2.apk",
   "tamanho": 299880,
-  "sha256": "0122d420ace08118b3c024d047f184d98d7f91f6f7dc2b5e348383be82089d54",
-  "notes": "Sincronizacao da conta corrigida: botao Sincronizar minha conta visivel em todos os aparelhos (inclusive Redmi 13 Pro), codigo de 6 digitos + QR sempre aparece, digitar codigo de outro aparelho, aceitar conexao sem expulsar, admin e cliente sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, aparelhos abertos e online. Tempo indeterminado, APK nao vence."
+  "sha256": "1a6ccad34f8c248f30689185f3a5dc2a77dd602f6b26560c826bdb0d60fbefa8",
+  "notes": "Sincronizacao entre aparelhos corrigida: botao grande Sincronizar minha conta visivel acima dos botoes flutuantes, codigo de 6 digitos + QR, aceitar no outro aparelho, admin OU usuario os dois sincronizam sempre perfil/conta/configuracoes sem senha/PIN/gesto, nome dos aparelhos, resync ao abrir/mudar/internet voltar. Atualizacao automatica ao abrir/entrar na conta, aviso sempre, Atualizar agora/Depois sem expulsar. Tempo indeterminado, APK nao vence."
 }
