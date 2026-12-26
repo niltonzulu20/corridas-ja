@@ -1,11 +1,11 @@
 {
   "app": "Corridas Já",
   "package": "com.corridasja.app.novo",
-  "versionCode": 222,
-  "versionName": "3.17",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasja-mais-esquerda.apk",
-  "tamanho": 24501627,
-  "sha256": "9290aa4c2d69b9355a233534ff511070b543930f977b499e08351af5e93a1cde",
+  "versionCode": 228,
+  "versionName": "3.23",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasja-logo-corridas-ja.apk",
+  "tamanho": 24653179,
+  "sha256": "b5947b0149525ca5a14aa67cbd649085409a7592b3f3ea84fc3f9f0dcfc9a5aa",
   "notas": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
   "notes": "Mais-esquerda: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
