@@ -1,10 +1,10 @@
 {
   "app": "Nilton Telegram",
   "package": "com.nilton.telegram",
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-swipe-excluir.apk",
-  "tamanho": 136369,
-  "sha256": "47f7545b31df0d98ba47194d32f16125623a3b18d0ae889a857fc689d0240533",
-  "notes": "Nilton Telegram vc4 (1.3): arrastar mensagem para a lateral (esquerda ou direita) exclui sem confirmacao, com lixeira vermelha aparecendo no arrasto e botao Desfazer por 6 segundos; gesto vertical continua rolando a conversa e nao conflita com o menu. Preserva menu = Mais A-Z com Sair por ultimo, organizacao tipo Telegram X, canais, grupos, chamadas com permissao, gesto invisivel, facial, PIN, codigo SMS/WhatsApp, mesma conta e servidor do Nilton Chat, sincronizacao, controle dos pais so admin, atualizacao automatica imediata sem expulsar, Chromebook/PC Android. Tempo indeterminado, APK nao vence."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-telegram-lista-arquivar.apk",
+  "tamanho": 140465,
+  "sha256": "687228c09a55bd981fd94959b19120cdc4ed8228ec86ba487cef1f0889e59e02",
+  "notes": "Nilton Telegram vc5 (1.4): na pagina principal, arrastar a conversa para a direita arquiva (barra Arquivadas acessivel, desarquivar arrastando de novo) e para a esquerda exclui, sem confirmacao e com Desfazer; swipe na mensagem removido. Backup na aba = Mais A-Z (letra B): Google Drive e Microsoft OneDrive com e-mails das contas, nunca senha, automatico/manual/semanal/mensal, backup local no aparelho, baixar arquivo, enviar abrindo pagina oficial e restaurar. Preserva menu = Mais A-Z com Sair por ultimo, organizacao tipo Telegram X, canais, grupos, chamadas com permissao, gesto invisivel, facial, PIN, codigo SMS/WhatsApp, mesma conta e servidor do Nilton Chat, sincronizacao, controle dos pais so admin, atualizacao automatica imediata sem expulsar, Chromebook/PC Android. Tempo indeterminado, APK nao vence."
 }
