@@ -1,11 +1,11 @@
 {
   "app": "Nilton Filmes e Séries",
   "package": "com.nilton.filmes",
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-filmes-sem-tela-sync.apk",
-  "tamanho": 66081,
-  "sha256": "91a3e22c6d2e0f3ccd07a7e37326c6c4173866587f88775fc326ec52d674f286",
-  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
-  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-filmes-codigo-whatsapp.apk",
+  "tamanho": 70177,
+  "sha256": "a68b966d4583669f13367bdd06f62834fcd18b33e3ae9a03118ce61b2b1e1379",
+  "notas": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
+  "notes": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
