@@ -1,11 +1,11 @@
 {
   "app": "Nilton Números Virtuais",
   "package": "com.nilton.numeros",
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-sem-tela-sync.apk",
-  "tamanho": 90659,
-  "sha256": "f6ce44ade486557a9419d22620b698188678e4af4be9a49a6763eacfa539eb8a",
-  "notas": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence.",
-  "notes": "Tela de sincronizacao removida. Atualiza por cima, mantem os dados. Tempo indeterminado, APK nao vence."
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-numeros-codigo-whatsapp.apk",
+  "tamanho": 94755,
+  "sha256": "0b890a91d769b1fb1232442f352d62226df04d1d3644c7ea1db0006605f99486",
+  "notas": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento.",
+  "notes": "Codigo WhatsApp: senha, gesto e PIN padrao. Tempo indeterminado, APK sem vencimento."
 }
