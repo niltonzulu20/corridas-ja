@@ -1,10 +1,10 @@
 {
   "app": "Leitor URL",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 53,
-  "versionName": "4.14",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-27-12/leitor-url-atualiza-sozinho.apk",
-  "tamanho": 197150,
-  "sha256": "cd2d722c5afd5f946df7a927e818148c0b401ed0e2254459da77bda886bd267d",
-  "notes": "Atualização automática: o aplicativo verifica sozinho se há versão nova (ao abrir, ao voltar, quando a internet volta e a cada 5 minutos), mostra o aviso bem visível e baixa conferindo o tamanho inteiro antes de instalar. Nunca expulsa nem desloga: você continua na sua conta e só toca em Atualizar quando o Android pedir. Funciona em qualquer rede: chip 2G, 3G, 4G e 5G de qualquer operadora e Wi-Fi 2,4 GHz e 5 GHz."
+  "versionCode": 54,
+  "versionName": "4.15",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitor-url-pais.apk",
+  "tamanho": 205345,
+  "sha256": "42fe6f74519e6f0c5855e6d6e9e411fa38f066f0ef7e99a3d9374bbdd7361ce3",
+  "notes": "Controle dos pais (admin): painel so do administrador com a seguranca existente, cliente/crianca nao desliga. Bloqueia dentro do aplicativo adulto/pornografia, apostas, drogas, violencia extrema, golpe/phishing, virus/malware e download perigoso, por palavra/dominio e lista manual do admin (adicionar/remover/liberar). URL bloqueada nao abre: tela Site bloqueado pelo controle dos pais, com registro site+data/hora para o admin. Vale dentro do aplicativo; fora, no navegador, nao controla. Conexao sempre Wi-Fi 2,4/5 GHz e chip 2G/3G/4G/5G de qualquer operadora, sem recusar rede lenta e sem expulsar. Atualizacao automatica sem expulsar, como na vc53."
 }

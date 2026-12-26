@@ -1,10 +1,10 @@
 {
   "app": "Caça-Palavras AZ",
   "package": "com.cacapalavras.az.gesto",
-  "versionCode": 36,
+  "versionCode": 37,
   "versionName": "1.22",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-27-12/caca-palavras-atualiza-sozinho.apk",
-  "tamanho": 90650,
-  "sha256": "1471b68fb5dfc7983b9afb566ba7fdec9a8c1e45cf022ff647f85b460a930b52",
-  "notes": "Atualização automática: o aplicativo verifica sozinho se há versão nova (ao abrir, ao voltar, quando a internet volta e a cada 5 minutos), mostra o aviso bem visível e baixa conferindo o tamanho inteiro antes de instalar. Nunca expulsa nem desloga: você continua na sua conta e só toca em Atualizar quando o Android pedir. Funciona em qualquer rede: chip 2G, 3G, 4G e 5G de qualquer operadora e Wi-Fi 2,4 GHz e 5 GHz."
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/caca-palavras-controle-pais.apk",
+  "tamanho": 98845,
+  "sha256": "4d8a3da69f1f636c6940bc894958d8abc820b6090353489167d320f2616c0dd2",
+  "notes": "Controle dos pais: só o admin configura (com a segurança que já existe); cliente/criança não desliga. Bloqueia dentro do aplicativo sites de adulto/pornografia, apostas, drogas, violência extrema, golpe/phishing, vírus/malware e download perigoso, por palavra/domínio e pela lista manual do admin (adicionar, remover e liberar), com tela 'Site bloqueado pelo controle dos pais', aviso antes de sair para site externo e registro com site e data/hora para o admin. Vale dentro do aplicativo; no navegador do celular e em outros apps não manda. Conexão sempre: Wi-Fi 2,4 GHz e 5 GHz e chip 2G, 3G, 4G e 5G de qualquer operadora, no uso e na atualização automática, com tempo maior para rede lenta, sem recusar rede lenta e sem expulsar ninguém da conta."
 }

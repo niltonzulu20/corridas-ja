@@ -1,8 +1,8 @@
 {
-  "versionCode": 127,
-  "versionName": "2.96",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-27-12/nilton-chat-senha-minuscula.apk",
-  "tamanho": 496857,
-  "sha256": "9c5598744c6c070dfcd3d857eb733d3c0391aeb81de28fb227722666ca5f0fd3",
-  "notas": "Senha com os dois modos: minusculas e maiusculas na tecla de maiuscula, sem travar. Atualizacao automatica sem expulsar."
+  "versionCode": 129,
+  "versionName": "2.98",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-chat-site.apk",
+  "tamanho": 505049,
+  "sha256": "79772d46f10f1922a5f057a3cb2e10175a66433ba0e3f83997c8627b74fa0782",
+  "notas": "Site niltonchat.com.br dentro do Nilton Chat: portal embutido, estado da conexao, atualizacao automatica tambem no site, sem expulsar e sem travas. Controle dos pais preservado."
 }

@@ -1,10 +1,10 @@
 {
   "app": "Rádio Natal RN",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10044,
-  "versionName": "4.13",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-27-12/radio-natal-atualiza-sozinho.apk",
-  "tamanho": 4797683,
-  "sha256": "ba995ba387a1351560cce46a78c58147354dc6c9797aaa3d26bc2b319f5fdf10",
-  "notes": "Atualização automática: o aplicativo verifica sozinho se há versão nova (ao abrir, ao voltar, quando a internet volta e a cada 5 minutos), mostra o aviso bem visível e baixa conferindo o tamanho inteiro antes de instalar. Nunca expulsa nem desloga: você continua na sua conta e só toca em Atualizar quando o Android pedir. Funciona em qualquer rede: chip 2G, 3G, 4G e 5G de qualquer operadora e Wi-Fi 2,4 GHz e 5 GHz."
+  "versionCode": 10045,
+  "versionName": "4.14",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-controle-pais.apk",
+  "tamanho": 4805875,
+  "sha256": "58ee338420a7f6482ee79a5667522bc5f584eb5f82d323194bd6d14c3c333cc9",
+  "notes": "Controle dos pais: só o administrador configura (com a segurança que já existe), cliente e criança não desligam. Bloqueia adulto/pornografia, apostas, drogas, violência extrema, golpe/phishing, vírus/malware e download perigoso, por palavra/domínio e lista manual do administrador (adicionar, remover e liberar). Site bloqueado não abre, mostra aviso em português e fica registrado com site e data/hora para o administrador. Vale dentro do aplicativo; fora, no navegador, não controla. Conexão sempre: Wi-Fi 2,4 GHz e 5 GHz e chip 2G, 3G, 4G e 5G de qualquer operadora, no uso e na atualização automática, sem recusar rede lenta e sem expulsar o cliente da conta."
 }
