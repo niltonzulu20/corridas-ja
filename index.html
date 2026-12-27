@@ -3956,4 +3956,154 @@ liberarTodos();esconderInternos();
 window.__tecladoCelular={liberar:liberar,liberarTodos:liberarTodos,focar:focarNativo};
 })();
 </script>
+<!-- pix-real-sem-agendamento-v1: venda so com Pix real pago agora; Pix agendado nao aceito -->
+<style id="pix-real-css">
+.pix-real-aviso{background:#fff7d6!important;color:#3d2e00!important;border:2px solid #f2b705!important;border-radius:14px!important;padding:12px 14px!important;margin:10px 0!important;font-size:16px!important;line-height:1.45!important;text-align:left!important}
+.pix-real-aviso b{color:#7a5200!important}
+#pixRealOverlay{position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}
+#pixRealOverlay .pix-real-card{background:#fff;color:#111;border-radius:20px;max-width:430px;width:100%;max-height:92vh;overflow:auto;padding:22px;box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+#pixRealOverlay h2{margin:0 0 12px;font-size:24px}
+#pixRealOverlay p{font-size:17px;line-height:1.5}
+#pixRealOverlay .pix-real-chave{background:#eef6ff;border:1.5px solid #b9d6ff;border-radius:12px;padding:12px;word-break:break-all;font-weight:800;font-size:17px}
+#pixRealOverlay button{width:100%;border:0;border-radius:14px;padding:15px;margin-top:10px;font-size:17px;font-weight:800;cursor:pointer}
+#pixRealOverlay .pix-real-copiar{background:#00a86b;color:#fff}
+#pixRealOverlay .pix-real-fechar{background:#e8e8e8;color:#111}
+</style>
+<script id="pix-real-js">
+(function(){
+"use strict";
+var CHAVE="corridasja2026@outlook.com";
+var REGRA="💠 Pix real, pago agora. 🚫 Não aceitamos Pix agendado: comprovante de agendamento não libera compra, número, acesso nem serviço. Só libera depois que o dinheiro cair de verdade na conta.";
+function txt(el){return ((el&&el.textContent)||"").replace(/\s+/g," ").trim()}
+function nosso(el){return !!(el&&el.closest&&(el.closest("#pixRealOverlay")||el.closest("#pixRealMaisBtn")||(el.parentElement&&el.parentElement.closest(".pix-real-aviso"))))}
+function abrir(){
+ var old=document.getElementById("pixRealOverlay"); if(old)old.remove();
+ var o=document.createElement("div"); o.id="pixRealOverlay";
+ o.innerHTML='<div class="pix-real-card" role="dialog" aria-label="Pix real sem agendamento">'
+  +'<h2>💠 Pix real — sem agendamento</h2>'
+  +'<div class="pix-real-aviso"><b>🚫 Pix agendado NÃO é aceito.</b><br>Cliente compra com <b>Pix real, pago agora</b>. Comprovante de agendamento não libera compra, número, acesso nem serviço.</div>'
+  +'<p>A compra só é liberada <b>depois que o dinheiro cair de verdade na conta</b> e o admin conferir o recebimento.</p>'
+  +'<p>Chave Pix para pagamento:</p><div class="pix-real-chave">'+CHAVE+'</div>'
+  +'<button type="button" class="pix-real-copiar" id="pixRealCopiar">📋 Copiar chave Pix</button>'
+  +'<button type="button" class="pix-real-fechar" id="pixRealFechar">Voltar</button></div>';
+ document.body.appendChild(o);
+ o.querySelector("#pixRealFechar").addEventListener("click",function(){o.remove()});
+ o.addEventListener("click",function(ev){if(ev.target===o)o.remove()});
+ o.querySelector("#pixRealCopiar").addEventListener("click",function(){
+  var b=this;
+  function ok(){b.textContent="✅ Chave Pix copiada"}
+  try{
+   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(CHAVE).then(ok,function(){fallback()})}else fallback();
+  }catch(e){fallback()}
+  function fallback(){
+   try{var t=document.createElement("textarea");t.value=CHAVE;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();ok()}catch(e){}
+  }
+ });
+ return o;
+}
+function avisoEl(){
+ var d=document.createElement("div"); d.className="pix-real-aviso";
+ d.innerHTML="<b>💠 Pix real, pago agora.</b><br><b>🚫 Não aceitamos Pix agendado.</b> Comprovante de agendamento não libera. Só libera depois que o dinheiro cair de verdade na conta.";
+ return d;
+}
+function neutralizarAgendados(){
+ document.querySelectorAll("button,a,[role='button']").forEach(function(el){
+  if(nosso(el)||el.dataset.pixRealAgendado)return;
+  var t=txt(el);
+  if(/pix\s+agendado|agendar\s+(o\s+)?pix|pix\s+recorrente/i.test(t)){
+   el.dataset.pixRealAgendado="1";
+   el.removeAttribute("onclick");
+   el.textContent="🚫 Pix agendado não aceito";
+   el.addEventListener("click",function(ev){ev.preventDefault();ev.stopPropagation();abrir()},true);
+  }else if(/^agendar lembrete$/i.test(t)){
+   el.dataset.pixRealAgendado="1"; el.style.display="none";
+  }
+ });
+ document.querySelectorAll("h2,h3,h4,p,div,span").forEach(function(el){
+  if(nosso(el)||el.children.length>2)return;
+  var t=txt(el);
+  if(/^⏰?\s*pix agendado/i.test(t)&&t.length<80){
+   el.textContent="🚫 Pix agendado não aceito — só Pix real pago agora";
+  }
+ });
+ var lista=document.getElementById("cj5Agendados");
+ if(lista&&!lista.dataset.pixRealAgendado){
+  lista.dataset.pixRealAgendado="1";
+  lista.innerHTML='<div class="pix-real-aviso"><b>🚫 Pix agendado não aceito.</b> Só Pix real, pago agora, com o dinheiro já caído na conta.</div>';
+ }
+}
+function avisosPix(){
+ var existentes=Array.prototype.slice.call(document.querySelectorAll(".pix-real-aviso")).filter(function(e){return !nosso(e)&&(e.offsetWidth||e.offsetHeight)});
+ if(existentes.length)return;
+ var candidatos=[];
+ document.querySelectorAll("div,section,form").forEach(function(el){
+  if(nosso(el)||el.querySelector(".pix-real-aviso"))return;
+  var t=txt(el);
+  if(/não aceitamos pix agendado/i.test(t))return;
+  if(t.length<70||t.length>2600)return;
+  if(!/pix/i.test(t))return;
+  if(!/(qr code|copiar chave pix|chave pix|copia e cola|pague .*pix|pagamento.*pix|pix.*pagamento|comprar.*pix|pix.*comprar)/i.test(t))return;
+  var r=el.getBoundingClientRect();
+  if(r.width<200||r.height<40)return;
+  candidatos.push(el);
+ });
+ candidatos.sort(function(a,b){return txt(a).length-txt(b).length});
+ var usados=[];
+ candidatos.forEach(function(el){
+  if(usados.length>=3)return;
+  for(var i=0;i<usados.length;i++){if(usados[i].contains(el)||el.contains(usados[i]))return}
+  var alvo=el;
+  var cs=null; try{cs=getComputedStyle(el)}catch(e){}
+  if(el.id==="pixOverlayContrib"||(cs&&cs.position==="fixed"&&el.getBoundingClientRect().width>=window.innerWidth*0.95)){
+   alvo=el.querySelector("[class*='card']")||el.firstElementChild||el;
+  }
+  alvo.insertBefore(avisoEl(),alvo.firstChild); usados.push(el);
+ });
+}
+function inserirMais(){
+ if(document.getElementById("pixRealMaisBtn"))return;
+ var sair=null;
+ document.querySelectorAll("button,a,div,li").forEach(function(el){
+  if(sair||nosso(el))return;
+  var t=txt(el);
+  if(!/^(🚪\s*)?sair( da conta)?$/i.test(t))return;
+  var anc=el.parentElement,ok=false;
+  for(var i=0;i<7&&anc&&anc!==document.body;i++){
+   var at=txt(anc);
+   if(/termos/i.test(at)&&/(configuraç|atualizaç)/i.test(at)){ok=true;break}
+   anc=anc.parentElement;
+  }
+  if(ok)sair=el;
+ });
+ if(!sair||!sair.parentNode)return;
+ var b=document.createElement("button");
+ b.type="button"; b.id="pixRealMaisBtn"; b.className=sair.className||"";
+ b.textContent="P • 💠 Pix real sem agendamento";
+ b.style.cssText="display:block;width:100%;text-align:left;cursor:pointer";
+ b.addEventListener("click",function(ev){ev.preventDefault();ev.stopPropagation();abrir()});
+ sair.parentNode.insertBefore(b,sair);
+}
+function aplicar(){try{neutralizarAgendados()}catch(e){} try{avisosPix()}catch(e){} try{inserirMais()}catch(e){}}
+document.addEventListener("click",function(ev){
+ var el=ev.target&&ev.target.closest?ev.target.closest("button,a,input,[role='button']"):null;
+ if(!el||nosso(el))return;
+ var t=txt(el)||el.value||"";
+ if(/(já paguei|ja paguei|confirmar[^.]{0,40}pix|pix[^.]{0,40}confirmar|confirmar pagamento|permitir venda[^.]{0,60}confirmar|liberar[^.]{0,40}pix)/i.test(t)){
+  var ok=false;
+  try{ok=window.confirm("💠 Pix real já caiu na conta?\n\n🚫 Pix agendado NÃO é aceito. Comprovante de agendamento não libera compra, número, acesso nem serviço.\n\nSó continue se o dinheiro já entrou de verdade na conta.")}catch(e){ok=true}
+  if(!ok){ev.preventDefault();ev.stopPropagation();ev.stopImmediatePropagation()}
+ }
+},true);
+var pendente=false;
+try{
+ new MutationObserver(function(){
+  if(pendente)return; pendente=true;
+  setTimeout(function(){pendente=false;aplicar()},700);
+ }).observe(document.documentElement,{childList:true,subtree:true});
+}catch(e){}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",aplicar);else aplicar();
+window.__pixRealSemAgendamento={abrir:abrir,aplicar:aplicar,regra:REGRA,chave:CHAVE};
+window.abrirPixRealSemAgendamento=abrir;
+})();
+</script>
 </body></html>
