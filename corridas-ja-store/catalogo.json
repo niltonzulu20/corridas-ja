@@ -1,1 +1,15 @@
-{"apps":[]}
+{
+  "apps": [
+    {
+      "id": "corridas-ja-store",
+      "nome": "corridas já store",
+      "categoria": "Geral",
+      "versao": "1.2.3",
+      "descricao": "",
+      "tamanho": 49653,
+      "instalacoes": 0,
+      "logoUrl": "https:\/\/raw.githubusercontent.com\/niltonzulu20\/corridas-ja\/main\/corridas-ja-store\/logos\/corridas-ja-store.png",
+      "apkUrl": "https:\/\/raw.githubusercontent.com\/niltonzulu20\/corridas-ja\/main\/corridas-ja-store\/apks\/corridas-ja-store.apk"
+    }
+  ]
+}
