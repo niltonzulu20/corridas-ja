@@ -1,6 +1,45 @@
 {
   "apps": [
     {
+      "id": "biblia-sagrada",
+      "nome": "Bíblia Sagrada",
+      "categoria": "Geral",
+      "versao": "1.18",
+      "descricao": "",
+      "tamanho": 3093348,
+      "sha256": "e2bcdb56ae3f86cb4893aacabff23c44fb0ad04a16dbaaa3de93c7f0f98d8b4b",
+      "pacote": "com.nilton.biblia.gesto",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/biblia-sagrada.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/biblia-sagrada.apk"
+    },
+    {
+      "id": "caca-palavras-a-z",
+      "nome": "Caça Palavras A-Z",
+      "categoria": "Geral",
+      "versao": "1.28",
+      "descricao": "",
+      "tamanho": 119325,
+      "sha256": "eea3c1bcc1517797372a293ac18f665025beb7532e6620fc458484fe861022ff",
+      "pacote": "com.cacapalavras.az.gesto",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/caca-palavras-a-z.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/caca-palavras-a-z.apk"
+    },
+    {
+      "id": "corridas-ja",
+      "nome": "Corridas Já",
+      "categoria": "Geral",
+      "versao": "3.25",
+      "descricao": "",
+      "tamanho": 24657275,
+      "sha256": "aec203bf04bae54bd0c7fc794598bb2fdadfd577ae10c3aab5c3235efeb15f41",
+      "pacote": "com.corridasja.app.novo",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/corridas-ja.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/corridas-ja.apk"
+    },
+    {
       "id": "corridas-ja-store",
       "nome": "corridas já store",
       "categoria": "Geral",
@@ -10,8 +49,86 @@
       "sha256": "f03487c53bafea5b70088084fba88d5fb39b6b3c7fd95c4a267f15723b3004a0",
       "pacote": "br.com.corridasja.store",
       "instalacoes": 0,
-      "logoUrl": "https:\/\/raw.githubusercontent.com\/niltonzulu20\/corridas-ja\/main\/corridas-ja-store\/logos\/corridas-ja-store.png",
-      "apkUrl": "https:\/\/raw.githubusercontent.com\/niltonzulu20\/corridas-ja\/main\/corridas-ja-store\/apks\/corridas-ja-store.apk"
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/corridas-ja-store.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/corridas-ja-store.apk"
+    },
+    {
+      "id": "leitor-url",
+      "nome": "Leitor URL",
+      "categoria": "Geral",
+      "versao": "4.21",
+      "descricao": "",
+      "tamanho": 225825,
+      "sha256": "fafc23c38ce40ac6c371000c408b81bdf6c6b7341d9ba45b35ff34669a7a1d69",
+      "pacote": "com.tvonline.rn.gesto",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/leitor-url.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/leitor-url.apk"
+    },
+    {
+      "id": "nilton-autenticador",
+      "nome": "NILTON Autenticador",
+      "categoria": "Geral",
+      "versao": "1.14",
+      "descricao": "",
+      "tamanho": 308072,
+      "sha256": "a33ed86f12d39bcb55c2279e91c7087b6230b0f86d40c2c429a638904fc028b0",
+      "pacote": "com.nilton.autenticador.gesto",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-autenticador.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/nilton-autenticador.apk"
+    },
+    {
+      "id": "nilton-filmes-e-series",
+      "nome": "Nilton Filmes e Séries",
+      "categoria": "Geral",
+      "versao": "1.6",
+      "descricao": "",
+      "tamanho": 66081,
+      "sha256": "f9a687260ecf952f09d619832b69f2f51f238ec97b186e471544d6f2d88f2052",
+      "pacote": "com.nilton.filmes",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-filmes-e-series.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/nilton-filmes-e-series.apk"
+    },
+    {
+      "id": "nilton-natal-chat",
+      "nome": "NILTON NATAL CHAT",
+      "categoria": "Geral",
+      "versao": "2.118",
+      "descricao": "",
+      "tamanho": 537838,
+      "sha256": "0c7d7cb040724c7498ea6b6edbcddbe11b5b9f84dcf6a36cab2577dee31929a7",
+      "pacote": "com.nilton.chat.novo",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-natal-chat.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/nilton-natal-chat.apk"
+    },
+    {
+      "id": "nilton-numeros-virtuais",
+      "nome": "Nilton Números Virtuais",
+      "categoria": "Geral",
+      "versao": "1.8",
+      "descricao": "",
+      "tamanho": 86563,
+      "sha256": "f74dea44628f500d98c2c5aad3674313702afb62fcdafb9cde0baabebce482bd",
+      "pacote": "com.nilton.numeros",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-numeros-virtuais.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/nilton-numeros-virtuais.apk"
+    },
+    {
+      "id": "nilton-telegram",
+      "nome": "Nilton Telegram",
+      "categoria": "Geral",
+      "versao": "1.8",
+      "descricao": "",
+      "tamanho": 148657,
+      "sha256": "51e282be46a860121b7e7c876facbadc62f4cb1f4c8ffd9737778eaf8a70c149",
+      "pacote": "com.nilton.telegram",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-telegram.png",
+      "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/nilton-telegram.apk"
     }
   ]
 }
