@@ -1,12 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "package": "com.nilton.controleuniversal",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.1/controle-universal.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.1/controle-universal-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.1/controle-universal-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.1/controle-universal-linux.tar.gz",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.2/controle-universal.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.2/controle-universal-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.2/controle-universal-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.2/controle-universal-linux.tar.gz",
   "tamanho": 111689,
-  "sha256": "a68dfc3eb554506bc49b4c83f036ad7ed81e862ebf303aba7b3daa81570ff742",
-  "notes": "🎛️ Controle Universal 1.1: 🔐 Segurança na ⚙ Mais em ordem A-Z, padrões de segurança todos menos gesto (sem gesto no app), admin só telefone + código WhatsApp com limite de tentativas, senha com sal, atualização HTTPS conferindo tamanho e sha256, Wi-Fi só rede local, sem câmera/selfie, 🚪 Sair por último. Android + Windows + Linux."
+  "sha256": "6cc10ea7dde529c45aaca42c50a99bceee0db9f85decdd687d39436174a4ced6",
+  "notes": "🎛️ Controle Universal 1.2: Wi-Fi só na mesma rede da TV, sem escrever IP — procura automática aceitando 2.4G e 5G na mesma rede de casa; liga/desliga e todos os botões corrigidos (Apps/Config não caem mais no Menu, Sony Wi-Fi não manda power por engano, Samsung Wi-Fi envia a tecla de verdade, Philips Wi-Fi por HTTP). Android + Windows + Linux."
 }
