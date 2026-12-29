@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "package": "com.nilton.controleuniversal",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.0/controle-universal.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.0/controle-universal-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.0/controle-universal-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.0/controle-universal-linux.tar.gz",
+  "tamanho": 107593,
+  "sha256": "5f9388f5dadbb8a3c63773fb74f3c520e1d652e846370fb5ab8a236ee956f619",
+  "notes": "🎛️ Controle Universal 1.0: Todas as TVs na sua mão — IR, Wi-Fi, Smart TV, marcas A-Z, botões Volume/Brilho/Tela/HDMI, procurar TVs na mesma rede Wi-Fi, cadastro com logo, Google/Microsoft (configuração OAuth honesta), ⚙ Mais à esquerda A-Z com 🚪 Sair por último, admin só telefone + código WhatsApp, atualização automática + verificador, Chromebook e PC Android, suporte 84921591003, Termos, Pix QR/copia-e-cola. Android + Windows + Linux."
+}
