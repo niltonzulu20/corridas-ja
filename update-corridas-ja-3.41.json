@@ -1,0 +1,10 @@
+{
+  "app": "Corridas Já",
+  "package": "com.corridasja.app.novo",
+  "versionCode": 246,
+  "versionName": "3.41",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.41/corridas-ja-3.41.apk",
+  "tamanho": 24128323,
+  "sha256": "8c3d00f456d453d75e5352a562243613f4879429ecace185aa1d4493cc1099d2",
+  "notes": "Visual novo 3.41: Início com abas Corridas Já | Envios | Comida, banner de Ano Novo, Para onde?, lugares salvos/recentes e Para você (Moto, Carro, Entrega, Compras); Envios com entrega sob demanda; Comida e Mercado com categorias e busca (sem lojas parceiras cadastradas ainda, entrega pelo motoboy); Planeje sua próxima viagem; barra inferior Início, Opções, Atividade, Conta. Marca e arte próprias do Corridas Já. Funções atuais preservadas: corrida/entrega, Gemini, mapas, Pix, selfie só neste app, admin, Termos por último na Mais."
+}
