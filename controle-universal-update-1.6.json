@@ -1,0 +1,12 @@
+{
+  "versionCode": 7,
+  "versionName": "1.6",
+  "package": "com.nilton.controleuniversal",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.6/controle-universal.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.6/controle-universal-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.6/controle-universal-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.6/controle-universal-linux.tar.gz",
+  "tamanho": 119881,
+  "sha256": "03874d8493714a308e5eb188db172d76b049e3d1c78bc7b2f74f8707e3ed05f3",
+  "notes": "🎛️ Controle Universal 1.6: TCL Android/Google TV corrigida — agora manda o protocolo RCA da TCL (antes só NECext da TCL Roku, por isso a TV não respondia no infravermelho); app pago: cliente novo paga Pix e o administrador libera 30 dias só depois de conferir o dinheiro na conta, com bloquear/desbloquear cliente no painel do administrador; aba Mais: 🏠 Início primeiro, 🔄 Atualizador segundo, 🔄 Atualização automática terceiro. Android + Windows + Linux."
+}
