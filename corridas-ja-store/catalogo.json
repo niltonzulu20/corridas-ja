@@ -29,6 +29,20 @@
       "apkUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/apks/caca-palavras-a-z.apk"
     },
     {
+      "id": "controle-universal",
+      "nome": "Controle Universal",
+      "categoria": "Geral",
+      "versao": "1.2",
+      "descricao": "Todas as TVs na sua mão — IR • Wi-Fi • Smart TV. Controle para TVs de todas as marcas pelo sensor infravermelho do celular ou pelo mesmo Wi-Fi da TV: volume, brilho, tela, HDMI, canais e configurações.",
+      "descricaoAtualizadaEm": "2026-12-29T19:42:00Z",
+      "tamanho": 111689,
+      "sha256": "6cc10ea7dde529c45aaca42c50a99bceee0db9f85decdd687d39436174a4ced6",
+      "pacote": "com.nilton.controleuniversal",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/controle-universal.svg",
+      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.2/controle-universal.apk"
+    },
+    {
       "id": "corridas-ja",
       "nome": "Corridas Já",
       "categoria": "Geral",
