@@ -1,12 +1,12 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.1",
   "package": "com.nilton.controleuniversal",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.0/controle-universal.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.0/controle-universal-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.0/controle-universal-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.0/controle-universal-linux.tar.gz",
-  "tamanho": 107593,
-  "sha256": "5f9388f5dadbb8a3c63773fb74f3c520e1d652e846370fb5ab8a236ee956f619",
-  "notes": "🎛️ Controle Universal 1.0: Todas as TVs na sua mão — IR, Wi-Fi, Smart TV, marcas A-Z, botões Volume/Brilho/Tela/HDMI, procurar TVs na mesma rede Wi-Fi, cadastro com logo, Google/Microsoft (configuração OAuth honesta), ⚙ Mais à esquerda A-Z com 🚪 Sair por último, admin só telefone + código WhatsApp, atualização automática + verificador, Chromebook e PC Android, suporte 84921591003, Termos, Pix QR/copia-e-cola. Android + Windows + Linux."
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.1/controle-universal.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.1/controle-universal-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.1/controle-universal-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.1/controle-universal-linux.tar.gz",
+  "tamanho": 111689,
+  "sha256": "a68dfc3eb554506bc49b4c83f036ad7ed81e862ebf303aba7b3daa81570ff742",
+  "notes": "🎛️ Controle Universal 1.1: 🔐 Segurança na ⚙ Mais em ordem A-Z, padrões de segurança todos menos gesto (sem gesto no app), admin só telefone + código WhatsApp com limite de tentativas, senha com sal, atualização HTTPS conferindo tamanho e sha256, Wi-Fi só rede local, sem câmera/selfie, 🚪 Sair por último. Android + Windows + Linux."
 }
