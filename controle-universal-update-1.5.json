@@ -1,0 +1,12 @@
+{
+  "versionCode": 6,
+  "versionName": "1.5",
+  "package": "com.nilton.controleuniversal",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.5/controle-universal.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.5/controle-universal-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.5/controle-universal-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.5/controle-universal-linux.tar.gz",
+  "tamanho": 119881,
+  "sha256": "7a199e284dd7038e79ddc200507012514561d771d7661f8d51d90bcac9862a5a",
+  "notes": "🎛️ Controle Universal 1.5: login com Google de verdade pelo servidor (abre a página oficial do Google e volta logado para o app); Microsoft pronto no app e entra assim que for ativado no servidor. Android + Windows + Linux."
+}
