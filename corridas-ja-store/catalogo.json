@@ -71,6 +71,20 @@
       "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/v3.0.0/corridas-ja-store.apk"
     },
     {
+      "id": "email-ja",
+      "nome": "E-mail Já",
+      "categoria": "Geral",
+      "versao": "1.1",
+      "descricao": "Seu e-mail rápido, organizado e seguro. Cadastro estilo Google com e-mail e telefone de recuperação, caixa de entrada organizada de A a Z, compor, rascunhos e enviados.",
+      "descricaoAtualizadaEm": "2026-12-29T20:53:00Z",
+      "tamanho": 46153,
+      "sha256": "ec62cb38f0bdca6fbed7afc7edf02475515a9012f4be058a6731678835097464",
+      "pacote": "com.nilton.gmailja",
+      "instalacoes": 0,
+      "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/email-ja.svg",
+      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.1/email-ja.apk"
+    },
+    {
       "id": "leitor-url",
       "nome": "Leitor URL",
       "categoria": "Geral",
