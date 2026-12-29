@@ -43,14 +43,14 @@
       "id": "corridas-ja-store",
       "nome": "corridas já store",
       "categoria": "Geral",
-      "versao": "2.0.5",
+      "versao": "2.0.6",
       "descricao": "",
-      "tamanho": 82421,
-      "sha256": "2b737212eada493277bb81c4c6790981f5330973d7be2081438489dd687e5631",
+      "tamanho": 90613,
+      "sha256": "279c9763fb4d5ac6a0be290cc6d88fad778205e6281cf1d86f7eb7b458ca1b5b",
       "pacote": "br.com.corridasja.store",
       "instalacoes": 0,
       "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/corridas-ja-store.png",
-      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/v2.0.5/corridas-ja-store.apk"
+      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/v2.0.6/corridas-ja-store.apk"
     },
     {
       "id": "leitor-url",
