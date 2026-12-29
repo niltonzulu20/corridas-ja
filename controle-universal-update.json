@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "package": "com.nilton.controleuniversal",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.3/controle-universal.apk",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.3/controle-universal-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.3/controle-universal-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.3/controle-universal-linux.tar.gz",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.4/controle-universal.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.4/controle-universal-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.4/controle-universal-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.4/controle-universal-linux.tar.gz",
   "tamanho": 115785,
-  "sha256": "3bbe8d1bbe0219538cb3f23c708ec2c6ff50eb95bdca3cd4fc93f15e64ae65d3",
-  "notes": "🎛️ Controle Universal 1.3: sensor infravermelho corrigido para Redmi Note 13 Pro, Poco, Xiaomi e todo celular com IR — Samsung32 com líder e endereço certos, Sony 40kHz, Philips RC6 36kHz, TCL/Hisense/Toshiba com código real, botão Outro código para testar conjuntos da marca, diagnóstico do sensor na tela e controle com visual de controle remoto (arte própria). Android + Windows + Linux."
+  "sha256": "5574274b21e41c1a428158123d2bbd71cc2c5fd432a92671426d9225ad72517e",
+  "notes": "🎛️ Controle Universal 1.4: todos os botões testados (2.303 cliques, 0 erros) — IR envia em 100% das teclas/marcas/códigos (com código reserva universal quando a marca não tem a tecla), Sony e Philips completos no Wi-Fi, nova tela 📡 Sensor infravermelho (IR) na Mais com diagnóstico, frequência 36/38/40kHz ou automática e força do sinal. Android + Windows + Linux."
 }
