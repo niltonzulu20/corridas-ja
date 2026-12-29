@@ -1,0 +1,10 @@
+{
+  "app": "Corridas Já",
+  "package": "com.corridasja.app.novo",
+  "versionCode": 247,
+  "versionName": "3.42",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.42/corridas-ja-3.42.apk",
+  "tamanho": 24120699,
+  "sha256": "b91e744514c589fcba8a5fe75a0d864c166000f686dbedb31599274e3d683706",
+  "notes": "3.42: tela de selfie sem botão de inverter câmera e sem instrução de mover o rosto em qualquer direção. Selfie obrigatória, Não sou um robô, prova de vida, câmera frontal e confirmação/envio para aprovação preservados. Instala por cima da 3.41."
+}
