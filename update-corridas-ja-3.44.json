@@ -1,0 +1,10 @@
+{
+  "app": "Corridas Já",
+  "package": "com.corridasja.app.novo",
+  "versionCode": 249,
+  "versionName": "3.44",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.44/corridas-ja-3.44.apk",
+  "tamanho": 24510304,
+  "sha256": "1484d88d028d7e5564a31262dcc06abcfc6662c61f4aa903ed023c9298b568b8",
+  "notes": "Correção do erro de instalação -124 (resources.arsc sem compressão e alinhado). Selfie piscar os olhos e abrir a boca."
+}
