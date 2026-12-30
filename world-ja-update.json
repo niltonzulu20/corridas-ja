@@ -1,12 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "package": "com.nilton.worldja",
   "pacote": "com.nilton.worldja",
   "app": "WORLDJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/world-ja-1.1/world-ja-1.1.apk",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/world-ja-1.2/world-ja-1.2.apk",
   "tamanho": 185417,
-  "sha256": "7b309b3ec5354735ff2c1936a3d37ecca8ce1e60070bfaf8a0937e875a40b9e4",
+  "sha256": "f13b001624ad8a2ddf74d621cb2c20857a4837a42a91c18f4097447de95473c5",
   "publicado": false,
-  "notes": "WORLDJÁ 1.1: aba Mais sempre à esquerda (☰ primeiro no topo esquerdo, gaveta abre pela esquerda), ⚙️ Atualização automática e 🚪 Sair na Mais (Sair antes do 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último), atualização automática em 1 segundo ao abrir/voltar/internet voltar (faixa visível, instala dentro por cima, mesmo pacote/assinatura, maior versionCode das fontes, cache-bust), logos novos preservados (ícone = dentro do app = malinha). Sincronização: relógio de Brasília com fonte Google (header Date de www.google.com) tickando a cada 1 segundo, reserva honesta pelo relógio do aparelho se o Google não responder; painel 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora, sincroniza ao abrir/voltar/internet voltar; bolinha verde só prova internet/servidor, conta Google só é dita conectada com OAuth real, Microsoft desativado no servidor. NÃO publicado ainda."
+  "notes": "WORLDJÁ 1.2: aba Mais sempre à esquerda (☰ primeiro no topo esquerdo, gaveta abre pela esquerda), ⚙️ Atualização automática e 🚪 Sair na Mais (Sair antes do 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último), atualização automática em 1 segundo ao abrir/voltar/internet voltar (faixa visível, instala dentro por cima, mesmo pacote/assinatura, maior versionCode das fontes, cache-bust), logos novos preservados (ícone = dentro do app = malinha). Sincronização: relógio de Brasília com fonte Google (header Date de www.google.com) tickando a cada 1 segundo, reserva honesta pelo relógio do aparelho se o Google não responder; painel 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora, sincroniza ao abrir/voltar/internet voltar; bolinha verde só prova internet/servidor, conta Google só é dita conectada com OAuth real, Microsoft desativado no servidor. NÃO publicado ainda."
 }
