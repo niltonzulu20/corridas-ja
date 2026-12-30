@@ -1,10 +1,10 @@
 {
   "app": "WIFI 2026/27 (PAGO)",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 68,
-  "versionName": "3.39",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.39/wifi-2026-27-pago-3.39.apk",
-  "tamanho": 353171,
-  "sha256": "89a3b6fc4ee31a70be369e84bc4516b7602e680b630e129f34e63c4e6ac2ba26",
-  "notes": "Botão visível Conectar servidor para quando precisar: campo de endereço do servidor/roteador salvo neste aparelho, Conectar, Testar conexão, status 🟢/🔴/⚪, Desconectar mantendo endereço salvo e guia curto. Usuário/senha só no app, nunca no chat. Honesto: alcança/testa o servidor, não faz login automático nem cria internet (link contratado + roteador). Mesmo pacote/assinatura, instala por cima da 3.38."
+  "versionCode": 69,
+  "versionName": "3.40",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.40/wifi-2026-27-pago-3.40.apk",
+  "tamanho": 357267,
+  "sha256": "9d0598742dbee4787f418399f6e18ceb30604e830b4fcb1c3d74aa90b727d3a2",
+  "notes": "Novo Espaço do servidor / site contratado: campos URL do site, API, portal de clientes, roteador, usuário e senha (só no app), Salvar, Testar tudo com 🟢/🔴, Abrir site/portal, Limpar e guia de contratação. Honesto: guarda/testa configurações; funcionar 100% depende de link contratado + roteador + site no ar. Mesmo pacote/assinatura, instala por cima da 3.39."
 }
