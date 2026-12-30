@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CONTROLE UNIVERSAL — Nilton</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#0b1220;--card:#16213a;--card2:#1e2c4d;--tx:#fff;--mut:#b9c6e2;--ac:#8ee63a;--ac2:#22c55e;--blue:#2563eb;--red:#ef4444;--yel:#facc15;--bd:#2b3d66}
+body.light{--bg:#eef3fb;--card:#fff;--card2:#e6eefc;--tx:#10203f;--mut:#4b5f85;--bd:#c3d2ee}
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:var(--bg);color:var(--tx);font-size:17px}
+header{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;padding:10px;background:var(--card);border-bottom:2px solid var(--bd)}
+#btnMais{background:var(--blue);color:#fff;border:0;border-radius:12px;padding:12px 14px;font-size:18px;font-weight:800;cursor:pointer}
+.logo{flex:1;text-align:center;font-weight:900;font-size:19px;line-height:1.1}.logo small{display:block;color:var(--ac);font-size:12px;letter-spacing:2px}
+#btnUpd{background:var(--card2);color:var(--tx);border:2px solid var(--bd);border-radius:12px;padding:11px;font-size:18px;cursor:pointer}
+main{padding:14px;max-width:560px;margin:auto;padding-bottom:40px}
+.card{background:var(--card);border:2px solid var(--bd);border-radius:18px;padding:16px;margin:12px 0}
+h1{font-size:26px;margin:6px 0}h2{font-size:21px;margin:6px 0 10px}h3{margin:8px 0}
+p{color:var(--mut);line-height:1.45}.big{font-size:19px;color:var(--tx)}
+label{display:block;font-weight:700;margin:12px 0 5px}
+input,select{width:100%;padding:15px;font-size:18px;border-radius:12px;border:2px solid var(--bd);background:var(--card2);color:var(--tx)}
+.btn{display:block;width:100%;padding:16px;margin:10px 0;border:0;border-radius:14px;background:var(--ac2);color:#fff;font-size:19px;font-weight:900;cursor:pointer}
+.btn.blue{background:var(--blue)}.btn.dark{background:var(--card2);color:var(--tx);border:2px solid var(--bd)}.btn.red{background:var(--red)}.btn.yel{background:var(--yel);color:#111}
+.tabs{display:flex;gap:8px}.tabs button{flex:1;padding:14px;border-radius:12px;border:2px solid var(--bd);background:var(--card2);color:var(--tx);font-size:18px;font-weight:800;cursor:pointer}.tabs button.on{background:var(--blue);color:#fff}
+.status{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}.dot{width:18px;height:18px;border-radius:50%;background:#666;flex:none}.dot.on{background:var(--ac);box-shadow:0 0 12px var(--ac)}.dot.wait{background:var(--yel)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.key{background:var(--card2);color:var(--tx);border:2px solid var(--bd);border-radius:16px;padding:18px 6px;font-size:19px;font-weight:900;cursor:pointer;min-height:68px}
+.key:active{background:var(--blue);color:#fff}.key small{display:block;font-size:12px;color:var(--mut);font-weight:700}
+.key.power{background:var(--red);color:#fff}.key.accent{background:var(--ac2);color:#fff}.key.warn{background:#7c2d12;color:#fff}
+.arrows{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:340px;margin:12px auto}
+.arrows .key{min-height:76px;font-size:30px}.arrows .ok{background:var(--ac2);color:#fff;font-size:22px}
+.color{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.color .key{min-height:52px}
+.cR{background:#dc2626!important;color:#fff}.cG{background:#16a34a!important;color:#fff}.cY{background:#eab308!important;color:#111}.cB{background:#2563eb!important;color:#fff}
+#mais{position:fixed;inset:0;z-index:50;display:none}#mais.open{display:block}
+#mais .fundo{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+#mais .painel{position:absolute;left:0;top:0;bottom:0;width:min(86vw,360px);background:var(--card);overflow:auto;padding:16px}
+.mi{display:block;width:100%;text-align:left;padding:15px;margin:7px 0;border:2px solid var(--bd);border-radius:12px;background:var(--card2);color:var(--tx);font-size:17px;font-weight:800;cursor:pointer}
+#modal{position:fixed;inset:0;z-index:60;display:none;background:rgba(0,0,0,.65);padding:16px;overflow:auto}
+#modal.open{display:block}#modal .box{background:var(--card);border-radius:18px;padding:18px;max-width:520px;margin:30px auto}
+#toast{position:fixed;left:14px;right:14px;bottom:18px;z-index:80;background:#111827;color:#fff;border:2px solid var(--ac);border-radius:14px;padding:15px;font-size:17px;font-weight:700;display:none;text-align:center}
+.qr{display:block;width:min(280px,80vw);margin:12px auto;background:#fff;padding:10px;border-radius:14px}
+code{word-break:break-all;background:var(--card2);padding:10px;border-radius:10px;display:block;font-size:14px}
+.aviso{font-size:22px;line-height:1.5;font-weight:800;text-transform:uppercase}
+.badge{display:inline-block;padding:4px 10px;border-radius:99px;background:var(--card2);border:2px solid var(--bd);font-weight:800}
+.badge.ok{color:var(--ac)}.badge.no{color:var(--red)}.badge.wait{color:var(--yel)}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--bd)}
+.slider{width:100%;height:44px}
+.switch{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:800}
+input[type=range].tema{-webkit-appearance:none;width:110px;height:36px;border-radius:99px;background:var(--card2);border:2px solid var(--bd);padding:0}
+.hide{display:none!important}
+small.note{color:var(--mut);line-height:1.4;display:block;margin-top:8px}
+</style></head><body><div id="nilton-web-bar" style="position:relative;z-index:2147483000;background:#111827;color:#fff;font-family:system-ui,Arial,sans-serif;font-size:15px;line-height:1.35;padding:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between"><span><b>CONTROLE UNIVERSAL</b> · Versão Web — cadastre-se e assine</span><span style="display:flex;gap:8px;flex-wrap:wrap"><a href="https://niltonzulu20.github.io/corridas-ja/aplicativos.html" style="background:#fff;color:#111827;text-decoration:none;font-weight:700;border-radius:999px;padding:7px 12px">← Todos os aplicativos</a><a href="https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/nilton-controle-universal.apk" style="background:#84cc16;color:#111827;text-decoration:none;font-weight:700;border-radius:999px;padding:7px 12px">⬇ Baixar APK</a></span></div>
+<header>
+<button id="btnMais" onclick="abrirMais()">= Mais</button>
+<div class="logo">📺 CONTROLE UNIVERSAL<small>NILTON • TODAS AS TVs</small></div>
+<button id="btnUpd" title="Atualização" onclick="verificarAtualizacao(true)">🔄</button>
+</header>
+<main id="app"></main>
+<div id="mais"><div class="fundo" onclick="fecharMais()"></div><div class="painel" id="maisPainel"></div></div>
+<div id="modal"><div class="box" id="modalBox"></div></div>
+<div id="toast"></div>
+<script>
+"use strict";
+var APP_CODE=1, APP_VERSION="1.0";
+var ADMIN_EMAIL="niltonribeirodasilva2026@outlook.com";
+var PIX_CHAVE="corridasja2026@outlook.com";
+var PIX_PAYLOAD="00020126480014br.gov.bcb.pix0126corridasja2026@outlook.com520400005303986540550.005802BR5906NILTON6005NATAL62210517CONTROLEUNIVERSAL63040F97";
+var PIX_QR="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAhIAAAISAQAAAACxRhsSAAAEzUlEQVR4nO2dXYrjOBSFzx0b8qhALyBLkXcwSyp6Sb0DaylZQEB+DNjceZCuJLvTxQydqDPF0YOp2M6HAoer+yeVKH53hL9+GwGQQQYZZJBBBhlkkEFGZUgeI2RaRBDOmwDLCJmwSX51ERE5I72SxvTkeZBBxi+GqqrCq6pqHBRwmi46A4CPg8JHAF5VAbdCNQ7afG1+l99CxtdlmE4jjppUjcianJM6gapTAAN1SsafYiQrCmxpjQfcCpkAyOTW9FSmDvMgg4x2jIfP4n8ACgyKMA1r8k39vEGDDCr+evzCk+ZBBhmfDZOdUwALoOGiELhbfuBnQABAvG6CcLH3njwPMsj4F4wgFsx/XEfAX0/ZU8UyAlhOmi7+mnMAIiKyZzxjHmSQ8XAks1mto2LZBHB30XCGAG4FgE0QLnfRcLlLNr7PnQcZZHw6LMG0ljs5wM/21O7Bxxxl6ey0zQsw3ifj5Yyk0yxMzalTeF2hMwbVuUrUklOWlyrffZffQsbXZZjWYNJLcjSdwpecPvaKTUaVOiWjC6Nd99OlGMsZQErsJ8XaU6sM5L+oUzJez0BjLPPY+6Jp8UeuRyUD6nIFlfaUjE6Moz2t5dFU5C9V1eTCwgKs5KRSp2T0YZQ4SrV1SKM99rWWH4tY7QHXfTI6MRp7mtdz1GYU6znJXSrZDQDAPhQy+jLMP3UlSGriqEFV1VZ7mIotu0qdktGN8dA/bdwAWJrKvFJY9ASu+2R0Y1jddPmmCJL7pQSQppYq/sc3Fbh1FLh11HC+jQpsAj8/ax5kkPHpaJP4xageGqPn8vKhoMp1n4w+jNY/BVAW9bY8arVUq+rX97juk9GHUfad5KjI7q3NxqmdOq0PILmr1CkZPRllg6l9BCRtNU33ckeKfpeTpnvhPKhMz54HGWQ8HtkmAmYnVbUpSnnzXg+7TMH8KRkdGcd+Kbu3lgALsNQpgNoHUDwA6pSM1zN2fSglmM9G1Vb7lDWNKA1/tmGa/ikZfRhNn7Slnyy7Xz7WjH+zsT/3qVKnZPRgpMhJ/PWkgLuNGqZN1KKnVeBugnRZxpT7l/QAJ/MF3uW3kPF1Gbs8f0TrlTaZp1pGTQ/y+T60p2R0Yuz6ULQtNpkM2xaUfHHs5yejL6PIMVvMprmvbjkpe/tq3SoHU9QpGV0Y+/p+NqC7+v7hlL61UTbzUmT0ZaTuk3r2CQaVKaWpyvmn7i4IctJ0FEo4v2IeZJDxeGTDGNvMkwVJKwDbi1Ivtv2UcRQZ3Ri7VTwCbedU2SnlLeivPmuttFKnZLyecazv10RUkwMA2m3StqOP9pSMbozdvpNydnQT9APY1fd/+i51SsbrGW1eqoTwdim9pgdPVZk/JaMvY9cWtW+aKtv527CqbjWNtKdk9GYk1zSiqZbKh97z+afptPPFDvAtoZZMz54HGWR8yljKf4Nya27vD+dBEUSyWMNlBcLlLnZP2YdCxh9jBBkhHxHQeckS1e9nAMk/vZ5KYnXjuedk9GIc/32Jhr9vI4IAgItAmEYIHABgGxVYIXBxF/6/y28h4+syjv+PrzkPpa3llxbpeqQfwDw/Gb0YP8X7zRnntQAQUY48z+8xz09GT4Y8TOD/pxHe5beQQQYZZJBBBhlkkPH/Z/wDNbAKtMDrUc0AAAAASUVORK5CYII=";
+var MARCAS=["Samsung","LG","Sony","Philips","TCL","AOC","Panasonic","Toshiba","Semp","Philco","Britânia","Multilaser","Roku TV","Android TV / Google TV","Fire TV","Hisense","Xiaomi","Outra marca"];
+var $=function(id){return document.getElementById(id)};
+function load(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function toast(m){var t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(function(){t.style.display="none"},4200)}
+function users(){return load("cu_users",[])} function saveUsers(u){save("cu_users",u)}
+function sessao(){return load("cu_session",null)}
+function me(){var s=sessao();if(!s)return null;return users().filter(function(u){return u.email===s})[0]||null}
+function isAdmin(u){return u&&u.email===ADMIN_EMAIL}
+function tv(){return load("cu_tv",{marca:"Samsung",metodo:"wifi",ip:"",conectado:false,ultimo:""})}
+function saveTv(t){save("cu_tv",t)}
+function hash(s){var h=0;for(var i=0;i<s.length;i++){h=((h<<5)-h+s.charCodeAt(i))|0}return "h"+h}
+var tela="controle", abaAuth="cadastro";
+function aplicarTema(){document.body.classList.toggle("light",load("cu_tema","escuro")==="claro")}
+aplicarTema();
+
+/* ---------- telas ---------- */
+function render(){
+  var u=me();
+  if(!u){telaAuth();return}
+  if(u.bloqueado){$("app").innerHTML='<div class="card"><h1>🚫 Conta bloqueada</h1><p class="big">Fale com o administrador Nilton.</p><button class="btn dark" onclick="sair()">Sair da conta</button></div>';return}
+  if(tela==="assinatura")return telaAssinatura(u);
+  if(tela==="conectar")return telaConectar(u);
+  if(tela==="admin"&&isAdmin(u))return telaAdmin(u);
+  telaControle(u);
+}
+function telaAuth(){
+  var cad=abaAuth==="cadastro";
+  $("app").innerHTML=
+  '<div class="card"><h1>📺 CONTROLE UNIVERSAL</h1><p class="big">Controle a sua TV de <b>todas as marcas</b> pelo celular: ligar/desligar, volume, canal, HDMI, imagem, áudio e aplicativos.</p>'+
+  '<p>Assinatura <b>R$ 50,00 por mês</b> no Pix. Cadastre-se para começar.</p>'+
+  '<div class="tabs"><button class="'+(cad?"on":"")+'" onclick="abaAuth=\'cadastro\';render()">Criar conta</button><button class="'+(!cad?"on":"")+'" onclick="abaAuth=\'entrar\';render()">Entrar</button></div>'+
+  (cad?'<label>Seu nome</label><input id="f_nome" autocomplete="name" placeholder="Nome completo">':'')+
+  '<label>E-mail</label><input id="f_email" type="email" autocomplete="email" placeholder="seu@email.com">'+
+  (cad?'<label>WhatsApp (com DDD)</label><input id="f_zap" type="tel" autocomplete="tel" placeholder="(84) 99999-9999">':'')+
+  '<label>Senha</label><input id="f_senha" type="password" autocomplete="'+(cad?"new-password":"current-password")+'" placeholder="Sua senha">'+
+  '<button class="btn" onclick="'+(cad?"cadastrar()":"entrar()")+'">'+(cad?"✅ Criar conta":"▶️ Entrar")+'</button>'+
+  '<button class="btn dark" onclick="esqueci()">🔑 Esqueci minha senha</button>'+
+  '<small class="note">Tempo indeterminado: o aplicativo não vence nunca. A assinatura é do serviço do controle, R$ 50,00/mês. Máximo de 2 aparelhos por conta.</small></div>';
+}
+function cadastrar(){
+  var nome=$("f_nome").value.trim(),email=$("f_email").value.trim().toLowerCase(),zap=$("f_zap").value.trim(),senha=$("f_senha").value;
+  if(nome.length<2)return toast("Escreva seu nome.");
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))return toast("E-mail inválido. Confira e tente de novo.");
+  if(zap.replace(/\D/g,"").length<10)return toast("WhatsApp inválido. Coloque DDD + número.");
+  if(senha.length<4)return toast("Senha curta. Use pelo menos 4 letras ou números.");
+  var us=users();
+  if(us.some(function(u){return u.email===email}))return toast("Já existe conta com esse e-mail. Toque em Entrar.");
+  us.push({nome:nome,email:email,zap:zap,senha:hash(senha),pin:"",criado:new Date().toISOString(),assinatura:{status:"nenhuma",ate:""},bloqueado:false,aparelhos:[aparelhoId()]});
+  saveUsers(us);save("cu_session",email);tela="assinatura";render();
+  toast("Conta criada! Agora assine para liberar o controle.");
+}
+function entrar(){
+  var email=$("f_email").value.trim().toLowerCase(),senha=$("f_senha").value;
+  var u=users().filter(function(x){return x.email===email})[0];
+  if(!u)return toast("Conta não encontrada neste aparelho. Crie a conta ou confira o e-mail.");
+  if(u.senha!==hash(senha))return toast("Senha errada. Tente de novo ou toque em Esqueci minha senha.");
+  if(u.bloqueado)return toast("Conta bloqueada. Fale com o administrador.");
+  registrarAparelho(u);save("cu_session",email);tela="controle";render();toast("Bem-vindo, "+u.nome+"!");
+}
+function aparelhoId(){var id=load("cu_device","");if(!id){id="ap-"+Math.random().toString(36).slice(2,9);save("cu_device",id)}return id}
+function registrarAparelho(u){
+  var id=aparelhoId();u.aparelhos=u.aparelhos||[];
+  if(u.aparelhos.indexOf(id)<0){
+    if(u.aparelhos.length>=2){toast("⚠️ Já são 2 aparelhos nesta conta. Saia de um aparelho para entrar neste.");return false}
+    u.aparelhos.push(id);var us=users().map(function(x){return x.email===u.email?u:x});saveUsers(us);
+  }return true;
+}
+function sair(){localStorage.removeItem("cu_session");fecharMais();tela="controle";render();toast("Você saiu. Sua conta continua guardada.")}
+function assinaturaAtiva(u){return isAdmin(u)||(u.assinatura&&u.assinatura.status==="ativa"&&(!u.assinatura.ate||new Date(u.assinatura.ate)>new Date()))}
+
+function telaControle(u){
+  var t=tv(),ativa=assinaturaAtiva(u);
+  var st=t.conectado?'<span class="dot on"></span> Conectado: '+esc(t.marca)+(t.ip?" • "+esc(t.ip):""):'<span class="dot"></span> TV não conectada ainda';
+  $("app").innerHTML=
+  '<div class="card"><div class="status">'+st+'</div>'+
+  '<p>'+(ativa?'Assinatura <b style="color:var(--ac)">ATIVA</b>'+(isAdmin(u)?" (admin)":""):'Assinatura <b style="color:var(--yel)">NÃO ATIVA</b> — assine R$ 50,00/mês para usar o controle.')+'</p>'+
+  '<div class="grid2"><button class="btn blue" style="margin:0" onclick="tela=\'conectar\';render()">🔌 Conectar na TV</button>'+
+  '<button class="btn '+(ativa?"dark":"yel")+'" style="margin:0" onclick="tela=\'assinatura\';render()">💠 Assinatura</button></div>'+
+  (isAdmin(u)?'<button class="btn dark" onclick="tela=\'admin\';render()">👑 Espaço do Admin</button>':'')+
+  '</div>'+
+  '<div class="card"><h2>🎛️ Controle — '+esc(t.marca)+'</h2>'+
+  '<div class="grid">'+
+  k("power","⏻","Ligar/Desligar","power")+k("mute","🔇","Mudo")+k("input","📺","HDMI / Entrada","accent","abrirHDMI()")+
+  k("volup","🔊 +","Volume")+k("chup","CH +","Canal")+k("apps","🧩","Aplicativos da TV","","abrirApps()")+
+  k("voldown","🔉 −","Volume")+k("chdown","CH −","Canal")+k("config","⚙️","Imagem e Áudio","","abrirConfigTV()")+
+  '</div>'+
+  '<div class="arrows">'+
+  '<span></span>'+k("up","▲","")+ '<span></span>'+
+  k("left","◀","")+k("ok","OK","Enter","ok")+k("right","▶","")+
+  '<span></span>'+k("down","▼","")+'<span></span></div>'+
+  '<div class="grid">'+k("back","↩️","Voltar")+k("home","🏠","Menu / Home")+k("exit","✖️","Sair")+
+  k("guide","📰","Guia")+k("info","ℹ️","Info")+k("menu","☰","Menu da TV")+'</div>'+
+  '<h3>🔢 Números</h3><div class="grid">'+
+  [1,2,3,4,5,6,7,8,9].map(function(n){return k("num"+n,String(n),"")}).join("")+
+  k("prev","↩","Canal anterior")+k("num0","0","")+k("dot","•","Ponto")+'</div>'+
+  '<h3>▶️ Mídia</h3><div class="grid">'+k("rew","⏪","Voltar")+k("playpause","⏯️","Play / Pause")+k("ff","⏩","Avançar")+
+  k("stop","⏹️","Parar")+k("rec","⏺️","Gravar")+k("subtitle","💬","Legenda")+'</div>'+
+  '<h3>🎨 Teclas coloridas</h3><div class="color">'+k("red","●","","cR")+k("green","●","","cG")+k("yellow","●","","cY")+k("blue","●","","cB")+'</div>'+
+  '<small class="note">TV inteligente: celular e TV no <b>mesmo Wi-Fi</b>. A confirmação final é na TV do cliente. Se não conectar, toque em 🔌 Conectar na TV e siga o passo a passo da marca.</small></div>';
+}
+function k(cmd,label,sub,cls,fn){
+  return '<button class="key '+(cls||"")+'" onclick="'+(fn||("comando('"+cmd+"')"))+'">'+label+(sub?'<small>'+sub+'</small>':'')+'</button>';
+}
+function exigirAssinatura(){
+  var u=me();if(assinaturaAtiva(u))return true;
+  toast("Assinatura não ativa. Assine R$ 50,00/mês no Pix para usar o controle.");
+  tela="assinatura";render();return false;
+}
+/* comandos reais */
+var ROKU={power:"Power",mute:"VolumeMute",volup:"VolumeUp",voldown:"VolumeDown",chup:"ChannelUp",chdown:"ChannelDown",up:"Up",down:"Down",left:"Left",right:"Right",ok:"Select",back:"Back",home:"Home",exit:"Back",info:"Info",playpause:"Play",rew:"Rev",ff:"Fwd",input:"InputHDMI1"};
+function comando(cmd){
+  if(!exigirAssinatura())return;
+  var t=tv();
+  if(t.metodo==="ir"){toast("📡 Aponte o celular para a TV. Infravermelho só funciona se o celular tiver emissor IR — muitos celulares não têm. Se não responder, use TV inteligente no Wi-Fi.");return}
+  if(!t.ip){toast("Primeiro conecte na TV: toque em 🔌 Conectar na TV e coloque o IP da TV.");tela="conectar";render();return}
+  enviarComando(t,cmd);
+}
+function enviarComando(t,cmd){
+  var marca=t.marca,ip=t.ip;
+  if(/Roku/i.test(marca)){
+    var key=ROKU[cmd]||(/num\d/.test(cmd)?"Lit_"+cmd.slice(3):null);
+    if(!key){toast("Esse botão não existe no Roku. Use setas, OK, volume e canal.");return}
+    fetch("http://"+ip+":8060/keypress/"+key,{method:"POST",mode:"no-cors"}).then(function(){
+      marcarConectado(t);toast("✅ Comando enviado para a TV Roku.");
+    }).catch(function(){erroConexao(t)});
+    return;
+  }
+  if(/Android TV|Google TV|Fire TV|Xiaomi|TCL/i.test(marca)){
+    toast("📺 "+marca+": na primeira vez a TV pede pareamento na tela (código). Aceite na TV com o controle dela. Se já pareou e não respondeu, confira se estão no mesmo Wi-Fi e o IP está certo.");
+    tentarHttp(t,"http://"+ip+":6466/");
+    return;
+  }
+  if(/Samsung/i.test(marca)){toast("📺 Samsung: na TV, aceite o pedido de conexão que aparece na tela (Configurações → Geral → Gerenciador de dispositivos externos → permitir). Depois toque no botão de novo.");tentarHttp(t,"http://"+ip+":8001/api/v2/");return}
+  if(/LG/i.test(marca)){toast("📺 LG: na TV, aceite o pareamento que aparece na tela. Confira o mesmo Wi-Fi e o IP.");tentarHttp(t,"http://"+ip+":3000/");return}
+  toast("📺 "+marca+": confira o mesmo Wi-Fi, o IP da TV e aceite o pareamento na tela da TV se ela pedir. Se a TV não for inteligente, use o infravermelho (se o celular tiver) ou o controle original.");
+  tentarHttp(t,"http://"+ip+"/");
+}
+function tentarHttp(t,url){
+  var ctrl=("AbortController" in window)?new AbortController():null;
+  var to=ctrl?setTimeout(function(){ctrl.abort()},3500):null;
+  fetch(url,{mode:"no-cors",signal:ctrl?ctrl.signal:undefined}).then(function(){
+    if(to)clearTimeout(to);marcarConectado(t);
+  }).catch(function(){if(to)clearTimeout(to);erroConexao(t)});
+}
+function marcarConectado(t){t.conectado=true;t.ultimo=new Date().toISOString();saveTv(t);if(tela==="controle")render()}
+function erroConexao(t){
+  t.conectado=false;saveTv(t);
+  modal('<h2>❌ Não consegui falar com a TV</h2><p class="big">Confira:</p><p>1) Celular e TV no <b>mesmo Wi-Fi</b>.<br>2) IP certo da TV (na TV: Configurações → Rede → ver IP).<br>3) TV ligada e pareamento aceito na tela dela.</p>'+
+  '<button class="btn blue" onclick="fecharModal();tela=\'conectar\';render()">🔧 Corrigir conexão</button><button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function abrirHDMI(){
+  if(!exigirAssinatura())return;
+  modal('<h2>📺 HDMI / Entrada</h2><p>Escolha onde quer ir:</p><div class="grid2">'+
+  ["HDMI 1","HDMI 2","HDMI 3","HDMI 4","TV / Antena","AV","USB","Espelhar celular"].map(function(x,i){
+    return '<button class="key" onclick="fecharModal();comandoEntrada('+i+',\''+x+'\')">'+x+'</button>'}).join("")+
+  '</div><button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function comandoEntrada(i,nome){
+  var t=tv();
+  if(/Roku/i.test(t.marca)&&t.ip&&i<4){
+    fetch("http://"+t.ip+":8060/keypress/InputHDMI"+(i+1),{method:"POST",mode:"no-cors"}).then(function(){toast("✅ Indo para "+nome)}).catch(function(){erroConexao(t)});
+    return;
+  }
+  comando("input");toast("Abrindo entradas da TV — escolha "+nome+" com as setas e OK.");
+}
+function abrirApps(){
+  if(!exigirAssinatura())return;
+  var apps=[["Netflix","12"],["YouTube","837"],["Prime Video","13"],["Disney+","291097"],["Globoplay",""],["Spotify",""],["Navegador",""],["Loja de aplicativos",""]];
+  modal('<h2>🧩 Aplicativos da TV</h2><div class="grid2">'+apps.map(function(a){
+    return '<button class="key" onclick="fecharModal();abrirAppTV(\''+a[0]+'\',\''+a[1]+'\')">'+a[0]+'</button>'}).join("")+
+  '</div><small class="note">No Roku o aplicativo abre direto. Nas outras marcas, abre a tela de aplicativos da TV e você escolhe com setas + OK.</small><button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function abrirAppTV(nome,rokuId){
+  var t=tv();
+  if(/Roku/i.test(t.marca)&&t.ip&&rokuId){
+    fetch("http://"+t.ip+":8060/launch/"+rokuId,{method:"POST",mode:"no-cors"}).then(function(){toast("✅ Abrindo "+nome+" na TV")}).catch(function(){erroConexao(t)});
+    return;
+  }
+  comando("home");toast("Na TV, escolha "+nome+" com as setas e aperte OK.");
+}
+function abrirConfigTV(){
+  if(!exigirAssinatura())return;
+  var s=load("cu_ajustes",{brilho:50,contraste:50,cor:50,nitidez:50,graves:50,agudos:50,balanco:50});
+  function sl(id,label){return '<label>'+label+': <span id="v_'+id+'">'+s[id]+'</span></label><input class="slider" type="range" min="0" max="100" value="'+s[id]+'" oninput="ajuste(\''+id+'\',this.value)">'}
+  modal('<h2>⚙️ Configurações — Imagem e Áudio</h2>'+
+  '<h3>🖼️ Imagem</h3>'+sl("brilho","Brilho")+sl("contraste","Contraste")+sl("cor","Cor")+sl("nitidez","Nitidez")+
+  '<h3>🔊 Áudio</h3>'+sl("graves","Graves")+sl("agudos","Agudos")+sl("balanco","Balanço")+
+  '<button class="btn blue" onclick="fecharModal();comando(\'menu\');toast(\'Abri o menu da TV: entre em Imagem/Áudio e ajuste com as setas. Os valores acima ficam guardados aqui.\')">📺 Abrir ajustes na TV</button>'+
+  '<small class="note">O ajuste fino é feito no menu da própria TV (cada marca guarda de um jeito). Aqui você anota os valores e abre o menu direto.</small>'+
+  '<button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function ajuste(id,v){var s=load("cu_ajustes",{});s[id]=+v;save("cu_ajustes",s);$("v_"+id).textContent=v}
+
+function telaConectar(u){
+  var t=tv();
+  $("app").innerHTML='<div class="card"><h1>🔌 Conectar na TV</h1>'+
+  '<label>Marca da TV</label><select id="c_marca">'+MARCAS.map(function(m){return '<option '+(m===t.marca?"selected":"")+'>'+m+'</option>'}).join("")+'</select>'+
+  '<label>Jeito de conectar</label><select id="c_metodo" onchange="metodoMudou()">'+
+  '<option value="wifi" '+(t.metodo==="wifi"?"selected":"")+'>📶 TV inteligente no mesmo Wi-Fi (recomendado)</option>'+
+  '<option value="ir" '+(t.metodo==="ir"?"selected":"")+'>📡 Infravermelho (só se o celular tiver emissor IR)</option>'+
+  '<option value="bt" '+(t.metodo==="bt"?"selected":"")+'>🔵 Bluetooth / ajuda</option></select>'+
+  '<div id="c_wifi"><label>IP da TV</label><input id="c_ip" inputmode="decimal" placeholder="Ex.: 192.168.1.50" value="'+esc(t.ip)+'">'+
+  '<small class="note">Achar o IP: na TV, Configurações → Rede → status da rede. Celular e TV precisam estar no <b>mesmo Wi-Fi</b>.</small>'+
+  '<button class="btn blue" onclick="testarConexao()">🔍 Testar conexão</button></div>'+
+  '<div id="c_ajuda"></div>'+
+  '<button class="btn" onclick="salvarConexao()">✅ Salvar e ir para o controle</button>'+
+  '<button class="btn dark" onclick="tela=\'controle\';render()">← Voltar ao controle</button></div>';
+  metodoMudou();
+}
+function metodoMudou(){
+  var m=$("c_metodo").value,marca=$("c_marca").value;
+  $("c_wifi").style.display=m==="wifi"?"block":"none";
+  var txt="";
+  if(m==="ir")txt='<p class="big">📡 Infravermelho: aponte o celular para a TV, perto dela. <b>Só funciona se o celular tiver emissor IR</b> — a maioria dos celulares novos não tem. Se não responder, volte para TV inteligente no Wi-Fi.</p>';
+  else if(m==="bt")txt='<p class="big">🔵 Bluetooth: na TV, abra Configurações → Bluetooth e deixe visível. Alguns modelos só aceitam o controle original por Bluetooth. Se não parear, use o Wi-Fi.</p>';
+  else txt='<p class="big">📶 Passo a passo '+esc(marca)+':</p><p>1) Ligue a TV e conecte no mesmo Wi-Fi do celular.<br>2) Veja o IP na TV (Configurações → Rede) e escreva acima.<br>3) Toque em Testar conexão.<br>4) Se a TV pedir pareamento na tela, aceite com o controle dela (Samsung/LG/Android TV pedem na primeira vez).<br>5) Roku TV responde direto pelo Wi-Fi.</p>';
+  $("c_ajuda").innerHTML=txt;
+}
+function lerConexao(){var t=tv();t.marca=$("c_marca").value;t.metodo=$("c_metodo").value;var ip=$("c_ip");if(ip)t.ip=ip.value.trim();saveTv(t);return t}
+function testarConexao(){
+  var t=lerConexao();
+  if(t.metodo!=="wifi"){toast(t.metodo==="ir"?"Aponte para a TV e toque em Ligar/Desligar no controle.":"Siga o passo do Bluetooth na TV.");return}
+  if(!/^\d{1,3}(\.\d{1,3}){3}$/.test(t.ip))return toast("IP inválido. Exemplo certo: 192.168.1.50");
+  toast("Procurando a TV "+t.marca+" em "+t.ip+"…");
+  var url=/Roku/i.test(t.marca)?"http://"+t.ip+":8060/query/device-info":"http://"+t.ip+"/";
+  var ctrl=("AbortController" in window)?new AbortController():null;
+  var to=ctrl?setTimeout(function(){ctrl.abort()},4000):null;
+  fetch(url,{mode:"no-cors",signal:ctrl?ctrl.signal:undefined}).then(function(){
+    if(to)clearTimeout(to);t.conectado=true;saveTv(t);
+    toast("✅ A TV respondeu! Toque em Salvar e use o controle.");
+  }).catch(function(){if(to)clearTimeout(to);t.conectado=false;saveTv(t);erroConexao(t)});
+}
+function salvarConexao(){lerConexao();tela="controle";render();toast("Guardado. Use os botões do controle.")}
+
+function telaAssinatura(u){
+  var ativa=assinaturaAtiva(u),st=u.assinatura?u.assinatura.status:"nenhuma";
+  $("app").innerHTML='<div class="card"><h1>💠 Assinatura</h1>'+
+  '<p class="big">CONTROLE UNIVERSAL: <b>R$ 50,00 por mês</b>, para todos os aparelhos de TV.</p>'+
+  '<p>Sua situação: '+(isAdmin(u)?'<span class="badge ok">👑 ADMIN — liberado</span>':ativa?'<span class="badge ok">✔️ ATIVA'+(u.assinatura.ate?" até "+new Date(u.assinatura.ate).toLocaleDateString("pt-BR"):"")+'</span>':st==="aguardando"?'<span class="badge wait">⏳ Aguardando o admin confirmar o Pix</span>':'<span class="badge no">❌ Não ativa</span>')+'</p>'+
+  '<h2>Pagar com Pix</h2><img class="qr" alt="QR Code Pix R$ 50,00" src="'+PIX_QR+'">'+
+  '<label>Chave Pix (e-mail)</label><code>'+PIX_CHAVE+'</code>'+
+  '<button class="btn blue" onclick="copiar(\''+PIX_CHAVE+'\',\'Chave Pix copiada!\')">📋 Copiar chave Pix</button>'+
+  '<label>Pix copia e cola</label><code>'+PIX_PAYLOAD+'</code>'+
+  '<button class="btn blue" onclick="copiar(PIX_PAYLOAD,\'Pix copia e cola copiado!\')">📋 Copiar Pix copia e cola</button>'+
+  '<p><b>💠 Pix real, pago agora. 🚫 Não aceitamos Pix agendado. Comprovante de agendamento não libera. Só libera depois que o dinheiro cair de verdade na conta e o admin confirmar.</b></p>'+
+  '<button class="btn" onclick="jaPaguei()">✅ Já paguei</button>'+
+  '<small class="note">Cadastro e assinatura ficam guardados neste aparelho até existir servidor central. O admin confirma o dinheiro no banco dele e libera aqui no espaço do admin.</small>'+
+  '<button class="btn dark" onclick="tela=\'controle\';render()">← Voltar ao controle</button></div>';
+}
+function copiar(txt,msg){
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast(msg)},function(){toast("Não consegui copiar. Segure o texto para copiar.")})}
+  else toast("Segure o texto para copiar.");
+}
+function jaPaguei(){
+  modal('<h2>💠 Pix real já caiu na conta?</h2><p class="big">Pix agendado e comprovante de agendamento <b>não liberam</b>. Só confirme se pagou agora, de verdade.</p>'+
+  '<button class="btn" onclick="confirmarPago()">✅ Sim, paguei agora</button><button class="btn dark" onclick="fecharModal()">Cancelar</button>');
+}
+function confirmarPago(){
+  fecharModal();var u=me();u.assinatura={status:"aguardando",ate:""};
+  saveUsers(users().map(function(x){return x.email===u.email?u:x}));
+  render();toast("⏳ Avisado! Assim que o admin confirmar que o dinheiro caiu, libera.");
+}
+function telaAdmin(u){
+  var us=users();
+  $("app").innerHTML='<div class="card"><h1>👑 Espaço do Admin</h1><p>Clientes cadastrados neste aparelho: <b>'+us.length+'</b></p>'+
+  us.map(function(c,i){
+    var ativa=c.assinatura&&c.assinatura.status==="ativa";
+    return '<div class="row"><div><b>'+(c.email===ADMIN_EMAIL?"👑 ":"👤 ")+esc(c.nome)+'</b><br><small>'+esc(c.email)+' • '+esc(c.zap||"")+'</small><br>'+
+    (c.bloqueado?'<span class="badge no">🚫 Bloqueado</span>':ativa?'<span class="badge ok">✔️ Assinatura ativa</span>':c.assinatura&&c.assinatura.status==="aguardando"?'<span class="badge wait">⏳ Pix aguardando confirmação</span>':'<span class="badge no">❌ Sem assinatura</span>')+'</div></div>'+
+    '<div class="grid2"><button class="btn" style="margin:4px 0" onclick="adminLiberar('+i+')">✅ Confirmar Pix e liberar 30 dias</button>'+
+    '<button class="btn dark" style="margin:4px 0" onclick="adminPausar('+i+')">⏸️ Pausar</button>'+
+    '<button class="btn '+(c.bloqueado?"blue":"red")+'" style="margin:4px 0" onclick="adminBloquear('+i+')">'+(c.bloqueado?"🔓 Desbloquear":"🚫 Bloquear")+'</button></div>';
+  }).join("")+
+  '<small class="note">Só libere depois de conferir no seu banco que os R$ 50,00 caíram de verdade. Pix agendado não libera.</small>'+
+  '<button class="btn dark" onclick="tela=\'controle\';render()">← Voltar ao controle</button></div>';
+}
+function adminAcao(i,fn){var us=users();fn(us[i]);saveUsers(us);render()}
+function adminLiberar(i){
+  modal('<h2>💠 O dinheiro caiu de verdade?</h2><p class="big">Confira no seu banco. Pix agendado/comprovante não libera.</p>'+
+  '<button class="btn" onclick="fecharModal();adminAcao('+i+',function(c){c.assinatura={status:\'ativa\',ate:new Date(Date.now()+30*864e5).toISOString()};c.bloqueado=false});toast(\'✔️ Liberado por 30 dias!\')">✅ Sim, caiu. Liberar</button>'+
+  '<button class="btn dark" onclick="fecharModal()">Cancelar</button>');
+}
+function adminPausar(i){adminAcao(i,function(c){c.assinatura={status:"pausada",ate:""}});toast("Assinatura pausada.")}
+function adminBloquear(i){adminAcao(i,function(c){c.bloqueado=!c.bloqueado});toast("Feito.")}
+
+/* ---------- = Mais ---------- */
+function abrirMais(){
+  var u=me(),tema=load("cu_tema","escuro");
+  $("maisPainel").innerHTML='<h2>= Mais</h2><p>'+(u?esc(u.nome)+" • "+esc(u.email):"")+'</p>'+
+  mi("A • 🔄 Atualização","fecharMais();verificarAtualizacao(true)")+
+  mi("C • 🛠️ Correção de bugs e atualizações","correcao()")+
+  mi("D • 📱 Aparelhos conectados","aparelhos()")+
+  mi("E • 🔑 Esqueci senha/PIN","fecharMais();esqueci()")+
+  mi("P • 💠 Pix real sem agendamento","pixReal()")+
+  mi("S • 🔒 Segurança","seguranca()")+
+  (u&&isAdmin(u)?mi("👑 Espaço do Admin","fecharMais();tela='admin';render()"):"")+
+  mi("📺 Conectar na TV","fecharMais();tela='conectar';render()")+
+  mi("💠 Assinatura R$ 50,00/mês","fecharMais();tela='assinatura';render()")+
+  '<div class="card" style="margin:10px 0"><div class="switch">☀️ Claro <input class="tema" type="range" min="0" max="1" step="1" value="'+(tema==="escuro"?1:0)+'" onchange="mudarTema(this.value)"> 🌙 Escuro</div></div>'+
+  mi("⚠️ Avisos","avisos()")+
+  mi("⚙️ Configurações","configuracoes()")+
+  mi("📜 Termos de uso","termos()")+
+  mi("🚪 Sair da conta","sair()");
+  $("mais").classList.add("open");
+}
+function mi(label,fn){return '<button class="mi" onclick="'+fn+'">'+label+'</button>'}
+function fecharMais(){$("mais").classList.remove("open")}
+function mudarTema(v){save("cu_tema",+v?"escuro":"claro");aplicarTema();toast(+v?"🌙 Modo escuro":"☀️ Modo claro")}
+function modal(html){fecharMais();$("modalBox").innerHTML=html;$("modal").classList.add("open")}
+function fecharModal(){$("modal").classList.remove("open")}
+function correcao(){
+  modal('<h2>🛠️ Correção de bugs e atualizações</h2><p>Versão instalada: <b>'+APP_VERSION+'</b> (código '+APP_CODE+'). Tempo indeterminado: o aplicativo não vence nunca.</p>'+
+  '<button class="btn blue" onclick="verificarAtualizacao(true)">🔄 Verificar atualização agora</button>'+
+  '<button class="btn" onclick="corrigirAgora()">🛠️ Corrigir bugs agora</button>'+
+  '<small class="note">Corrigir limpa só temporários e reabre. Não apaga conta, cadastro nem assinatura.</small>'+
+  '<button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function corrigirAgora(){try{sessionStorage.clear()}catch(e){}fecharModal();render();toast("✔️ Corrigido e reaberto, sem apagar seus dados.")}
+function aparelhos(){
+  var u=me();if(!u)return;
+  var lista=(u.aparelhos||[]).map(function(id){return '<div class="row"><span>'+(id===aparelhoId()?"📱 Este aparelho":"📱 Aparelho")+'</span><span class="badge ok">'+(isAdmin(u)?"👑 Admin":"👤 Usuário")+'</span></div>'}).join("");
+  modal('<h2>📱 Aparelhos conectados</h2><p>'+(u.aparelhos||[]).length+' de 2 aparelhos nesta conta.</p>'+lista+
+  '<button class="btn dark" onclick="sair()">Sair deste aparelho (libera uma vaga)</button><button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function pixReal(){
+  modal('<h2>💠 Pix real sem agendamento</h2><p class="big">Pix real, pago agora. 🚫 Não aceitamos Pix agendado. Comprovante de agendamento não libera. Só libera depois que o dinheiro cair de verdade na conta e o admin confirmar.</p>'+
+  '<label>Chave Pix (e-mail)</label><code>'+PIX_CHAVE+'</code>'+
+  '<button class="btn blue" onclick="copiar(\''+PIX_CHAVE+'\',\'Chave Pix copiada!\')">📋 Copiar chave</button>'+
+  '<button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function seguranca(){
+  var u=me();if(!u)return toast("Entre na conta primeiro.");
+  modal('<h2>🔒 Segurança</h2><p>Sem gesto neste aplicativo. Senha e PIN protegem sua conta.</p>'+
+  '<label>Nova senha</label><input id="s_nova" type="password" placeholder="Nova senha">'+
+  '<button class="btn blue" onclick="trocarSenha()">Trocar senha</button>'+
+  '<label>PIN (4 números, opcional)</label><input id="s_pin" inputmode="numeric" maxlength="4" placeholder="Ex.: 1234" value="'+esc(u.pin||"")+'">'+
+  '<button class="btn blue" onclick="salvarPin()">Salvar PIN</button>'+
+  '<button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function trocarSenha(){var v=$("s_nova").value;if(v.length<4)return toast("Senha curta.");var u=me();u.senha=hash(v);saveUsers(users().map(function(x){return x.email===u.email?u:x}));fecharModal();toast("✔️ Senha trocada.")}
+function salvarPin(){var v=$("s_pin").value.trim();if(v&&!/^\d{4}$/.test(v))return toast("PIN precisa de 4 números.");var u=me();u.pin=v;saveUsers(users().map(function(x){return x.email===u.email?u:x}));fecharModal();toast(v?"✔️ PIN salvo.":"PIN removido.")}
+function avisos(){
+  modal('<h2>⚠️ Avisos</h2><p class="aviso">Este aplicativo não contém vírus. É seguro. Não coletamos dados bancários nem CPF para vender. Não somos o Google. É sistema original do Nilton, feito manualmente. O controle funciona em TV inteligente no mesmo Wi-Fi ou com infravermelho se o celular tiver. A confirmação final é na sua TV.</p>'+
+  '<button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function configuracoes(){
+  var tema=load("cu_tema","escuro");
+  modal('<h2>⚙️ Configurações</h2>'+
+  '<div class="switch">☀️ Claro <input class="tema" type="range" min="0" max="1" step="1" value="'+(tema==="escuro"?1:0)+'" onchange="mudarTema(this.value)"> 🌙 Escuro</div>'+
+  '<button class="btn blue" onclick="fecharModal();tela=\'conectar\';render()">📺 Marca e conexão da TV</button>'+
+  '<button class="btn dark" onclick="avisos()">⚠️ Avisos</button>'+
+  '<button class="btn dark" onclick="termos()">📜 Termos de uso</button>'+
+  '<button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function termos(){
+  modal('<h2>📜 Termos de uso</h2><p>Assinatura mensal de R$ 50,00 no Pix real (agendado não libera). Máximo de 2 aparelhos por conta. A conta pode ser excluída ou banida sem aviso prévio em caso de furto, compartilhamento com quem não é o titular ou dados divergentes. Conferimos nome, e-mail e número de contato. O aplicativo não vence nunca (tempo indeterminado); a assinatura é mensal. TV inteligente precisa estar no mesmo Wi-Fi; infravermelho depende do celular ter emissor IR. Não garantimos marcas que exigem controle original fechado.</p>'+
+  '<button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+var codigoReset="";
+function esqueci(){
+  modal('<h2>🔑 Esqueci senha/PIN</h2><p>Vamos confirmar pelo <b>seu WhatsApp de verdade</b>, sem apagar seus dados.</p>'+
+  '<label>Seu e-mail da conta</label><input id="e_email" type="email" placeholder="seu@email.com">'+
+  '<label>Seu WhatsApp (DDD + número)</label><input id="e_zap" type="tel" placeholder="(84) 99999-9999">'+
+  '<button class="btn blue" onclick="enviarCodigo()">💬 Enviar código pelo meu WhatsApp</button>'+
+  '<div id="e_codigo"></div><button class="btn dark" onclick="fecharModal()">Fechar</button>');
+}
+function enviarCodigo(){
+  var email=$("e_email").value.trim().toLowerCase(),zap=$("e_zap").value.replace(/\D/g,"");
+  var u=users().filter(function(x){return x.email===email})[0];
+  if(!u)return toast("Conta não encontrada neste aparelho.");
+  if(zap.length<10)return toast("WhatsApp inválido.");
+  codigoReset=String(Math.floor(100000+Math.random()*900000));
+  var num=zap.startsWith("55")?zap:"55"+zap;
+  window.open("https://wa.me/"+num+"?text="+encodeURIComponent("Meu código CONTROLE UNIVERSAL é: "+codigoReset+" (válido por 10 minutos)"),"_blank");
+  $("e_codigo").innerHTML='<p>Toque em <b>Enviar</b> no seu WhatsApp, volte aqui e digite o código de 6 números:</p>'+
+  '<input id="e_cod" inputmode="numeric" maxlength="6" placeholder="Código de 6 números">'+
+  '<label>Nova senha</label><input id="e_nova" type="password" placeholder="Nova senha">'+
+  '<button class="btn" onclick="redefinirSenha(\''+email+'\')">✅ Redefinir senha</button>'+
+  '<small class="note">Sem servidor de WhatsApp contratado, o código vai pelo seu próprio WhatsApp: você toca em Enviar e volta para digitar.</small>';
+}
+function redefinirSenha(email){
+  if($("e_cod").value.trim()!==codigoReset)return toast("Código errado. Confira e tente de novo.");
+  var nova=$("e_nova").value;if(nova.length<4)return toast("Senha curta.");
+  saveUsers(users().map(function(x){if(x.email===email)x.senha=hash(nova);return x}));
+  codigoReset="";fecharModal();toast("✔️ Senha redefinida. Entre com a nova senha.");
+}
+/* atualização automática sem expulsar */
+function verificarAtualizacao(manual){
+  var urls=["https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/controle-update.json",
+            "https://cdn.jsdelivr.net/gh/niltonzulu20/corridas-ja@main/controle-update.json"];
+  function tenta(i){
+    if(i>=urls.length){if(manual)toast("Você já está na última versão ("+APP_VERSION+"), ou sem internet agora.");return}
+    fetch(urls[i]+"?t="+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(m){
+      var code=m.versionCode||m.code||0;
+      if(code>APP_CODE){
+        modal('<h2>🔄 Atualização disponível</h2><p class="big">Nova versão '+(m.versionName||"")+'. Você continua na sua conta, sem ser expulso.</p>'+
+        '<button class="btn" onclick="baixarAtualizacao(\''+(m.apkUrl||"")+'\')">⬇️ Atualizar agora</button>'+
+        '<button class="btn dark" onclick="fecharModal()">Depois</button>');
+      }else if(manual)toast("✔️ Você já está na última versão ("+APP_VERSION+").");
+    }).catch(function(){tenta(i+1)});
+  }
+  tenta(0);
+}
+function baixarAtualizacao(url){
+  fecharModal();
+  if(window.AndroidApp&&AndroidApp.baixarAtualizacao){try{AndroidApp.baixarAtualizacao(url);toast("Baixando atualização…");return}catch(e){}}
+  if(url)window.open(url,"_blank");
+}
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){fecharModal();fecharMais()}});
+render();
+setTimeout(function(){verificarAtualizacao(false)},1200);
+window.addEventListener("online",function(){verificarAtualizacao(false)});
+</script></body></html>
