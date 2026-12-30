@@ -1,0 +1,32 @@
+{
+  "name": "Corridas Já",
+  "short_name": "Corridas Já",
+  "description": "Carro, moto e entregas na sua cidade. Peça, acompanhe no mapa e pague com Pix pré-pago, dinheiro ou cartão na entrega.",
+  "lang": "pt-BR",
+  "start_url": "index-82.html",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10243E",
+  "theme_color": "#E65100",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
