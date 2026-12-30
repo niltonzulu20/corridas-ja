@@ -1,9 +1,0 @@
-{
- "versionCode": 40,
- "versionName": "1.39",
- "package": "com.nilton.numeros",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/numeros-virtuais-1.39/numeros-virtuais-1.39.apk",
- "sha256": "5a77424811d27308dfe9a4c39fbb21397e7c762fc2974ba09341830b16e17feb",
- "tamanho": 115295,
- "notes": "Números Virtuais 1.39 (código 40): transição única de chave — desinstalar a versão antiga uma vez (apaga dados locais) e instalar pela malinha; painel de sincronização na Mais com horário de Brasília, bolinhas reais internet/servidor/Gmail-Google/Microsoft, Conectar Google (OAuth) e Microsoft aguardando ativação Azure. Não publicado ainda."
-}
