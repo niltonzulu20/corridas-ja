@@ -57,7 +57,7 @@ jobs:
            if 'versionName' in d: d['versionName']=nv
            if 'versao' in d: d['versao']=nv
            d['apkUrl']='https://github.com/niltonzulu20/corridas-ja/releases/download/'+tag+'/'+tag+'.apk'
-           if 'logoUrl' in d: d['logoUrl']=d['logoUrl'].replace('?v='+ov,'?v='+nv)
+           if d.get('logoUrl'): d['logoUrl']=d['logoUrl'].replace('?v='+ov,'?v='+nv)
            if 'tamanho' in d: d['tamanho']=a['size']
            if 'size' in d: d['size']=a['size']
            if 'tamanhoBytes' in d: d['tamanhoBytes']=a['size']
@@ -72,7 +72,7 @@ jobs:
           count=[0]
           def walk(x):
            if isinstance(x,dict):
-            url=x.get('apkUrl','')
+            url=x.get('apkUrl') or ''
             for tag in M.values():
              if '/download/'+oldtag(tag)+'/' in url:
               a=info[tag]; ov=oldver(ver(tag)); nv=ver(tag)
@@ -80,7 +80,7 @@ jobs:
               if 'versionName' in x: x['versionName']=nv
               if 'versionCode' in x: x['versionCode']=int(x['versionCode'])+1
               x['apkUrl']='https://github.com/niltonzulu20/corridas-ja/releases/download/'+tag+'/'+tag+'.apk'
-              if 'logoUrl' in x: x['logoUrl']=x['logoUrl'].replace('?v='+ov,'?v='+nv)
+              if x.get('logoUrl'): x['logoUrl']=x['logoUrl'].replace('?v='+ov,'?v='+nv)
               if 'tamanho' in x: x['tamanho']=f"{a['size']/1048576:.2f} MB"
               if 'tamanhoBytes' in x: x['tamanhoBytes']=a['size']
               if 'size' in x: x['size']=a['size']
