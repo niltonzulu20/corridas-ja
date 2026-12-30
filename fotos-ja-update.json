@@ -1,12 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "package": "com.nilton.fotosja",
   "pacote": "com.nilton.fotosja",
   "app": "FOTOSJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/fotos-ja-1.2/fotos-ja-1.2.apk",
-  "tamanho": 279625,
-  "sha256": "2bf123bf679d5154790465c91230f4542261e81ba3cba72241ced9f8319dd539",
-  "publicado": false,
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/fotos-ja-1.3/fotos-ja-1.3.apk",
+  "tamanho": 283721,
+  "sha256": "51be034b7e1bd18d6eb1dfc22b6eb43535328446a5d7e598f29f167fe1deaed2",
+  "publicado": true,
   "notes": "FOTOSJÁ 1.2: aba Mais sempre à esquerda (☰ primeiro no topo esquerdo, gaveta abre pela esquerda), ⚙️ Atualização automática e 🚪 Sair na Mais (Sair antes do 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último), atualização automática em 1 segundo ao abrir/voltar/internet voltar (faixa visível, instala dentro por cima, mesmo pacote/assinatura, maior versionCode das fontes, cache-bust), logos novos preservados (ícone = dentro do app = malinha). Sincronização: relógio de Brasília com fonte Google (header Date de www.google.com) tickando a cada 1 segundo, reserva honesta pelo relógio do aparelho se o Google não responder; painel 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora, sincroniza ao abrir/voltar/internet voltar; bolinha verde só prova internet/servidor, conta Google só é dita conectada com OAuth real, Microsoft desativado no servidor. NÃO publicado ainda."
 }

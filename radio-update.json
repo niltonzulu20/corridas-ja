@@ -1,11 +1,11 @@
 {
- "app": "Rádio Natal RN",
- "package": "com.mycompany.radiosnatal.gesto",
- "versionCode": 10086,
- "versionName": "4.33",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-4.33/radio-natal-rn-4.33.apk",
- "tamanho": 4871417,
- "sha256": "a1d001a8e1a3af9c8287ae70313b5d63ffd6d2f73303d82efde8f8a99ee00348",
- "publicado": false,
- "notes": "Aba ☰ Mais no topo esquerdo (mesmo lado do DRIVEJÁ), gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes do 🛟 Suporte técnico, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador de 1 segundo: confere ao abrir, ao voltar e quando a internet volta, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet/Google (reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora (verde prova internet/servidor, não conta conectada; Microsoft desativado no servidor). Logo novo preservado, mesmo pacote e mesma assinatura, instala por cima sem apagar dados."
+  "app": "Rádio Natal RN",
+  "package": "com.mycompany.radiosnatal.gesto",
+  "versionCode": 10087,
+  "versionName": "4.34",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-natal-rn-4.34/radio-natal-rn-4.34.apk",
+  "tamanho": 4871417,
+  "sha256": "6424794201b61870e9646ee1c8bf2096f9ffce5120991162a5da23530762e996",
+  "publicado": true,
+  "notes": "Aba ☰ Mais no topo esquerdo (mesmo lado do DRIVEJÁ), gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes do 🛟 Suporte técnico, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador de 1 segundo: confere ao abrir, ao voltar e quando a internet volta, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet/Google (reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora (verde prova internet/servidor, não conta conectada; Microsoft desativado no servidor). Logo novo preservado, mesmo pacote e mesma assinatura, instala por cima sem apagar dados."
 }

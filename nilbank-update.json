@@ -1,11 +1,11 @@
 {
   "app": "Bank",
   "package": "com.nilton.nilbank",
-  "versionCode": 24,
-  "versionName": "1.23",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.23/bank-1.23.apk",
+  "versionCode": 25,
+  "versionName": "1.24",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.24/bank-1.24.apk",
   "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilbank.png?v=20261230-logo1a1",
-  "tamanho": 143906,
-  "sha256": "c235d664c649cd6f5d6293b30a9b2bba411426af399f8ccb1e25b0131c9756ab",
+  "tamanho": 148002,
+  "sha256": "836b0e790800f4e35183d6c79f9816aa37f10e02cf66e9f6d22e81172f6c29dd",
   "notes": "Bank 1.23: Padrão DRIVEJÁ na aba Mais: botão ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática clicável dentro da Mais, 🚪 Sair antes de 🛟 Suporte técnico: 84921591003 e 📜 Termos de uso da plataforma Corridas Já por último. Atualização automática em 1 segundo: confere ao abrir, repete em 1s, ao voltar ao app e quando a internet volta; faixa visível, baixa e instala dentro do app por cima (mesmo pacote e mesma assinatura, sem apagar dados), manifesto com cache-bust, maior versionCode válido em HTTPS. Relógio de Brasília sincronizado pela internet (fonte Google, header Date, com reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização com bolinha 🟢 online/🔴 offline (verde prova internet/servidor, não prova conta Google conectada), linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora; sincroniza ao abrir, ao voltar e quando a internet volta. Logo novo preservado: ícone instalado e logo interno iguais aos atuais, nunca o logo antigo. Regras e funções anteriores preservadas. NÃO publicado ainda (stage)."
 }

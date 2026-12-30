@@ -1,12 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "package": "com.nilton.siteja",
   "pacote": "com.nilton.siteja",
   "app": "SITEJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/site-ja-1.2/site-ja-1.2.apk",
-  "tamanho": 189513,
-  "sha256": "98647ccbdf3a9bb5ccb57c4ca8bd11fa867c33707a607924828fbd8299a45230",
-  "publicado": false,
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/site-ja-1.3/site-ja-1.3.apk",
+  "tamanho": 193609,
+  "sha256": "fab8da02dda16ef30f0dc437f492bb492a739950177e912b3804d1f78f808085",
+  "publicado": true,
   "notes": "SITEJÁ 1.2: aba Mais sempre à esquerda (☰ primeiro no topo esquerdo, gaveta abre pela esquerda), ⚙️ Atualização automática e 🚪 Sair na Mais (Sair antes do 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último), atualização automática em 1 segundo ao abrir/voltar/internet voltar (faixa visível, instala dentro por cima, mesmo pacote/assinatura, maior versionCode das fontes, cache-bust), logos novos preservados (ícone = dentro do app = malinha). Sincronização: relógio de Brasília com fonte Google (header Date de www.google.com) tickando a cada 1 segundo, reserva honesta pelo relógio do aparelho se o Google não responder; painel 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora, sincroniza ao abrir/voltar/internet voltar; bolinha verde só prova internet/servidor, conta Google só é dita conectada com OAuth real, Microsoft desativado no servidor. NÃO publicado ainda."
 }

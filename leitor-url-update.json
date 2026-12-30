@@ -1,13 +1,13 @@
 {
- "app": "Leitor URL",
- "package": "com.tvonline.rn.gesto",
- "pacote": "com.tvonline.rn.gesto",
- "versionCode": 88,
- "versionName": "4.49",
- "versao": "4.49",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.49/leitor-url-4.49.apk",
- "tamanho": 299615,
- "sha256": "e48a6b3b927781f45bf4e600d6bbf6c3b60c8cc07c387e42355ea7c922a0a990",
- "notes": "Leitor URL 4.49: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior.",
- "notas": "Leitor URL 4.49: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior."
+  "app": "Leitor URL",
+  "package": "com.tvonline.rn.gesto",
+  "pacote": "com.tvonline.rn.gesto",
+  "versionCode": 89,
+  "versionName": "4.50",
+  "versao": "4.50",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.50/leitor-url-4.50.apk",
+  "tamanho": 303711,
+  "sha256": "711696d5ba158f9b84472df2ac5458e2bcfcd88b1b2144e45a1e9961c3bc4da4",
+  "notes": "Leitor URL 4.49: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior.",
+  "notas": "Atualização com hora e clima."
 }

@@ -1,13 +1,13 @@
 {
- "app": "E-mail Já",
- "package": "com.nilton.gmailja",
- "pacote": "com.nilton.gmailja",
- "versionCode": 16,
- "versionName": "1.15",
- "versao": "1.15",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.15/email-ja-1.15.apk",
- "tamanho": 148514,
- "sha256": "f2f3612558fa602472206b18c91d9bd682977f18f4641591dc833801e99f8f1e",
- "notes": "E-mail Já 1.15: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior.",
- "notas": "E-mail Já 1.15: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior."
+  "app": "E-mail Já",
+  "package": "com.nilton.gmailja",
+  "pacote": "com.nilton.gmailja",
+  "versionCode": 17,
+  "versionName": "1.16",
+  "versao": "1.16",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.16/email-ja-1.16.apk",
+  "tamanho": 148514,
+  "sha256": "671737986f33e72f75cdb18dcc489cdeefb0fcc0c4449b69cf43082717aa0c56",
+  "notes": "E-mail Já 1.15: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior.",
+  "notas": "Atualização com hora e clima."
 }
