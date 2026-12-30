@@ -1,9 +1,0 @@
-{
- "versionCode": 62,
- "versionName": "3.33",
- "package": "com.nilton.wifi.gesto",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.33/wifi-2026-27-pago-3.33.apk",
- "sha256": "f5d35bf1c8cbf85268845ee17f5bc5283dfe982e807fd219cbdc079757b8f7dd",
- "tamanho": 336802,
- "notes": "WIFI 2026/27 (PAGO) 3.33 (código 62): transição única de chave — desinstalar a versão antiga uma vez (apaga dados locais) e instalar pela malinha; painel de sincronização na Mais com horário de Brasília, bolinhas reais internet/servidor/Gmail-Google/Microsoft, Conectar Google (OAuth) e Microsoft aguardando ativação Azure. Não publicado ainda."
-}
