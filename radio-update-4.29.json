@@ -1,0 +1,10 @@
+{
+  "app": "Rádio Natal RN",
+  "package": "com.mycompany.radiosnatal.gesto",
+  "versionCode": 10082,
+  "versionName": "4.29",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-4.29/radio-natal-rn-4.29.apk",
+  "tamanho": 4858930,
+  "sha256": "480f93307bcfe92c39bdb4b1ccc7292db7f0ed1188da1d142bb2f2cf9b54c9ce",
+  "notes": "Nova chave Pix corridasjastore@gmail.com com QR Code e código Pix copia e cola (recebedor NILSERVICEANTENAS Ribeiro); chave antiga removida. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. Plano cliente R$ 30,00/mês no QR/copia-e-cola. Painel de sincronização, horário de Brasília, suporte/Termos/admin preservados. Mesmo pacote e mesma assinatura, instala por cima."
+}

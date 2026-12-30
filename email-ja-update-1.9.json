@@ -1,0 +1,15 @@
+{
+  "app": "E-mail Já",
+  "package": "com.nilton.gmailja",
+  "pacote": "com.nilton.gmailja",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.9/email-ja.apk",
+  "tamanho": 74602,
+  "sha256": "0c75167d2d053b89014a58539d7cebd4616ab4bcee74f69a8ded37129a52a771",
+  "notes": "E-mail Já 1.9: chave Pix nova corridasjastore@gmail.com com QR e copia-e-cola, recebedor NILSERVICEANTENAS Ribeiro. Acesso livre niltonzulu20@gmail.com. Mesmo pacote, instala por cima da 1.8. Desktop Windows/Linux 1.9 junto.",
+  "nota": "E-mail Já 1.9: chave Pix nova corridasjastore@gmail.com com QR e copia-e-cola, recebedor NILSERVICEANTENAS Ribeiro. Acesso livre niltonzulu20@gmail.com. Mesmo pacote, instala por cima da 1.8. Desktop Windows/Linux 1.9 junto.",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.9/email-ja-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.9/email-ja-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.9/email-ja-linux.tar.gz"
+}

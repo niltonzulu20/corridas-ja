@@ -1,0 +1,10 @@
+{
+  "app": "Caça Palavras A-Z",
+  "package": "com.cacapalavras.az.gesto",
+  "versionCode": 64,
+  "versionName": "1.49",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.49/caca-palavras-a-z-1.49.apk",
+  "tamanho": 131477,
+  "sha256": "cecdedfc7f65bd1b1a35bb8740853daed3ae97ad6ab56ff48f5fac76952f9a04",
+  "notes": "Nova chave Pix corridasjastore@gmail.com com QR Code e código Pix copia e cola (recebedor NILSERVICEANTENAS Ribeiro); chave antiga removida. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. 26 fases, sincronização, horário de Brasília, suporte/Termos/admin preservados. Mesmo pacote e mesma assinatura, instala por cima."
+}

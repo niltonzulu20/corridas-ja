@@ -1,0 +1,10 @@
+{
+  "app": "Bank",
+  "package": "com.nilton.nilbank",
+  "versionCode": 20,
+  "versionName": "1.19",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.19/bank-1.19.apk",
+  "tamanho": 86363,
+  "sha256": "2516827c5718211d6742d3d20e70f2361276a20c4f0144b6b63d59194af144df",
+  "notes": "Nova chave Pix corridasjastore@gmail.com com QR Code e código Pix copia e cola (recebedor NILSERVICEANTENAS Ribeiro); chave antiga removida. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. Continua demonstração, não é banco licenciado. Sincronização, horário de Brasília, suporte/Termos preservados. Mesmo pacote e mesma assinatura, instala por cima."
+}

@@ -1,0 +1,10 @@
+{
+ "app": "Números Virtuais",
+ "package": "com.nilton.numeros",
+ "versionCode": 42,
+ "versionName": "1.41",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/numeros-virtuais-1.41/numeros-virtuais-1.41.apk",
+ "tamanho": 119192,
+ "sha256": "2afd954f672aae6139c13264164353ada1e48d45f37ec3ac9368911960724a05",
+ "notes": "Nova chave Pix corridasjastore@gmail.com no QR Code, na chave copiável e no Pix copia-e-cola (recebedor NILSERVICEANTENAS Ribeiro; valores atuais mantidos). A chave Pix antiga foi removida das telas de Pix; login e suporte não-Pix preservados. Acesso livre sem pagar só para niltonzulu20@gmail.com; cliente comum cadastra/compra pelas regras atuais e a venda/acesso só libera depois que o admin conferir o Pix. Painel de sincronização Google/Microsoft (bolinhas), Termos, suporte e admin preservados. Mesmo pacote e mesma assinatura: atualiza por cima da anterior."
+}

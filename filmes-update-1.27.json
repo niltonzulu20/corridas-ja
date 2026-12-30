@@ -1,0 +1,10 @@
+{
+ "app": "Nilton Filmes e Séries",
+ "package": "com.nilton.filmes",
+ "versionCode": 28,
+ "versionName": "1.27",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.27/filmes-e-series-1.27.apk",
+ "tamanho": 86424,
+ "sha256": "c8fc6d95122b37836da757f86277736a374519b67ae096bfed97796bffe4dd8c",
+ "notes": "Nova chave Pix corridasjastore@gmail.com no QR Code, na chave copiável e no Pix copia-e-cola (recebedor NILSERVICEANTENAS Ribeiro; valores atuais mantidos). A chave Pix antiga foi removida das telas de Pix; login e suporte não-Pix preservados. Acesso livre sem pagar só para niltonzulu20@gmail.com; cliente comum cadastra/compra pelas regras atuais e a venda/acesso só libera depois que o admin conferir o Pix. Painel de sincronização Google/Microsoft (bolinhas), Termos, suporte e admin preservados. Mesmo pacote e mesma assinatura: atualiza por cima da anterior."
+}
