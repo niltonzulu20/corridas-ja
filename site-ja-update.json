@@ -1,0 +1,14 @@
+{
+  "app": "SITEJÁ",
+  "pacote": "com.nilton.siteja",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/site-ja-1.0/site-ja-1.0.apk",
+  "sha256": "c6b6fefe43db2d1212a22c9197639e5e415506828d8aef2ccad79e8dd5d11e7b",
+  "tamanho": 185417,
+  "tamanhoBytes": 185417,
+  "publicado": true,
+  "logoUrl": null,
+  "logoEsperado": "site-ja.png",
+  "notes": "Correções e melhorias."
+}
