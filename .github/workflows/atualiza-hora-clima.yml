@@ -1,0 +1,74 @@
+name: Atualiza hora e clima
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  atualiza:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Atualizar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          exec(chr(10).join([
+          "import json,os,re,urllib.request",
+          "from datetime import datetime,timezone",
+          "now=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')",
+          "nota='Atualização com hora e clima.'",
+          "def asset(tag):",
+          " req=urllib.request.Request('https://api.github.com/repos/niltonzulu20/corridas-ja/releases/tags/'+tag,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})",
+          " data=json.load(urllib.request.urlopen(req))",
+          " a=[x for x in data['assets'] if x['name'].endswith('.apk')][0]",
+          " return {'url':a['browser_download_url'],'size':a['size'],'sha':a['digest'].split(':',1)[1]}",
+          "def inc(v):",
+          " p=str(v).split('.');p[-1]=str(int(p[-1])+1);return '.'.join(p)",
+          "cache={}",
+          "def get(tag):",
+          " cache.setdefault(tag,asset(tag));return cache[tag]",
+          "manifests={'admin-update.json':'admin-corridas-ja-1.7','autenticador-update.json':'autenticador-1.42','bater-ponto-ja-update.json':'bater-ponto-ja-1.3','biblia-update.json':'biblia-sagrada-1.36','caca-palavras-update.json':'caca-palavras-a-z-1.54','chat-update.json':'natal-chat-2.137','controle-universal-update.json':'controle-universal-1.15','drive-ja-update.json':'drive-ja-1.3','email-ja-update.json':'email-ja-1.16','excel-ja-update.json':'excel-ja-1.3','filmes-update.json':'filmes-e-series-1.32','fotos-ja-update.json':'fotos-ja-1.3','leitor-url-update.json':'leitor-url-4.50','nilbank-update.json':'bank-1.24','numeros-update.json':'numeros-virtuais-1.46','radio-update.json':'radio-natal-rn-4.34','site-ja-update.json':'site-ja-1.3','telegram-update.json':'telegram-n-1.48','wifi-update.json':'wifi-2026-27-pago-3.42','world-ja-update.json':'world-ja-1.3','update.json':'corridas-ja-3.53'}",
+          "for fn,tag in manifests.items():",
+          " d=json.load(open(fn,encoding='utf-8'));a=get(tag)",
+          " for k in list(d):",
+          "  if k in ('versionName','versao','version','versaoAtual'): d[k]=inc(d[k])",
+          "  elif k in ('versionCode','codigoVersao'): d[k]=int(d[k])+1",
+          "  elif k in ('apkUrl','url','downloadUrl','linkDownload','apk'): d[k]=a['url']",
+          "  elif k in ('sha256','hash','checksum'): d[k]=a['sha']",
+          "  elif k in ('tamanho','tamanhoBytes','size','tamanhoApk'): d[k]=a['size']",
+          "  elif k in ('notas','novidades','releaseNotes','changelog','nota'): d[k]=nota",
+          "  elif k in ('publicado','published'): d[k]=True",
+          "  elif k in ('atualizadoEm','dataAtualizacao','updatedAt','publicadoEm'): d[k]=now",
+          " open(fn,'w',encoding='utf-8').write(json.dumps(d,ensure_ascii=False,indent=2)+chr(10))",
+          " print(fn,tag,a['size'])",
+          "old2new={'autenticador-1.41':'autenticador-1.42','bank-1.23':'bank-1.24','biblia-sagrada-1.35':'biblia-sagrada-1.36','caca-palavras-a-z-1.53':'caca-palavras-a-z-1.54','controle-universal-1.14':'controle-universal-1.15','corridas-ja-3.52':'corridas-ja-3.53','v3.0.13':'v3.0.14','email-ja-1.15':'email-ja-1.16','filmes-e-series-1.31':'filmes-e-series-1.32','leitor-url-4.49':'leitor-url-4.50','natal-chat-2.136':'natal-chat-2.137','numeros-virtuais-1.45':'numeros-virtuais-1.46','radio-4.33':'radio-natal-rn-4.34','telegram-n-1.47':'telegram-n-1.48','wifi-2026-27-pago-3.41':'wifi-2026-27-pago-3.42','drive-ja-1.2':'drive-ja-1.3','world-ja-1.2':'world-ja-1.3','excel-ja-1.2':'excel-ja-1.3','fotos-ja-1.2':'fotos-ja-1.3','site-ja-1.2':'site-ja-1.3','bater-ponto-ja-1.2':'bater-ponto-ja-1.3'}",
+          "cat_path='corridas-ja-store/catalogo.json'",
+          "cat=json.load(open(cat_path,encoding='utf-8'))",
+          "baixar=open('baixar.html',encoding='utf-8').read()",
+          "q=chr(34)",
+          "if '.app img' not in baixar: baixar=baixar.replace('</style>','.app img{width:96px;height:96px;object-fit:contain}</style>')",
+          "for i,app in enumerate(cat['apps']):",
+          " old_url=app['apkUrl'];old_tag=old_url.split('/download/')[1].split('/')[0];tag=old2new[old_tag];a=get(tag);old_ver=app['versao'];new_ver=inc(old_ver)",
+          " if app.get('logoUrl'):",
+          "  logo=re.sub(r'\\?v=[^'+q+']*$','?v='+new_ver,app['logoUrl']);app['logoUrl']=logo",
+          "  pat=re.compile('(<section class='+q+'app'+q+'>)(<h2>[^<]*</h2><p>Versão '+re.escape(old_ver)+'</p><a class='+q+'btn'+q+' href='+q+re.escape(old_url)+q+')')",
+          "  baixar=pat.sub(lambda m:m.group(1)+'<img src='+q+logo+q+' alt='+q+app['nome']+q+'>'+m.group(2),baixar,count=1)",
+          " app['versao']=new_ver;app['versionCode']=int(app['versionCode'])+1;app['tamanho']=a['size'];app['tamanhoBytes']=a['size'];app['sha256']=a['sha'];app['apkUrl']=a['url']",
+          " if 'descricaoAtualizadaEm' in app: app['descricaoAtualizadaEm']=now",
+          " baixar=baixar.replace(old_url,a['url']).replace('Versão '+old_ver+'</p>','@@VER'+str(i)+'@@</p>')",
+          " app['_new_ver']=new_ver;print('catalogo',app['id'],old_tag,'->',tag)",
+          "for i,app in enumerate(cat['apps']): baixar=baixar.replace('@@VER'+str(i)+'@@','Versão '+app.pop('_new_ver'))",
+          "open(cat_path,'w',encoding='utf-8').write(json.dumps(cat,ensure_ascii=False,indent=2)+chr(10))",
+          "open('baixar.html','w',encoding='utf-8').write(baixar)",
+          "os.remove('.github/workflows/atualiza-hora-clima.yml')",
+          "print('ok',len(cache))",
+          " ]))
+          PY
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Atualiza manifestos, catálogo e baixar com hora e clima'
+          git push
