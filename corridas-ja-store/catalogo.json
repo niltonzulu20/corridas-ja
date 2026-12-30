@@ -202,16 +202,16 @@
       "id": "wifi-2026-27-pago",
       "nome": "WIFI 2026/27 (PAGO)",
       "categoria": "Geral",
-      "versao": "3.38",
+      "versao": "3.39",
       "descricao": "Painel de clientes Wi-Fi: valor e dias manuais, login do cliente e Pix para renovar.",
       "tamanho": 340684,
-      "sha256": "2e5abf8ad24204a61bb9400bf856d2191315d40d5139c259cc8de74467b696a9",
+      "sha256": "89a3b6fc4ee31a70be369e84bc4516b7602e680b630e129f34e63c4e6ac2ba26",
       "pacote": "com.nilton.wifi.gesto",
       "instalacoes": 0,
       "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/wifi-2026-27-pago.png?v=20261229-logos",
-      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.38/wifi-2026-27-pago-3.38.apk",
+      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.39/wifi-2026-27-pago-3.39.apk",
       "tamanhoBytes": 353171
     }
   ],
-  "atualizadoEm": "2026-12-30T11:45:00-03:00"
+  "atualizadoEm": "2026-12-30T11:54:00-03:00"
 }
