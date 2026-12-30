@@ -4,15 +4,15 @@
       "id": "nilton-autenticador",
       "nome": "Autenticador",
       "categoria": "Geral",
-      "versao": "1.38",
+      "versao": "1.39",
       "descricao": "Para guardar suas contas e gerar códigos de segurança de 6 números, que mudam a cada 30 segundos, para entrar com mais proteção nos seus serviços.",
       "descricaoAtualizadaEm": "2026-12-29T01:52:00Z",
       "tamanho": 336729,
-      "sha256": "f5ee9c791f5d500dbfad6a7a8487a518cba782f6c66f3ce25472c52085c14232",
+      "sha256": "8f71a8dc18d03d4df67d65d8b60dc47f72871f5f8ce7fe88ed0b582cc1563186",
       "pacote": "com.nilton.autenticador.gesto",
       "instalacoes": 0,
       "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-autenticador.png?v=20261229-logos",
-      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.38/autenticador-1.38.apk"
+      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.39/autenticador-1.39.apk"
     },
     {
       "id": "nilbank",
