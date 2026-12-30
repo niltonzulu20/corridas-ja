@@ -1,14 +1,12 @@
 {
-  "app": "EXCELJÁ",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "package": "com.nilton.excelja",
   "pacote": "com.nilton.excelja",
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/excel-ja-1.0/excel-ja-1.0.apk",
-  "sha256": "bfa59f0023d43b32431776a7238f6486036a8a750d8603620e64527e37420e55",
-  "tamanho": 169033,
-  "tamanhoBytes": 169033,
-  "publicado": true,
-  "logoUrl": null,
-  "logoEsperado": "excel-ja.png",
-  "notes": "Correções e melhorias."
+  "app": "EXCELJÁ",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/excel-ja-1.1/excel-ja-1.1.apk",
+  "tamanho": 173129,
+  "sha256": "be48fbff75745460be1af506df242eca3d5d4399c9dc96582e348de290b6e765",
+  "publicado": false,
+  "notes": "EXCELJÁ 1.1: aba Mais sempre à esquerda (☰ primeiro no topo esquerdo, gaveta abre pela esquerda), ⚙️ Atualização automática e 🚪 Sair na Mais (Sair antes do 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último), atualização automática em 1 segundo ao abrir/voltar/internet voltar (faixa visível, instala dentro por cima, mesmo pacote/assinatura, maior versionCode das fontes, cache-bust), logos novos preservados (ícone = dentro do app = malinha). Sincronização: relógio de Brasília com fonte Google (header Date de www.google.com) tickando a cada 1 segundo, reserva honesta pelo relógio do aparelho se o Google não responder; painel 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora, sincroniza ao abrir/voltar/internet voltar; bolinha verde só prova internet/servidor, conta Google só é dita conectada com OAuth real, Microsoft desativado no servidor. NÃO publicado ainda."
 }

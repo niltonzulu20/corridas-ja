@@ -1,14 +1,12 @@
 {
-  "app": "BATERPONTOJÁ",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "package": "com.nilton.baterpontoja",
   "pacote": "com.nilton.baterpontoja",
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bater-ponto-ja-1.0/bater-ponto-ja-1.0.apk",
-  "sha256": "eb8dfe91eca1fbbbf725870bcfd56fafd077f98c57b26b4ce4340e4f62ed2996",
-  "tamanho": 369737,
-  "tamanhoBytes": 369737,
-  "publicado": true,
-  "logoUrl": null,
-  "logoEsperado": "bater-ponto-ja.png",
-  "notes": "Correções e melhorias."
+  "app": "BATERPONTOJÁ",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bater-ponto-ja-1.1/bater-ponto-ja-1.1.apk",
+  "tamanho": 373833,
+  "sha256": "75b73b822c65c297d1c321210260c172e9f36e9fc57e40a67f70567118cee20f",
+  "publicado": false,
+  "notes": "BATERPONTOJÁ 1.1: aba Mais sempre à esquerda (☰ primeiro no topo esquerdo, gaveta abre pela esquerda), ⚙️ Atualização automática e 🚪 Sair na Mais (Sair antes do 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último), atualização automática em 1 segundo ao abrir/voltar/internet voltar (faixa visível, instala dentro por cima, mesmo pacote/assinatura, maior versionCode das fontes, cache-bust), logos novos preservados (ícone = dentro do app = malinha). Sincronização: relógio de Brasília com fonte Google (header Date de www.google.com) tickando a cada 1 segundo, reserva honesta pelo relógio do aparelho se o Google não responder; painel 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora, sincroniza ao abrir/voltar/internet voltar; bolinha verde só prova internet/servidor, conta Google só é dita conectada com OAuth real, Microsoft desativado no servidor. NÃO publicado ainda."
 }

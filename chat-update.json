@@ -1,11 +1,11 @@
 {
  "app": "Natal Chat",
  "package": "com.nilton.chat.novo",
- "versionCode": 166,
- "versionName": "2.135",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/natal-chat-2.135/natal-chat-2.135.apk",
- "tamanho": 582732,
- "sha256": "c691e0785502a4110b071731dffb44dd5a5094ab325db6e9b3814364c532d7c9",
+ "versionCode": 167,
+ "versionName": "2.136",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/natal-chat-2.136/natal-chat-2.136.apk",
+ "tamanho": 591123,
+ "sha256": "7452c2b410eef9a7102ff86bd1e50648ca0714a656a6e29c52506a6269282980",
  "publicado": false,
- "notes": "Logo igual na malinha, no ícone e dentro do app: desenho próprio novo (balão verde com telefone e balãozinho de conversa, gorro e guirlanda de Natal, nome Natal Chat), sem marca WhatsApp. Nome exato Natal Chat. Atualizador de 1 segundo. Mesmo pacote e mesma assinatura, instala por cima sem apagar dados."
+ "notes": "Aba ☰ Mais no topo esquerdo (mesmo lado do DRIVEJÁ), gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes do 🛟 Suporte técnico, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador de 1 segundo: confere ao abrir, ao voltar e quando a internet volta, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet/Google (reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora (verde prova internet/servidor, não conta conectada; Microsoft desativado no servidor). Logo novo preservado, mesmo pacote e mesma assinatura, instala por cima sem apagar dados."
 }

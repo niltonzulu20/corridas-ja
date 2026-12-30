@@ -2,10 +2,12 @@
  "app": "Corridas Já",
  "package": "com.corridasja.app.novo",
  "pacote": "com.corridasja.app.novo",
- "versionCode": 256,
- "versionName": "3.51",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.51/corridas-ja-3.51.apk",
- "tamanho": 24264508,
- "sha256": "c0c1aaa658015edc67c48a3c7509b83a1accd26857f554fd21bcfb11a9017383",
- "notes": "Corridas Já 3.51: logo novo (carro, moto e bike verde/azul) na malinha, no ícone instalado, no logo interno, splash e ícones do app. Nome mantido: Corridas Já. Atualizador conferindo a cada 1s. Mesmo pacote e mesma assinatura, instala por cima da versão anterior."
+ "versionCode": 257,
+ "versionName": "3.52",
+ "versao": "3.52",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.52/corridas-ja-3.52.apk",
+ "tamanho": 24305468,
+ "sha256": "20db928294a7579e755029175475495574f1c4645aa6b52efafaffd9d260ddd3",
+ "notes": "Corridas Já 3.52: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior.",
+ "notas": "Corridas Já 3.52: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior."
 }

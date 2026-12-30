@@ -1,11 +1,11 @@
 {
   "app": "Bíblia Sagrada",
   "package": "com.nilton.biblia.gesto",
-  "versionCode": 43,
-  "versionName": "1.34",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-sagrada-1.34/biblia-sagrada-1.34.apk",
+  "versionCode": 44,
+  "versionName": "1.35",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-sagrada-1.35/biblia-sagrada-1.35.apk",
   "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/biblia-sagrada.png?v=20261230-biblia-enviado",
-  "tamanho": 3211922,
-  "sha256": "dca5835d8121fa1028b9916e33e39191f72d439fb785d35f1d0f8963e804b3ef",
-  "notes": "Atualizador em 1 segundo: verifica de imediato ao abrir (script no inicio da pagina), repete em 1 segundo, ao voltar ao aplicativo e quando a internet volta; todas as fontes em paralelo (raw.githubusercontent, jsDelivr, GitHub Pages e manifesto da release) com cache-bust (?t=&r= aleatorio) e cache no-store, escolhendo o maior versionCode valido em HTTPS e pulando versoes antigas direto para a ultima. Faixa visivel imediata quando ha atualizacao; baixa e instala por cima, mesmo pacote e mesma assinatura, sem apagar dados. Regras preservadas: Admin limpo, CPF/WhatsApp/e-mail, relogio de Brasilia, Pix corridasjastore@gmail.com com QR/copia e cola, suporte tecnico 84921591003 antes dos Termos de uso da plataforma Corridas Ja (ultimo no Mais). Logo/nome 1 a 1 CORRIGIDO: logo enviado (pomba/cruz) na malinha, no icone instalado e no logo interno; malinha NAO mudou para o icone antigo."
+  "tamanho": 3216217,
+  "sha256": "fd3a2df58755bd4f4ffe8c6d04b93ae554c95e71a628da6d27f23212772a63f0",
+  "notes": "Bíblia Sagrada 1.35: Padrão DRIVEJÁ na aba Mais: botão ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática clicável dentro da Mais, 🚪 Sair antes de 🛟 Suporte técnico: 84921591003 e 📜 Termos de uso da plataforma Corridas Já por último. Atualização automática em 1 segundo: confere ao abrir, repete em 1s, ao voltar ao app e quando a internet volta; faixa visível, baixa e instala dentro do app por cima (mesmo pacote e mesma assinatura, sem apagar dados), manifesto com cache-bust, maior versionCode válido em HTTPS. Relógio de Brasília sincronizado pela internet (fonte Google, header Date, com reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização com bolinha 🟢 online/🔴 offline (verde prova internet/servidor, não prova conta Google conectada), linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora; sincroniza ao abrir, ao voltar e quando a internet volta. Logo novo preservado: ícone instalado e logo interno iguais aos atuais, nunca o logo antigo. Regras e funções anteriores preservadas. NÃO publicado ainda (stage)."
 }

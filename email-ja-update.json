@@ -2,10 +2,12 @@
  "app": "E-mail Já",
  "package": "com.nilton.gmailja",
  "pacote": "com.nilton.gmailja",
- "versionCode": 14,
- "versionName": "1.13",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.13/email-ja-1.13.apk",
- "tamanho": 140322,
- "sha256": "3d881cf93e854bda5c1c6d56ab1c2ec0f5a13a09f648d17b0aee8d10cee2201b",
- "notes": "E-mail Já 1.13: logo novo enviado (lobo azul/verde com envelope) na malinha em PNG, no ícone instalado e no logo interno. Nome E-mail Já mantido. Atualizador conferindo a cada 1s. Mesmo pacote e mesma assinatura, instala por cima da versão anterior."
+ "versionCode": 15,
+ "versionName": "1.14",
+ "versao": "1.14",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.14/email-ja-1.14.apk",
+ "tamanho": 144418,
+ "sha256": "30524dc9ab0b790f163c1280196dfb76c3c6b426d1c69f8e802ee10c461e65a2",
+ "notes": "E-mail Já 1.14: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior.",
+ "notas": "E-mail Já 1.14: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior."
 }

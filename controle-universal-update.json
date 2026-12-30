@@ -1,11 +1,11 @@
 {
- "app": "Controle Universal",
- "package": "com.nilton.controleuniversal",
- "pacote": "com.nilton.controleuniversal",
- "versionCode": 13,
- "versionName": "1.12",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.12/controle-universal.apk",
- "tamanho": 123739,
- "sha256": "2175779d58b4a340a9b2316ca9cac724b44c4ca75cd5b32986fb22f589f2b4e8",
- "notes": "Controle Universal 1.12: removida a caixa/texto visível de admin/acesso livre; regras internas mantidas. Tela Entrar como admin limpa (e-mail branco, senha branca, botão Entrar), CPF/WhatsApp/banidos, relógio de Brasília, atualizador automático e Pix preservados. Instala por cima da versão anterior."
+  "app": "Controle Universal",
+  "package": "com.nilton.controleuniversal",
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.14/controle-universal.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/controle-universal.png?v=20261230-logo1a1",
+  "tamanho": 136226,
+  "sha256": "a033cbbf2916a85b87988e7ed8c0fbb3c5a58db26f18cafa16b2a1a94dc78528",
+  "notes": "Controle Universal 1.14: Padrão DRIVEJÁ na aba Mais: botão ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática clicável dentro da Mais, 🚪 Sair antes de 🛟 Suporte técnico: 84921591003 e 📜 Termos de uso da plataforma Corridas Já por último. Atualização automática em 1 segundo: confere ao abrir, repete em 1s, ao voltar ao app e quando a internet volta; faixa visível, baixa e instala dentro do app por cima (mesmo pacote e mesma assinatura, sem apagar dados), manifesto com cache-bust, maior versionCode válido em HTTPS. Relógio de Brasília sincronizado pela internet (fonte Google, header Date, com reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização com bolinha 🟢 online/🔴 offline (verde prova internet/servidor, não prova conta Google conectada), linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora; sincroniza ao abrir, ao voltar e quando a internet volta. Logo novo preservado: ícone instalado e logo interno iguais aos atuais, nunca o logo antigo. Regras e funções anteriores preservadas. NÃO publicado ainda (stage)."
 }

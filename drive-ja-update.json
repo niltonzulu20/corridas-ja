@@ -1,14 +1,12 @@
 {
-  "app": "DRIVEJÁ",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "package": "com.nilton.driveja",
   "pacote": "com.nilton.driveja",
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/drive-ja-1.0/drive-ja-1.0.apk",
-  "sha256": "eebb50a501d5b25839466e0690b75f5045a7bf9e8ec32b24d8c1340df41ac2f3",
+  "app": "DRIVEJÁ",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/drive-ja-1.1/drive-ja-1.1.apk",
   "tamanho": 185417,
-  "tamanhoBytes": 185417,
-  "publicado": true,
-  "logoUrl": null,
-  "logoEsperado": "drive-ja.png",
-  "notes": "Correções e melhorias."
+  "sha256": "49d77d3d8483e65434d6efac4ae5d19120fc9cf3c043f737c4e598ebcc31fad1",
+  "publicado": false,
+  "notes": "DRIVEJÁ 1.1: aba Mais sempre à esquerda (☰ primeiro no topo esquerdo, gaveta abre pela esquerda), ⚙️ Atualização automática e 🚪 Sair na Mais (Sair antes do 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último), atualização automática em 1 segundo ao abrir/voltar/internet voltar (faixa visível, instala dentro por cima, mesmo pacote/assinatura, maior versionCode das fontes, cache-bust), logos novos preservados (ícone = dentro do app = malinha). Sincronização: relógio de Brasília com fonte Google (header Date de www.google.com) tickando a cada 1 segundo, reserva honesta pelo relógio do aparelho se o Google não responder; painel 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora, sincroniza ao abrir/voltar/internet voltar; bolinha verde só prova internet/servidor, conta Google só é dita conectada com OAuth real, Microsoft desativado no servidor. NÃO publicado ainda."
 }

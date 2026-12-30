@@ -1,14 +1,14 @@
 {
   "app": "Admin Corridas Já",
-  "versao": "1.5",
-  "versionCode": 6,
+  "versao": "1.6",
+  "versionName": "1.6",
+  "versionCode": 7,
   "pacote": "br.com.corridasja.admin",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.5/admin-corridas-ja.apk",
+  "package": "br.com.corridasja.admin",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.6/admin-corridas-ja-1.6.apk",
   "tamanho": 58103,
-  "sha256": "be8f027abb0abe49962d3227dda5acafa7e917dadc2ce0e3cb572b155257e993",
-  "publicado": true,
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.5/admin-corridas-ja-windows.zip",
-  "linuxDebUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.5/admin-corridas-ja-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.5/admin-corridas-ja-linux.tar.gz",
-  "notas": "Barra inferior corrigida: Início, APKs, Clientes, Configurações e Sair da conta clicáveis, botões grandes e aba ativa destacada. Atualiza por cima da 1.4."
+  "sha256": "d446c79a5d0db3a939ce861ff4100e6825602841d8c848884989e51cfcfb8e6f",
+  "publicado": false,
+  "foraCatalogo": true,
+  "notas": "Admin Corridas Já 1.6: aba Mais sempre à esquerda (☰ primeiro no topo esquerdo, gaveta abre pela esquerda), ⚙️ Atualização automática e 🚪 Sair na Mais (Sair antes do 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último), atualização automática em 1 segundo ao abrir/voltar/internet voltar (faixa visível, instala dentro por cima, mesmo pacote/assinatura, maior versionCode das fontes, cache-bust), logos novos preservados (ícone = dentro do app = malinha). Sincronização: relógio de Brasília com fonte Google (header Date de www.google.com) tickando a cada 1 segundo, reserva honesta pelo relógio do aparelho se o Google não responder; painel 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora, sincroniza ao abrir/voltar/internet voltar; bolinha verde só prova internet/servidor, conta Google só é dita conectada com OAuth real, Microsoft desativado no servidor. NÃO publicado ainda. Barra inferior mantida clicável (Início, APKs, Clientes, Configurações, Sair da conta) e ☰ Mais novo no topo esquerdo. Fora da malinha pública."
 }

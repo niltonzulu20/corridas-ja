@@ -1,11 +1,11 @@
 {
   "app": "Caça Palavras A-Z",
   "package": "com.cacapalavras.az.gesto",
-  "versionCode": 67,
-  "versionName": "1.52",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.52/caca-palavras-a-z-1.52.apk",
+  "versionCode": 68,
+  "versionName": "1.53",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.53/caca-palavras-a-z-1.53.apk",
   "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/caca-palavras-a-z.png?v=20261230-caca-enviado",
-  "tamanho": 348565,
-  "sha256": "1a9d8a6d57ef7a0dc3ed5a9f6eb7c968579317bc41ed75d0ae57898f69cee3df",
-  "notes": "Atualizador em 1 segundo: verifica de imediato ao abrir (script no inicio da pagina), repete em 1 segundo, ao voltar ao aplicativo e quando a internet volta; todas as fontes em paralelo (raw.githubusercontent, jsDelivr, GitHub Pages e manifesto da release) com cache-bust (?t=&r= aleatorio) e cache no-store, escolhendo o maior versionCode valido em HTTPS e pulando versoes antigas direto para a ultima. Faixa visivel imediata quando ha atualizacao; baixa e instala por cima, mesmo pacote e mesma assinatura, sem apagar dados. Regras preservadas: Admin limpo, CPF/WhatsApp/e-mail, relogio de Brasilia, Pix corridasjastore@gmail.com com QR/copia e cola, suporte tecnico 84921591003 antes dos Termos de uso da plataforma Corridas Ja (ultimo no Mais). Logo/nome 1 a 1 CORRIGIDO: logo enviado (verde lupa) na malinha, no icone instalado e no logo interno; malinha NAO mudou para o icone antigo."
+  "tamanho": 352860,
+  "sha256": "4ff32ea223d7576ada29e5a26483134a1d1caacc5567e798aae98273a651dea7",
+  "notes": "Caça Palavras A-Z 1.53: Padrão DRIVEJÁ na aba Mais: botão ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática clicável dentro da Mais, 🚪 Sair antes de 🛟 Suporte técnico: 84921591003 e 📜 Termos de uso da plataforma Corridas Já por último. Atualização automática em 1 segundo: confere ao abrir, repete em 1s, ao voltar ao app e quando a internet volta; faixa visível, baixa e instala dentro do app por cima (mesmo pacote e mesma assinatura, sem apagar dados), manifesto com cache-bust, maior versionCode válido em HTTPS. Relógio de Brasília sincronizado pela internet (fonte Google, header Date, com reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização com bolinha 🟢 online/🔴 offline (verde prova internet/servidor, não prova conta Google conectada), linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora; sincroniza ao abrir, ao voltar e quando a internet volta. Logo novo preservado: ícone instalado e logo interno iguais aos atuais, nunca o logo antigo. Regras e funções anteriores preservadas. NÃO publicado ainda (stage)."
 }

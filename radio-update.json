@@ -1,11 +1,11 @@
 {
  "app": "Rádio Natal RN",
  "package": "com.mycompany.radiosnatal.gesto",
- "versionCode": 10085,
- "versionName": "4.32",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-4.32/radio-natal-rn-4.32.apk",
- "tamanho": 4863026,
- "sha256": "eb7489d242cf2138262e883b7cbe786434c29bc1ee40d5daa5a74f5530af4316",
+ "versionCode": 10086,
+ "versionName": "4.33",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-4.33/radio-natal-rn-4.33.apk",
+ "tamanho": 4871417,
+ "sha256": "a1d001a8e1a3af9c8287ae70313b5d63ffd6d2f73303d82efde8f8a99ee00348",
  "publicado": false,
- "notes": "Logo já estava igual na malinha, no ícone e dentro do app (não mexida); corrigido só o nome exato Rádio Natal RN no ícone (antes RADIOS NATAL). Atualizador de 1 segundo. Mesmo pacote e mesma assinatura, instala por cima sem apagar dados."
+ "notes": "Aba ☰ Mais no topo esquerdo (mesmo lado do DRIVEJÁ), gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes do 🛟 Suporte técnico, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador de 1 segundo: confere ao abrir, ao voltar e quando a internet volta, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet/Google (reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora (verde prova internet/servidor, não conta conectada; Microsoft desativado no servidor). Logo novo preservado, mesmo pacote e mesma assinatura, instala por cima sem apagar dados."
 }

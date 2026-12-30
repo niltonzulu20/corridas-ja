@@ -1,10 +1,13 @@
 {
  "app": "Filmes e Séries",
  "package": "com.nilton.filmes",
- "versionCode": 31,
- "versionName": "1.30",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.30/filmes-e-series-1.30.apk",
- "tamanho": 144025,
- "sha256": "7479b87817d7787657f0edf0991a61a0bf59d7e578045c974929b17c33078b2e",
- "notes": "Filmes e Séries 1.30: logo novo enviado na malinha, no ícone instalado e no logo interno; nome exato Filmes e Séries no aparelho e dentro do app. Atualizador conferindo a cada 1s. Mesmo pacote e mesma assinatura, instala por cima da versão anterior."
+ "pacote": "com.nilton.filmes",
+ "versionCode": 32,
+ "versionName": "1.31",
+ "versao": "1.31",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.31/filmes-e-series-1.31.apk",
+ "tamanho": 148121,
+ "sha256": "71dd18fb0e6cd62c1844522e5d2918b9aab0ba295ec21feb5ae91907a2b769d6",
+ "notes": "Filmes e Séries 1.31: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior.",
+ "notas": "Filmes e Séries 1.31: aba Mais no mesmo lado do DRIVEJÁ: ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes de 🛟 Suporte, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador confere em 1s ao abrir, ao voltar e quando a internet voltar, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet (Google/serviço de hora, reserva honesta pelo relógio do aparelho) tickando a cada 1s; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora. Logo novo preservado. Mesmo pacote e mesma assinatura, instala por cima da versão anterior."
 }

@@ -1,11 +1,11 @@
 {
   "app": "Bank",
   "package": "com.nilton.nilbank",
-  "versionCode": 23,
-  "versionName": "1.22",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.22/bank-1.22.apk",
+  "versionCode": 24,
+  "versionName": "1.23",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.23/bank-1.23.apk",
   "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilbank.png?v=20261230-logo1a1",
   "tamanho": 143906,
-  "sha256": "4c0892562508486c8aa3da85380ad651f829070957c32e9f5e535a60bf291143",
-  "notes": "Atualizador em 1 segundo: verifica de imediato ao abrir (script no inicio da pagina), repete em 1 segundo, ao voltar ao aplicativo e quando a internet volta; todas as fontes em paralelo (raw.githubusercontent, jsDelivr, GitHub Pages e manifesto da release) com cache-bust (?t=&r= aleatorio) e cache no-store, escolhendo o maior versionCode valido em HTTPS e pulando versoes antigas direto para a ultima. Faixa visivel imediata quando ha atualizacao; baixa e instala por cima, mesmo pacote e mesma assinatura, sem apagar dados. Regras preservadas: Admin limpo, CPF/WhatsApp/e-mail, relogio de Brasilia, Pix corridasjastore@gmail.com com QR/copia e cola, suporte tecnico 84921591003 antes dos Termos de uso da plataforma Corridas Ja (ultimo no Mais). Logo/nome 1 a 1: logo novo enviado (BANCO JA cofre $) usado na malinha (512), no icone instalado (192 xxxhdpi) e no logo interno do cabecalho (192); nome mantido Bank (label/titulo/textos = Bank). Logo da malinha igual ao icone instalado e ao logo interno."
+  "sha256": "c235d664c649cd6f5d6293b30a9b2bba411426af399f8ccb1e25b0131c9756ab",
+  "notes": "Bank 1.23: Padrão DRIVEJÁ na aba Mais: botão ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática clicável dentro da Mais, 🚪 Sair antes de 🛟 Suporte técnico: 84921591003 e 📜 Termos de uso da plataforma Corridas Já por último. Atualização automática em 1 segundo: confere ao abrir, repete em 1s, ao voltar ao app e quando a internet volta; faixa visível, baixa e instala dentro do app por cima (mesmo pacote e mesma assinatura, sem apagar dados), manifesto com cache-bust, maior versionCode válido em HTTPS. Relógio de Brasília sincronizado pela internet (fonte Google, header Date, com reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização com bolinha 🟢 online/🔴 offline (verde prova internet/servidor, não prova conta Google conectada), linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora; sincroniza ao abrir, ao voltar e quando a internet volta. Logo novo preservado: ícone instalado e logo interno iguais aos atuais, nunca o logo antigo. Regras e funções anteriores preservadas. NÃO publicado ainda (stage)."
 }

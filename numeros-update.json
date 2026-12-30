@@ -1,11 +1,11 @@
 {
  "app": "Números Virtuais",
  "package": "com.nilton.numeros",
- "versionCode": 45,
- "versionName": "1.44",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/numeros-virtuais-1.44/numeros-virtuais-1.44.apk",
- "tamanho": 197013,
- "sha256": "63ea02495fe29b0e2d613d8ed23d08b568ba357d90e2beca90e965e2bd81cbf2",
+ "versionCode": 46,
+ "versionName": "1.45",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/numeros-virtuais-1.45/numeros-virtuais-1.45.apk",
+ "tamanho": 205404,
+ "sha256": "361b1dbfda2cc558dbc173f52e7286b0fd4a789442857597f14b52c4a602fcd2",
  "publicado": false,
- "notes": "Logo enviada (telefone azul com # e nome Números Virtuais) igual na malinha, no ícone e dentro do app. Nome exato Números Virtuais. Atualizador de 1 segundo. Mesmo pacote e mesma assinatura, instala por cima sem apagar dados."
+ "notes": "Aba ☰ Mais no topo esquerdo (mesmo lado do DRIVEJÁ), gaveta abre pela esquerda, ⚙️ Atualização automática e 🚪 Sair dentro da Mais (Sair antes do 🛟 Suporte técnico, 📜 Termos de uso da plataforma Corridas Já por último). Atualizador de 1 segundo: confere ao abrir, ao voltar e quando a internet volta, faixa visível, instala dentro do app por cima. Relógio de Brasília sincronizado pela internet/Google (reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização 🟢 online/🔴 offline com linhas Google e Microsoft e Sincronizar agora (verde prova internet/servidor, não conta conectada; Microsoft desativado no servidor). Logo novo preservado, mesmo pacote e mesma assinatura, instala por cima sem apagar dados."
 }
