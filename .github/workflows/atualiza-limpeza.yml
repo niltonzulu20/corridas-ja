@@ -1,0 +1,106 @@
+name: Atualiza manifestos catalogo e baixar com limpeza
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Atualizar arquivos
+        run: |
+          python3 - <<'PY'
+          import json, hashlib, urllib.request, glob, re
+          APPS = [
+          ('admin-corridas-ja-1.7','admin-corridas-ja-1.9','1.7','1.9'),
+          ('autenticador-1.42','autenticador-1.44','1.42','1.44'),
+          ('bank-1.24','bank-1.26','1.24','1.26'),
+          ('biblia-sagrada-1.36','biblia-sagrada-1.38','1.36','1.38'),
+          ('caca-palavras-a-z-1.54','caca-palavras-a-z-1.56','1.54','1.56'),
+          ('controle-universal-1.15','controle-universal-1.17','1.15','1.17'),
+          ('corridas-ja-3.53','corridas-ja-3.55','3.53','3.55'),
+          ('email-ja-1.16','email-ja-1.18','1.16','1.18'),
+          ('filmes-e-series-1.32','filmes-e-series-1.34','1.32','1.34'),
+          ('leitor-url-4.50','leitor-url-4.52','4.50','4.52'),
+          ('natal-chat-2.137','natal-chat-2.139','2.137','2.139'),
+          ('numeros-virtuais-1.46','numeros-virtuais-1.48','1.46','1.48'),
+          ('radio-natal-rn-4.34','radio-natal-rn-4.36','4.34','4.36'),
+          ('telegram-n-1.48','telegram-n-1.50','1.48','1.50'),
+          ('wifi-2026-27-pago-3.42','wifi-2026-27-pago-3.44','3.42','3.44'),
+          ('drive-ja-1.3','drive-ja-1.5','1.3','1.5'),
+          ('world-ja-1.3','world-ja-1.5','1.3','1.5'),
+          ('excel-ja-1.3','excel-ja-1.5','1.3','1.5'),
+          ('fotos-ja-1.3','fotos-ja-1.5','1.3','1.5'),
+          ('site-ja-1.3','site-ja-1.5','1.3','1.5'),
+          ('bater-ponto-ja-1.3','bater-ponto-ja-1.5','1.3','1.5'),
+          ]
+          STORE = ('v3.0.14/corridas-ja-store.apk','v3.0.16/corridas-ja-store-3.0.16.apk','3.0.14','3.0.16')
+          DL = 'https://github.com/niltonzulu20/corridas-ja/releases/download/'
+          cache = {}
+          def info(url):
+              if url not in cache:
+                  data = urllib.request.urlopen(url).read()
+                  cache[url] = (len(data), hashlib.sha256(data).hexdigest())
+                  print(url, cache[url])
+              return cache[url]
+          def upd(d, ov, nv, url):
+              size, sha = info(url)
+              for k in ('versionName','versao','version'):
+                  if k in d: d[k] = nv
+              if 'versionCode' in d: d['versionCode'] = int(d['versionCode']) + 2
+              d['apkUrl'] = url
+              if d.get('logoUrl'): d['logoUrl'] = re.sub(r'\?v=[^&" ]+', '?v=' + nv, d['logoUrl'])
+              if 'tamanho' in d: d['tamanho'] = size
+              if 'sha256' in d: d['sha256'] = sha
+              for k in ('notes','notas'):
+                  if k in d: d[k] = 'Atualização de limpeza.'
+          def find(url):
+              for old,new,ov,nv in APPS:
+                  if old in url: return old,new,ov,nv,DL+new+'/'+new+'.apk'
+              if STORE[0] in url: return STORE[0],STORE[1],STORE[2],STORE[3],DL+STORE[1]
+              return None
+          n = 0
+          for path in sorted(glob.glob('*-update.json') + ['update.json']):
+              if 'teste' in path: continue
+              d = json.load(open(path, encoding='utf-8'))
+              f = find(d.get('apkUrl',''))
+              if not f: print('sem match', path); continue
+              upd(d, f[2], f[3], f[4])
+              open(path,'w',encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=2) + '\n')
+              n += 1; print('manifesto', path)
+          print('manifestos atualizados', n)
+          cat_path = 'corridas-ja-store/catalogo.json'
+          cat = json.load(open(cat_path, encoding='utf-8'))
+          entries = cat['aplicativos'] if isinstance(cat, dict) else cat
+          m = 0
+          for e in entries:
+              f = find(e.get('apkUrl',''))
+              if not f: print('catalogo sem match', e.get('nome')); continue
+              upd(e, f[2], f[3], f[4]); m += 1
+          open(cat_path,'w',encoding='utf-8').write(json.dumps(cat, ensure_ascii=False, indent=2) + '\n')
+          print('catalogo atualizados', m)
+          html = open('baixar.html', encoding='utf-8').read()
+          html = html.replace(STORE[0], STORE[1])
+          for i,(old,new,ov,nv) in enumerate(APPS):
+              html = html.replace(old, new)
+              html = html.replace('Versão ' + ov + '</p>', 'Versão @@%d@@</p>' % i)
+              html = html.replace('?v=' + ov + '"', '?v=@@%d@@"' % i)
+          html = html.replace('Versão 3.0.14</p>', 'Versão @@S@@</p>')
+          html = html.replace('?v=3.0.14"', '?v=@@S@@"')
+          for i,(old,new,ov,nv) in enumerate(APPS):
+              html = html.replace('@@%d@@' % i, nv)
+          html = html.replace('@@S@@', '3.0.16')
+          open('baixar.html','w',encoding='utf-8').write(html)
+          assert n >= 21, n
+          assert m >= 21, m
+          PY
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -q .github/workflows/atualiza-limpeza.yml
+          git add -A
+          git diff --cached --stat
+          git commit -m 'Atualiza manifestos, catálogo e baixar com limpeza'
+          git push
