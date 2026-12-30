@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 6,
+  "versionName": "1.5",
   "package": "com.nilton.excelja",
   "pacote": "com.nilton.excelja",
   "app": "EXCELJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/excel-ja-1.3/excel-ja-1.3.apk",
-  "tamanho": 177225,
-  "sha256": "e89f58ce6f444d856f5cbf4b49a4edf6bbbf6f3ed8ca274af35453341b47b62f",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/excel-ja-1.5/excel-ja-1.5.apk",
+  "tamanho": 177186,
+  "sha256": "3c497bae0031545fefb720c59a50353d14841c678a13d055fcf6e221921313bb",
   "publicado": true,
-  "notes": "Atualização com hora e clima."
+  "notes": "Atualização de limpeza."
 }

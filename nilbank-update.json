@@ -1,11 +1,11 @@
 {
   "app": "Bank",
   "package": "com.nilton.nilbank",
-  "versionCode": 25,
-  "versionName": "1.24",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.24/bank-1.24.apk",
-  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilbank.png?v=1.24",
+  "versionCode": 27,
+  "versionName": "1.26",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.26/bank-1.26.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilbank.png?v=1.26",
   "tamanho": 148002,
-  "sha256": "836b0e790800f4e35183d6c79f9816aa37f10e02cf66e9f6d22e81172f6c29dd",
-  "notes": "Atualização com hora e clima."
+  "sha256": "289fabc2972add0f5ce99c452a5afb8cc348bd0eb0e9a6706e07e3da4de1e18f",
+  "notes": "Atualização de limpeza."
 }

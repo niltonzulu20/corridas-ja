@@ -2,12 +2,12 @@
   "app": "E-mail Já",
   "package": "com.nilton.gmailja",
   "pacote": "com.nilton.gmailja",
-  "versionCode": 17,
-  "versionName": "1.16",
-  "versao": "1.16",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.16/email-ja-1.16.apk",
+  "versionCode": 19,
+  "versionName": "1.18",
+  "versao": "1.18",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.18/email-ja-1.18.apk",
   "tamanho": 148514,
-  "sha256": "671737986f33e72f75cdb18dcc489cdeefb0fcc0c4449b69cf43082717aa0c56",
-  "notes": "Atualização com hora e clima.",
-  "notas": "Atualização com hora e clima."
+  "sha256": "5fc66aba3602c0126beb5299b4d457e8383c8246f3244021e136288d6af328f0",
+  "notes": "Atualização de limpeza.",
+  "notas": "Atualização de limpeza."
 }

@@ -1,11 +1,11 @@
 {
   "app": "WIFI 2026/27 (PAGO)",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 71,
-  "versionName": "3.42",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.42/wifi-2026-27-pago-3.42.apk",
+  "versionCode": 73,
+  "versionName": "3.44",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.44/wifi-2026-27-pago-3.44.apk",
   "tamanho": 361363,
-  "sha256": "4834ed4e942af78cb2c260bc6ce81e7c792f4b35c9a577ef87da66be1148ce86",
+  "sha256": "f32adf7b7235ea0e72a6052c543eee8dd4ef75e62255fee207dd713fa9ac4844",
   "publicado": true,
-  "notes": "Atualização com hora e clima."
+  "notes": "Atualização de limpeza."
 }

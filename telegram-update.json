@@ -1,11 +1,11 @@
 {
   "app": "Telegram N",
   "package": "com.nilton.telegram",
-  "versionCode": 49,
-  "versionName": "1.48",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/telegram-n-1.48/telegram-n-1.48.apk",
+  "versionCode": 51,
+  "versionName": "1.50",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/telegram-n-1.50/telegram-n-1.50.apk",
   "tamanho": 292115,
-  "sha256": "8a6ca3c520e16a5eb292f41de14c6c330f70a6de925c1d41a19507399b7b36e1",
+  "sha256": "d261ec4712eca806e5983f0313997011090d8d2b1404ef00d7eb62933c9059bb",
   "publicado": true,
-  "notes": "Atualização com hora e clima."
+  "notes": "Atualização de limpeza."
 }

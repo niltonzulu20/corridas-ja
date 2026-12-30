@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 6,
+  "versionName": "1.5",
   "package": "com.nilton.baterpontoja",
   "pacote": "com.nilton.baterpontoja",
   "app": "BATERPONTOJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bater-ponto-ja-1.3/bater-ponto-ja-1.3.apk",
-  "tamanho": 377929,
-  "sha256": "3739b907b07f8c1353227e1d9b49889bd0859e934c83cf807a5fba73c6bf47ee",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bater-ponto-ja-1.5/bater-ponto-ja-1.5.apk",
+  "tamanho": 377890,
+  "sha256": "d7f2cd727e2a7468af4b3b050b51460ecceb9fec1dd375d2d49869c1b4311307",
   "publicado": true,
-  "notes": "Atualização com hora e clima."
+  "notes": "Atualização de limpeza."
 }

@@ -1,11 +1,11 @@
 {
   "app": "Bíblia Sagrada",
   "package": "com.nilton.biblia.gesto",
-  "versionCode": 45,
-  "versionName": "1.36",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-sagrada-1.36/biblia-sagrada-1.36.apk",
-  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/biblia-sagrada.png?v=1.36",
-  "tamanho": 3216217,
-  "sha256": "237415b068cd82be41f85632f40689ec33c083fbc32ff27648e44cefacc7ee16",
-  "notes": "Atualização com hora e clima."
+  "versionCode": 47,
+  "versionName": "1.38",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-sagrada-1.38/biblia-sagrada-1.38.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/biblia-sagrada.png?v=1.38",
+  "tamanho": 3220313,
+  "sha256": "64eae5d931eb68e783566ae1399b8322254cc7e8afcbc16a34ea1c0050c282dc",
+  "notes": "Atualização de limpeza."
 }

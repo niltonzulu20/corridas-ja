@@ -1,11 +1,11 @@
 {
   "app": "Autenticador",
   "package": "com.nilton.autenticador.gesto",
-  "versionCode": 51,
-  "versionName": "1.42",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.42/autenticador-1.42.apk",
-  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-autenticador.png?v=1.42",
+  "versionCode": 53,
+  "versionName": "1.44",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.44/autenticador-1.44.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-autenticador.png?v=1.44",
   "tamanho": 308057,
-  "sha256": "77fe2e31c8656ad10e882df71f1ac2984531d0006fa0c049da4eaeced16da3a7",
-  "notes": "Atualização com hora e clima."
+  "sha256": "5dd971482e5e1a2b28d5b20aff184238a331b240452ec0bf2515d00d2adead9f",
+  "notes": "Atualização de limpeza."
 }

@@ -2,12 +2,12 @@
   "app": "Filmes e Séries",
   "package": "com.nilton.filmes",
   "pacote": "com.nilton.filmes",
-  "versionCode": 33,
-  "versionName": "1.32",
-  "versao": "1.32",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.32/filmes-e-series-1.32.apk",
-  "tamanho": 148121,
-  "sha256": "fdab3df930080cdf2e590f09331aae45f430f36d62cd74a9bc78329467fdc9a9",
-  "notes": "Atualização com hora e clima.",
-  "notas": "Atualização com hora e clima."
+  "versionCode": 35,
+  "versionName": "1.34",
+  "versao": "1.34",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.34/filmes-e-series-1.34.apk",
+  "tamanho": 152217,
+  "sha256": "fd65b84c6148291b7f390a4096a859b3efbb663084182d506273c72ce7bf367b",
+  "notes": "Atualização de limpeza.",
+  "notas": "Atualização de limpeza."
 }

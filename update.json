@@ -2,12 +2,12 @@
   "app": "Corridas Já",
   "package": "com.corridasja.app.novo",
   "pacote": "com.corridasja.app.novo",
-  "versionCode": 258,
-  "versionName": "3.53",
-  "versao": "3.53",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.53/corridas-ja-3.53.apk",
+  "versionCode": 260,
+  "versionName": "3.55",
+  "versao": "3.55",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.55/corridas-ja-3.55.apk",
   "tamanho": 24305468,
-  "sha256": "8850925a0d3d8a612aac8ea277cacf4077582161fc82adee63cd3c1d0fcfbc9a",
-  "notes": "Atualização com hora e clima.",
-  "notas": "Atualização com hora e clima."
+  "sha256": "6aa205ad4ada7fdd82c946c822ac9fbf77da7ecd61dc19f3578d65bc85f69852",
+  "notes": "Atualização de limpeza.",
+  "notas": "Atualização de limpeza."
 }

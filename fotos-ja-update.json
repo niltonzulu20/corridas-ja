@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 6,
+  "versionName": "1.5",
   "package": "com.nilton.fotosja",
   "pacote": "com.nilton.fotosja",
   "app": "FOTOSJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/fotos-ja-1.3/fotos-ja-1.3.apk",
-  "tamanho": 283721,
-  "sha256": "51be034b7e1bd18d6eb1dfc22b6eb43535328446a5d7e598f29f167fe1deaed2",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/fotos-ja-1.5/fotos-ja-1.5.apk",
+  "tamanho": 283682,
+  "sha256": "6362aa6be3bd6db7c30fde7cf354f20040d3dd66cab874c724fd9cac381b5e76",
   "publicado": true,
-  "notes": "Atualização com hora e clima."
+  "notes": "Atualização de limpeza."
 }

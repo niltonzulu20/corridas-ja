@@ -1,11 +1,11 @@
 {
   "app": "Rádio Natal RN",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10087,
-  "versionName": "4.34",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-natal-rn-4.34/radio-natal-rn-4.34.apk",
-  "tamanho": 4871417,
-  "sha256": "6424794201b61870e9646ee1c8bf2096f9ffce5120991162a5da23530762e996",
+  "versionCode": 10089,
+  "versionName": "4.36",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-natal-rn-4.36/radio-natal-rn-4.36.apk",
+  "tamanho": 4875513,
+  "sha256": "79997eb9a6f9d4b2a75e660d7b673c563ca90fef4cc9e2f1baf02f78ce0fc042",
   "publicado": true,
-  "notes": "Atualização com hora e clima."
+  "notes": "Atualização de limpeza."
 }

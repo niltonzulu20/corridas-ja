@@ -1,11 +1,11 @@
 {
   "app": "Controle Universal",
   "package": "com.nilton.controleuniversal",
-  "versionCode": 16,
-  "versionName": "1.15",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.15/controle-universal-1.15.apk",
-  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/controle-universal.png?v=1.15",
+  "versionCode": 18,
+  "versionName": "1.17",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.17/controle-universal-1.17.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/controle-universal.png?v=1.17",
   "tamanho": 140322,
-  "sha256": "ef759cdc42d78503f26fe78a4c4e608ae0e0c181aab701682034dda669f6e2c4",
-  "notes": "Atualização com hora e clima."
+  "sha256": "58f9d6479e90dd2a86e109532a3d45e6670e723571c626992709439b0761c6db",
+  "notes": "Atualização de limpeza."
 }
