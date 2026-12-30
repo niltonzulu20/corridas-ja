@@ -6,7 +6,7 @@
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.5/admin-corridas-ja.apk",
   "tamanho": 58103,
   "sha256": "be8f027abb0abe49962d3227dda5acafa7e917dadc2ce0e3cb572b155257e993",
-  "publicado": false,
+  "publicado": true,
   "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.5/admin-corridas-ja-windows.zip",
   "linuxDebUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.5/admin-corridas-ja-linux.deb",
   "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.5/admin-corridas-ja-linux.tar.gz",
