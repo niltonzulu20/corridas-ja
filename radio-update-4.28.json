@@ -1,0 +1,10 @@
+{
+  "app": "Rádio Natal RN",
+  "package": "com.mycompany.radiosnatal.gesto",
+  "versionCode": 10081,
+  "versionName": "4.28",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-4.28/radio-natal-rn-4.28.apk",
+  "tamanho": 4858933,
+  "sha256": "7e3cd804771b68e3d01420b8fcb828e9b85bc2b5b5faa69985152045aee724de",
+  "notes": "Acesso livre sem pagar nada para niltonzulu20@gmail.com em celular/tablet/PC: logado/cadastrado com esse e-mail ouve todas as rádios sem plano, sem Pix, sem prazo e sem bloqueio de pagamento (mostra Acesso livre liberado). Clientes comuns mantêm as regras atuais. Painel de sincronização, horário de Brasília, Pix/suporte/Termos/admin preservados. Mesmo pacote e mesma assinatura, instala por cima."
+}

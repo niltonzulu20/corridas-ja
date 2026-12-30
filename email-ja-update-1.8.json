@@ -1,0 +1,13 @@
+{
+  "versionCode": 9,
+  "versionName": "1.8",
+  "package": "com.nilton.gmailja",
+  "app": "E-mail Já",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.8/email-ja.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.8/email-ja-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.8/email-ja-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.8/email-ja-linux.tar.gz",
+  "tamanho": 74602,
+  "sha256": "8d7b0b413ef47a65852968c7043d975a61443e678546732a297c573c269a6240",
+  "notes": "E-mail Já 1.8: acesso livre sem pagar para niltonzulu20@gmail.com ao entrar/cadastrar com esse e-mail (Android/Windows/Linux, selo Acesso livre liberado). Mesmo pacote, instala por cima da 1.7."
+}

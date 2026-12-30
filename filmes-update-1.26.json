@@ -1,0 +1,10 @@
+{
+ "app": "Nilton Filmes e Séries",
+ "package": "com.nilton.filmes",
+ "versionCode": 27,
+ "versionName": "1.26",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.26/filmes-e-series-1.26.apk",
+ "tamanho": 86424,
+ "sha256": "8f45e5c047e9d5d8562c1e86569992bc74c3cb226acb9a8dffa42ee2f292f19b",
+ "notes": "Acesso livre sem pagar nada para niltonzulu20@gmail.com (celular/tablet/PC): entrar/cadastrar com e-mail no = Mais ou conectar Google/Microsoft com esse e-mail libera uso completo sem Pix/plano/prazo, mostrando “Acesso livre liberado”. Clientes comuns mantêm as regras atuais. Painel de sincronização Google/Microsoft, horário de Brasília, Pix, suporte, Termos e admin preservados. Mesmo pacote e mesma assinatura: atualiza por cima da anterior."
+}

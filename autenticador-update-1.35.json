@@ -1,0 +1,10 @@
+{
+  "app": "Autenticador",
+  "package": "com.nilton.autenticador.gesto",
+  "versionCode": 44,
+  "versionName": "1.35",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.35/autenticador-1.35.apk",
+  "tamanho": 324257,
+  "sha256": "e3cabec267dc018efc32cb8b54484ae674b37dfe4b87822feebb617e584f88d2",
+  "notes": "Acesso livre sem pagar nada para niltonzulu20@gmail.com em celular/tablet/PC: identificação por e-mail no botão Acesso livre (Entrar/Cadastrar) libera uso completo sem Pix/plano/prazo e mostra Acesso livre liberado. Clientes comuns mantêm as regras atuais. TOTP/QR, sincronização, horário de Brasília, Pix/suporte/Termos/admin preservados. Mesmo pacote e mesma assinatura, instala por cima."
+}
