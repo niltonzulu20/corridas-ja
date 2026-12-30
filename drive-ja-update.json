@@ -1,0 +1,14 @@
+{
+  "app": "DRIVEJÁ",
+  "pacote": "com.nilton.driveja",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/drive-ja-1.0/drive-ja-1.0.apk",
+  "sha256": "eebb50a501d5b25839466e0690b75f5045a7bf9e8ec32b24d8c1340df41ac2f3",
+  "tamanho": 185417,
+  "tamanhoBytes": 185417,
+  "publicado": true,
+  "logoUrl": null,
+  "logoEsperado": "drive-ja.png",
+  "notes": "Correções e melhorias."
+}
