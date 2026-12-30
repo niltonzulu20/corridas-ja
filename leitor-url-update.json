@@ -1,11 +1,14 @@
 {
- "app": "Leitor URL",
- "package": "com.tvonline.rn.gesto",
- "pacote": "com.tvonline.rn.gesto",
- "versionCode": 85,
- "versionName": "4.46",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.46/leitor-url-4.46.apk",
- "tamanho": 246107,
- "sha256": "d747f67b17178b0f8d91697ac0ff5c665e6033ce908a4610b4295d50fa0b482b",
- "notes": "Leitor URL 4.46: removida a caixa/texto visível de admin/acesso livre; regras internas mantidas. Tela Entrar como admin limpa (e-mail branco, senha branca, botão Entrar), CPF/WhatsApp/banidos, relógio de Brasília, atualizador automático e Pix preservados. Instala por cima da versão anterior."
+  "app": "Leitor URL",
+  "versao": "4.47",
+  "versionName": "4.47",
+  "versionCode": 86,
+  "pacote": "com.tvonline.rn.gesto",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.47/leitor-url-4.47.apk",
+  "tamanho": 275005,
+  "sha256": "61cc6a86f720bd050c1ec899707a95e6a43575b643494c0da302b15a91bba972",
+  "publicado": true,
+  "notas": "Transmitir estilo casa inteligente: achar aparelhos na mesma Wi-Fi (Chromecast/DLNA), conectar e enviar imagem e áudio, controles e sincronizar.",
+  "package": "com.tvonline.rn.gesto",
+  "notes": "Transmitir estilo casa inteligente: achar aparelhos na mesma Wi-Fi (Chromecast/DLNA), conectar e enviar imagem e áudio, controles e sincronizar."
 }
