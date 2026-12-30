@@ -51,7 +51,7 @@ jobs:
               if 'versionCode' in d: d['versionCode'] = int(d['versionCode']) + 2
               d['apkUrl'] = url
               if d.get('logoUrl'): d['logoUrl'] = re.sub(r'\?v=[^&" ]+', '?v=' + nv, d['logoUrl'])
-              if 'tamanho' in d: d['tamanho'] = size
+              d.__setitem__('tamanho', size) if 'tamanho' in d else None; d.__setitem__('tamanhoBytes', size) if 'tamanhoBytes' in d else None
               if 'sha256' in d: d['sha256'] = sha
               for k in ('notes','notas'):
                   if k in d: d[k] = 'Atualização de limpeza.'
@@ -72,7 +72,7 @@ jobs:
           print('manifestos atualizados', n)
           cat_path = 'corridas-ja-store/catalogo.json'
           cat = json.load(open(cat_path, encoding='utf-8'))
-          entries = cat['aplicativos'] if isinstance(cat, dict) else cat
+          entries = cat['apps'] if isinstance(cat, dict) else cat
           m = 0
           for e in entries:
               f = find(e.get('apkUrl',''))
