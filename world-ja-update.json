@@ -1,0 +1,14 @@
+{
+  "app": "WORLDJÁ",
+  "pacote": "com.nilton.worldja",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/world-ja-1.0/world-ja-1.0.apk",
+  "sha256": "773340285ee9cf23aac6b50c36779afe047285351eff344b8bcebc1e99335c46",
+  "tamanho": 181321,
+  "tamanhoBytes": 181321,
+  "publicado": true,
+  "logoUrl": null,
+  "logoEsperado": "world-ja.png",
+  "notes": "Correções e melhorias."
+}
