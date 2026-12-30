@@ -1,0 +1,10 @@
+{
+  "app": "Nilton Filmes e Séries",
+  "package": "com.nilton.filmes",
+  "versionCode": 26,
+  "versionName": "1.25",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.25/filmes-e-series-1.25.apk",
+  "tamanho": 86623,
+  "sha256": "bf977caaa43bbe8bdda320644c0ff20cbac900e7136b35de19711fc4920975ea",
+  "notes": "Transição única de chave: desinstale a versão antiga uma vez e instale esta pela malinha (desinstalar apaga os dados locais deste app); depois as atualizações voltam a ser por cima. Painel novo no = Mais: horário de Brasília sincronizado pela internet (reserva honesta pelo relógio do aparelho), bolinha verde/vermelha de verdade, Gmail/Google e Microsoft separados sem fingir conta conectada, Conectar Google (login oficial pelo servidor), Microsoft aguardando ativação Azure no servidor, Sincronizar agora e suporte técnico 84921591003 antes dos Termos. Resto igual."
+}
