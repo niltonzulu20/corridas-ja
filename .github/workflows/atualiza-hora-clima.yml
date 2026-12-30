@@ -63,7 +63,7 @@ jobs:
           "open('baixar.html','w',encoding='utf-8').write(baixar)",
           "os.remove('.github/workflows/atualiza-hora-clima.yml')",
           "print('ok',len(cache))",
-          " ]))
+          ]))
           PY
       - name: Commit
         run: |
