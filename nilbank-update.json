@@ -1,10 +1,11 @@
 {
   "app": "Bank",
   "package": "com.nilton.nilbank",
-  "versionCode": 22,
-  "versionName": "1.21",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.21/bank-1.21.apk",
-  "tamanho": 94754,
-  "sha256": "83294278677938ef096036fc1058b3a704d4fccf4fb6be36fa15556599b4af55",
-  "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. Chave Pix corridasjastore@gmail.com com QR Code e copia e cola preservada. Continua demonstração, não é banco licenciado. Entrada admin nova no = Mais (não existia painel admin; sem etapa telefone/código). Sincronização, suporte/Termos preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
+  "versionCode": 23,
+  "versionName": "1.22",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.22/bank-1.22.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilbank.png?v=20261230-logo1a1",
+  "tamanho": 143906,
+  "sha256": "4c0892562508486c8aa3da85380ad651f829070957c32e9f5e535a60bf291143",
+  "notes": "Atualizador em 1 segundo: verifica de imediato ao abrir (script no inicio da pagina), repete em 1 segundo, ao voltar ao aplicativo e quando a internet volta; todas as fontes em paralelo (raw.githubusercontent, jsDelivr, GitHub Pages e manifesto da release) com cache-bust (?t=&r= aleatorio) e cache no-store, escolhendo o maior versionCode valido em HTTPS e pulando versoes antigas direto para a ultima. Faixa visivel imediata quando ha atualizacao; baixa e instala por cima, mesmo pacote e mesma assinatura, sem apagar dados. Regras preservadas: Admin limpo, CPF/WhatsApp/e-mail, relogio de Brasilia, Pix corridasjastore@gmail.com com QR/copia e cola, suporte tecnico 84921591003 antes dos Termos de uso da plataforma Corridas Ja (ultimo no Mais). Logo/nome 1 a 1: logo novo enviado (BANCO JA cofre $) usado na malinha (512), no icone instalado (192 xxxhdpi) e no logo interno do cabecalho (192); nome mantido Bank (label/titulo/textos = Bank). Logo da malinha igual ao icone instalado e ao logo interno."
 }

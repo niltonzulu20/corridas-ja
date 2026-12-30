@@ -2,10 +2,10 @@
  "app": "E-mail Já",
  "package": "com.nilton.gmailja",
  "pacote": "com.nilton.gmailja",
- "versionCode": 13,
- "versionName": "1.12",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.12/email-ja.apk",
- "tamanho": 78683,
- "sha256": "8f06084f6bcd788d7ca67c1c59f8039a8b41ae7b008fabfc893b63b0c887359b",
- "notes": "E-mail Já 1.12: removida a caixa/texto visível de admin/acesso livre; regras internas mantidas. Tela Entrar como admin limpa (e-mail branco, senha branca, botão Entrar), CPF/WhatsApp/banidos, relógio de Brasília, atualizador automático e Pix preservados. Instala por cima da versão anterior."
+ "versionCode": 14,
+ "versionName": "1.13",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.13/email-ja-1.13.apk",
+ "tamanho": 140322,
+ "sha256": "3d881cf93e854bda5c1c6d56ab1c2ec0f5a13a09f648d17b0aee8d10cee2201b",
+ "notes": "E-mail Já 1.13: logo novo enviado (lobo azul/verde com envelope) na malinha em PNG, no ícone instalado e no logo interno. Nome E-mail Já mantido. Atualizador conferindo a cada 1s. Mesmo pacote e mesma assinatura, instala por cima da versão anterior."
 }

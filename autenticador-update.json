@@ -1,10 +1,11 @@
 {
   "app": "Autenticador",
   "package": "com.nilton.autenticador.gesto",
-  "versionCode": 48,
-  "versionName": "1.39",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.39/autenticador-1.39.apk",
-  "tamanho": 336729,
-  "sha256": "8f71a8dc18d03d4df67d65d8b60dc47f72871f5f8ce7fe88ed0b582cc1563186",
-  "notes": "Botão + grande na parte inferior para adicionar conta, clicável, com espaço embaixo para não cobrir os códigos. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno e na malinha."
+  "versionCode": 49,
+  "versionName": "1.40",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.40/autenticador-1.40.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-autenticador.png?v=20261229-logos",
+  "tamanho": 299666,
+  "sha256": "d1cc4e09049c7342fcf671f3517cc6c16fbaa6763ab92f356c1b064d9005979f",
+  "notes": "Atualizador em 1 segundo: verifica de imediato ao abrir (script no inicio da pagina), repete em 1 segundo, ao voltar ao aplicativo e quando a internet volta; todas as fontes em paralelo (raw.githubusercontent, jsDelivr, GitHub Pages e manifesto da release) com cache-bust (?t=&r= aleatorio) e cache no-store, escolhendo o maior versionCode valido em HTTPS e pulando versoes antigas direto para a ultima. Faixa visivel imediata quando ha atualizacao; baixa e instala por cima, mesmo pacote e mesma assinatura, sem apagar dados. Regras preservadas: Admin limpo, CPF/WhatsApp/e-mail, relogio de Brasilia, Pix corridasjastore@gmail.com com QR/copia e cola, suporte tecnico 84921591003 antes dos Termos de uso da plataforma Corridas Ja (ultimo no Mais). Logo/nome 1 a 1 CORRIGIDO: baixado igual a malinha original (escudo azul QR check verde); malinha NAO mudou para o icone antigo. Icone instalado e logo interno = logo original da malinha, logoUrl original do catalogo."
 }

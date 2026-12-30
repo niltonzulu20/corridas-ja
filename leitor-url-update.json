@@ -1,14 +1,14 @@
 {
-  "app": "Leitor URL",
-  "versao": "4.47",
-  "versionName": "4.47",
-  "versionCode": 86,
-  "pacote": "com.tvonline.rn.gesto",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.47/leitor-url-4.47.apk",
-  "tamanho": 275005,
-  "sha256": "61cc6a86f720bd050c1ec899707a95e6a43575b643494c0da302b15a91bba972",
-  "publicado": true,
-  "notas": "Transmitir estilo casa inteligente: achar aparelhos na mesma Wi-Fi (Chromecast/DLNA), conectar e enviar imagem e áudio, controles e sincronizar.",
-  "package": "com.tvonline.rn.gesto",
-  "notes": "Transmitir estilo casa inteligente: achar aparelhos na mesma Wi-Fi (Chromecast/DLNA), conectar e enviar imagem e áudio, controles e sincronizar."
+ "app": "Leitor URL",
+ "versao": "4.48",
+ "versionName": "4.48",
+ "versionCode": 87,
+ "pacote": "com.tvonline.rn.gesto",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.48/leitor-url-4.48.apk",
+ "tamanho": 299615,
+ "sha256": "19e67dc80fa33a29466f2ed12958e30c21499fd9c707d092ae782440d7218464",
+ "publicado": true,
+ "notas": "Leitor URL 4.48: logo novo enviado (olho/elo azul Leitor URL) igual na malinha, no icone instalado e no logo interno. Atualizador conferindo a cada 1s. Mesmo pacote e mesma assinatura, instala por cima da versao anterior.",
+ "package": "com.tvonline.rn.gesto",
+ "notes": "Leitor URL 4.48: logo novo enviado (olho/elo azul Leitor URL) igual na malinha, no icone instalado e no logo interno. Atualizador conferindo a cada 1s. Mesmo pacote e mesma assinatura, instala por cima da versao anterior."
 }

@@ -1,10 +1,11 @@
 {
   "app": "Bíblia Sagrada",
   "package": "com.nilton.biblia.gesto",
-  "versionCode": 42,
-  "versionName": "1.33",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-sagrada-1.33/biblia-sagrada-1.33.apk",
-  "tamanho": 3109721,
-  "sha256": "464dd431fce36f98773258473ce8996a10fa153bbfb5cc8b6db860dc9c651970",
-  "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Depois do e-mail/senha, telefone 84921591003 + código de confirmação pelo WhatsApp mantido, como antes. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. Chave Pix corridasjastore@gmail.com com QR Code e copia e cola preservada. 73 livros offline preservados. Sincronização, suporte/Termos preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
+  "versionCode": 43,
+  "versionName": "1.34",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-sagrada-1.34/biblia-sagrada-1.34.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/biblia-sagrada.png?v=20261230-biblia-enviado",
+  "tamanho": 3211922,
+  "sha256": "dca5835d8121fa1028b9916e33e39191f72d439fb785d35f1d0f8963e804b3ef",
+  "notes": "Atualizador em 1 segundo: verifica de imediato ao abrir (script no inicio da pagina), repete em 1 segundo, ao voltar ao aplicativo e quando a internet volta; todas as fontes em paralelo (raw.githubusercontent, jsDelivr, GitHub Pages e manifesto da release) com cache-bust (?t=&r= aleatorio) e cache no-store, escolhendo o maior versionCode valido em HTTPS e pulando versoes antigas direto para a ultima. Faixa visivel imediata quando ha atualizacao; baixa e instala por cima, mesmo pacote e mesma assinatura, sem apagar dados. Regras preservadas: Admin limpo, CPF/WhatsApp/e-mail, relogio de Brasilia, Pix corridasjastore@gmail.com com QR/copia e cola, suporte tecnico 84921591003 antes dos Termos de uso da plataforma Corridas Ja (ultimo no Mais). Logo/nome 1 a 1 CORRIGIDO: logo enviado (pomba/cruz) na malinha, no icone instalado e no logo interno; malinha NAO mudou para o icone antigo."
 }

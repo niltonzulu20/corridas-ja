@@ -1,10 +1,11 @@
 {
  "app": "Números Virtuais",
  "package": "com.nilton.numeros",
- "versionCode": 44,
- "versionName": "1.43",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/numeros-virtuais-1.43/numeros-virtuais-1.43.apk",
- "tamanho": 127580,
- "sha256": "20dcd0490cb666ea9d788b8214c7f69cb99adf45da49190df5ae447bade4efaf",
- "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Sem etapa telefone/código WhatsApp (não existia neste app; era só senha). Sem caixa/texto visível de Admin/acesso livre (regra interna mantida: acesso livre sem pagar só para niltonzulu20@gmail.com; cliente cadastra/compra nas regras atuais, venda só depois que o dono conferir o Pix na conta). Cadastro com CPF validado, WhatsApp com DDD e e-mail obrigatórios; banido guardado só como hash CPF/WhatsApp neste aparelho, recusa novo cadastro/login mesmo com outro e-mail/senha, CPF/WhatsApp mascarados. Pix corridasjastore@gmail.com com QR Code e copia e cola, relógio de Brasília tickando com bolinhas Google/Microsoft, suporte antes dos Termos no = Mais preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
+ "versionCode": 45,
+ "versionName": "1.44",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/numeros-virtuais-1.44/numeros-virtuais-1.44.apk",
+ "tamanho": 197013,
+ "sha256": "63ea02495fe29b0e2d613d8ed23d08b568ba357d90e2beca90e965e2bd81cbf2",
+ "publicado": false,
+ "notes": "Logo enviada (telefone azul com # e nome Números Virtuais) igual na malinha, no ícone e dentro do app. Nome exato Números Virtuais. Atualizador de 1 segundo. Mesmo pacote e mesma assinatura, instala por cima sem apagar dados."
 }

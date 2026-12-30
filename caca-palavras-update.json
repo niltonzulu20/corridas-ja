@@ -1,10 +1,11 @@
 {
   "app": "Caça Palavras A-Z",
   "package": "com.cacapalavras.az.gesto",
-  "versionCode": 66,
-  "versionName": "1.51",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.51/caca-palavras-a-z-1.51.apk",
-  "tamanho": 139868,
-  "sha256": "e25f09f81289c4bdc949973e386be88f6506a7a3b2ec9b3010b9b93482a6d178",
-  "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Depois do e-mail/senha, telefone 84921591003 + código de confirmação pelo WhatsApp mantido, como antes. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. Chave Pix corridasjastore@gmail.com com QR Code e copia e cola preservada. 26 fases preservadas. Sincronização, suporte/Termos preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
+  "versionCode": 67,
+  "versionName": "1.52",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.52/caca-palavras-a-z-1.52.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/caca-palavras-a-z.png?v=20261230-caca-enviado",
+  "tamanho": 348565,
+  "sha256": "1a9d8a6d57ef7a0dc3ed5a9f6eb7c968579317bc41ed75d0ae57898f69cee3df",
+  "notes": "Atualizador em 1 segundo: verifica de imediato ao abrir (script no inicio da pagina), repete em 1 segundo, ao voltar ao aplicativo e quando a internet volta; todas as fontes em paralelo (raw.githubusercontent, jsDelivr, GitHub Pages e manifesto da release) com cache-bust (?t=&r= aleatorio) e cache no-store, escolhendo o maior versionCode valido em HTTPS e pulando versoes antigas direto para a ultima. Faixa visivel imediata quando ha atualizacao; baixa e instala por cima, mesmo pacote e mesma assinatura, sem apagar dados. Regras preservadas: Admin limpo, CPF/WhatsApp/e-mail, relogio de Brasilia, Pix corridasjastore@gmail.com com QR/copia e cola, suporte tecnico 84921591003 antes dos Termos de uso da plataforma Corridas Ja (ultimo no Mais). Logo/nome 1 a 1 CORRIGIDO: logo enviado (verde lupa) na malinha, no icone instalado e no logo interno; malinha NAO mudou para o icone antigo."
 }
