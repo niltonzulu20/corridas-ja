@@ -1,0 +1,121 @@
+name: temp-pix-clientes
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Atualizar manifestos catalogo e baixar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, datetime
+          NOTES='Atualização Pix clientes.'
+          M={
+          'admin-update.json':'admin-corridas-ja-1.10',
+          'autenticador-update.json':'autenticador-1.45',
+          'nilbank-update.json':'bank-1.27',
+          'biblia-update.json':'biblia-sagrada-1.39',
+          'caca-palavras-update.json':'caca-palavras-a-z-1.57',
+          'controle-universal-update.json':'controle-universal-1.18',
+          'update.json':'corridas-ja-3.56',
+          'filmes-update.json':'filmes-e-series-1.35',
+          'leitor-url-update.json':'leitor-url-4.53',
+          'chat-update.json':'natal-chat-2.140',
+          'numeros-update.json':'numeros-virtuais-1.49',
+          'radio-update.json':'radio-natal-rn-4.37',
+          'telegram-update.json':'telegram-n-1.51',
+          'wifi-update.json':'wifi-2026-27-pago-3.45',
+          'drive-ja-update.json':'drive-ja-1.6',
+          'world-ja-update.json':'world-ja-1.6',
+          'excel-ja-update.json':'excel-ja-1.6',
+          'fotos-ja-update.json':'fotos-ja-1.6',
+          'site-ja-update.json':'site-ja-1.6',
+          'bater-ponto-ja-update.json':'bater-ponto-ja-1.6',
+          'email-ja-update.json':'email-ja-1.20'}
+          def ver(tag): return tag.rsplit('-',1)[1]
+          def oldver(v):
+           p=v.split('.'); p[-1]=str(int(p[-1])-1); return '.'.join(p)
+          def oldtag(tag): return tag.rsplit('-',1)[0]+'-'+oldver(ver(tag))
+          def asset(tag,name=None):
+           name=name or tag+'.apk'
+           req=urllib.request.Request('https://api.github.com/repos/niltonzulu20/corridas-ja/releases/tags/'+tag,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+           data=json.load(urllib.request.urlopen(req))
+           for a in data['assets']:
+            if a['name']==name: return a
+           raise SystemExit('asset nao encontrado '+tag+' '+name)
+          info={}
+          for tag in list(M.values()): info[tag]=asset(tag)
+          info['v3.0.18']=asset('v3.0.18','corridas-ja-store.apk')
+          for fn,tag in M.items():
+           d=json.load(open(fn,encoding='utf-8')); a=info[tag]; ov=oldver(ver(tag)); nv=ver(tag)
+           print(fn,d.get('versionName'),'->',nv)
+           if 'versionCode' in d: d['versionCode']=int(d['versionCode'])+1
+           if 'versionName' in d: d['versionName']=nv
+           if 'versao' in d: d['versao']=nv
+           d['apkUrl']='https://github.com/niltonzulu20/corridas-ja/releases/download/'+tag+'/'+tag+'.apk'
+           if 'logoUrl' in d: d['logoUrl']=d['logoUrl'].replace('?v='+ov,'?v='+nv)
+           if 'tamanho' in d: d['tamanho']=a['size']
+           if 'size' in d: d['size']=a['size']
+           if 'tamanhoBytes' in d: d['tamanhoBytes']=a['size']
+           d['sha256']=(a.get('digest') or '').replace('sha256:','')
+           if 'notes' in d: d['notes']=NOTES
+           if 'novidades' in d: d['novidades']=NOTES
+           json.dump(d,open(fn,'w',encoding='utf-8'),ensure_ascii=False,indent=2); open(fn,'a').write('\n')
+          now=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
+          catpath='corridas-ja-store/catalogo.json'
+          cat=json.load(open(catpath,encoding='utf-8'))
+          print('catalogo chaves',list(cat.keys()) if isinstance(cat,dict) else type(cat))
+          count=[0]
+          def walk(x):
+           if isinstance(x,dict):
+            url=x.get('apkUrl','')
+            for tag in M.values():
+             if '/download/'+oldtag(tag)+'/' in url:
+              a=info[tag]; ov=oldver(ver(tag)); nv=ver(tag)
+              if 'versao' in x: x['versao']=nv
+              if 'versionName' in x: x['versionName']=nv
+              if 'versionCode' in x: x['versionCode']=int(x['versionCode'])+1
+              x['apkUrl']='https://github.com/niltonzulu20/corridas-ja/releases/download/'+tag+'/'+tag+'.apk'
+              if 'logoUrl' in x: x['logoUrl']=x['logoUrl'].replace('?v='+ov,'?v='+nv)
+              if 'tamanho' in x: x['tamanho']=f"{a['size']/1048576:.2f} MB"
+              if 'tamanhoBytes' in x: x['tamanhoBytes']=a['size']
+              if 'size' in x: x['size']=a['size']
+              x['sha256']=(a.get('digest') or '').replace('sha256:','')
+              if 'descricaoAtualizadaEm' in x: x['descricaoAtualizadaEm']=now
+              if 'novidades' in x: x['novidades']=NOTES
+              if 'notes' in x: x['notes']=NOTES
+              count[0]+=1
+            for v in x.values(): walk(v)
+           elif isinstance(x,list):
+            for v in x: walk(v)
+          walk(cat)
+          if isinstance(cat,dict):
+           for k in ('atualizadoEm','descricaoAtualizadaEm','atualizado_em'):
+            if k in cat: cat[k]=now
+          print('catalogo atualizados',count[0])
+          json.dump(cat,open(catpath,'w',encoding='utf-8'),ensure_ascii=False,indent=2); open(catpath,'a').write('\n')
+          html=open('baixar.html',encoding='utf-8').read()
+          for tag in list(M.values()):
+           if tag=='admin-corridas-ja-1.10': continue
+           ov=oldver(ver(tag)); nv=ver(tag)
+           html=html.replace(oldtag(tag),tag).replace('?v='+ov+'"','?v='+nv+'"').replace('Versão '+ov+'<','Versão '+nv+'<')
+          html=html.replace('v3.0.17','v3.0.18').replace('?v=3.0.17"','?v=3.0.18"').replace('Versão 3.0.17<','Versão 3.0.18<')
+          open('baixar.html','w',encoding='utf-8').write(html)
+          for tag in list(M.values()):
+           if tag!='admin-corridas-ja-1.10': assert tag in html,tag
+          assert 'v3.0.18/corridas-ja-store.apk' in html
+          os.remove('.github/workflows/temp-pix-clientes.yml')
+          print('OK')
+          PY
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          git commit -m 'Atualiza manifestos, catálogo e baixar com Pix clientes'
+          git push
