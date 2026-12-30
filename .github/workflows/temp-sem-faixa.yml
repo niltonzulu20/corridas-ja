@@ -89,15 +89,15 @@ jobs:
               run(['gh','release','create',app['tag'],str(src),'--title',app['tag'],'--notes',NOTES,'--latest=true' if app['store'] else '--latest=false'])
           # verificar releases
           for app in apps:
-              rel=gh_json(['release','view',app['tag'],'--json','tagName,name,isLatest,isDraft,assets'])
-              assert not rel['isDraft'], app['tag']
-              assert rel['isLatest']==app['store'], (app['tag'],rel['isLatest'])
+              rel=gh_json(['api',f"repos/{REPO}/releases/tags/{app['tag']}"])
+              assert not rel['draft'], app['tag']
+              assert (gh_json(['api',f'repos/{REPO}/releases/latest'])['tag_name']==app['tag'])==app['store'], app['tag']
               cand=[x for x in rel['assets'] if x['name']==app['asset']]
               assert cand, (app['tag'],[x['name'] for x in rel['assets']])
               assert cand[0]['size']==app['size'], app['tag']
               dig=cand[0].get('digest') or ''
               if dig: assert dig=='sha256:'+app['sha'], (app['tag'],dig,app['sha'])
-              print('OK release',app['tag'],'latest=',rel['isLatest'],'asset=',app['asset'])
+              print('OK release',app['tag'],'latest=',app['store'],'asset=',app['asset'])
           def matches_url(url, app):
               if not isinstance(url,str): return False
               if app['store']: return 'corridas-ja-store' in url
