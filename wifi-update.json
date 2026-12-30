@@ -1,10 +1,10 @@
 {
   "app": "WIFI 2026/27 (PAGO)",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 67,
-  "versionName": "3.38",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.38/wifi-2026-27-pago-3.38.apk",
+  "versionCode": 68,
+  "versionName": "3.39",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.39/wifi-2026-27-pago-3.39.apk",
   "tamanho": 353171,
-  "sha256": "2e5abf8ad24204a61bb9400bf856d2191315d40d5139c259cc8de74467b696a9",
-  "notes": "Servidor online do painel: status Supabase com bolinha, clientes online/offline, Sincronizar agora, relógio de Brasília sincronizado pelo Google tickando a cada segundo, heartbeat de presença/ação a cada 30s. Honesto: APK não cria internet, precisa link contratado + roteador, sem promessa de 100% sem queda. Regras preservadas, mesmo pacote/assinatura, instala por cima."
+  "sha256": "89a3b6fc4ee31a70be369e84bc4516b7602e680b630e129f34e63c4e6ac2ba26",
+  "notes": "Botão visível Conectar servidor para quando precisar: campo de endereço do servidor/roteador salvo neste aparelho, Conectar, Testar conexão, status 🟢/🔴/⚪, Desconectar mantendo endereço salvo e guia curto. Usuário/senha só no app, nunca no chat. Honesto: alcança/testa o servidor, não faz login automático nem cria internet (link contratado + roteador). Mesmo pacote/assinatura, instala por cima da 3.38."
 }
