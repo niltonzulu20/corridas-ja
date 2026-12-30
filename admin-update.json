@@ -1,12 +1,12 @@
 {
   "app": "Admin Corridas Já",
-  "versao": "1.0",
-  "versionCode": 1,
+  "versao": "1.1",
+  "versionCode": 2,
   "pacote": "br.com.corridasja.admin",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.0/admin-corridas-ja.apk",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.1/admin-corridas-ja.apk",
   "tamanho": 37623,
-  "sha256": "e0c7f4326bb1809344e3778b425a581de21cd07f5a29bb102e87eab877e0da6a",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.0/admin-corridas-ja-windows.zip",
-  "linuxDebUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.0/admin-corridas-ja-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.0/admin-corridas-ja-linux.tar.gz"
+  "sha256": "a6f01070345f62b7d8296cc2ac4d2406ff3b2af39354eb0874e133e99c2d1f1b",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.1/admin-corridas-ja-windows.zip",
+  "linuxDebUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.1/admin-corridas-ja-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.1/admin-corridas-ja-linux.tar.gz"
 }
