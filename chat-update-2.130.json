@@ -1,0 +1,10 @@
+{
+  "app": "Natal Chat",
+  "package": "com.nilton.chat.novo",
+  "versionCode": 161,
+  "versionName": "2.130",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/natal-chat-2.130/natal-chat-2.130.apk",
+  "tamanho": 546067,
+  "sha256": "c3b5523fc7cf6409e33e9af7732ce49f2c316fa5bab14640f7ce4443c105c165",
+  "notes": "Transição única de chave: desinstale a versão antiga uma vez e instale esta pela malinha (desinstalar apaga os dados locais deste app); depois as atualizações voltam a ser por cima. Painel novo no = Mais: horário de Brasília sincronizado pela internet (reserva honesta pelo relógio do aparelho), bolinha verde/vermelha de verdade, Gmail/Google e Microsoft separados sem fingir conta conectada, Conectar Google (login oficial pelo servidor), Microsoft aguardando ativação Azure no servidor, Sincronizar agora e suporte técnico 84921591003 antes dos Termos. Resto igual."
+}

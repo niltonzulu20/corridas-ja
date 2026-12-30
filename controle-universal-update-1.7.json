@@ -1,0 +1,12 @@
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "package": "com.nilton.controleuniversal",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.7/controle-universal.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.7/controle-universal-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.7/controle-universal-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.7/controle-universal-linux.tar.gz",
+  "tamanho": 123977,
+  "sha256": "7e5192b4be24347b05e089a67e8ad89c9651af1b78e399c0727842234a771112",
+  "notes": "🎛️ Controle Universal 1.7: painel de sincronização no ⚙ Mais — horário de Brasília ao vivo sincronizado pela internet (servidor), sempre online sincronizando só com internet, bolinhas reais de internet/servidor/Gmail-Google/Microsoft, botão 🔄 Sincronizar agora e Sincronizado às só após sucesso; sincroniza ao abrir, voltar e quando a internet volta, sem deslogar. Google ligado no servidor; Microsoft aguardando ativar o Azure. IR TCL (RCA), pago/admin e ordem do Mais preservados. Android + Windows + Linux."
+}

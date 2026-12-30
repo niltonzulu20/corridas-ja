@@ -1,0 +1,9 @@
+{
+ "versionCode": 42,
+ "versionName": "1.41",
+ "package": "com.nilton.telegram",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/telegram-n-1.41/telegram-n-1.41.apk",
+ "sha256": "28b55776d573fc84c4f79ac5846e08e96e26c2b5f3d892d714c0813ecce18c3b",
+ "tamanho": 238827,
+ "notes": "Telegram N 1.41 (código 42): transição única de chave — desinstalar a versão antiga uma vez (apaga dados locais) e instalar pela malinha; painel de sincronização na Mais com horário de Brasília, bolinhas reais internet/servidor/Gmail-Google/Microsoft, Conectar Google (OAuth) e Microsoft aguardando ativação Azure. Não publicado ainda."
+}

@@ -1,0 +1,10 @@
+{
+  "app": "Caça-Palavras AZ",
+  "package": "com.cacapalavras.az.gesto",
+  "versionCode": 62,
+  "versionName": "1.47",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.47/caca-palavras-a-z-1.47.apk",
+  "tamanho": 131679,
+  "sha256": "a7f5941ce888c9aae41f0a51d9bc4a2b0723e7e3d742a1644ab3cd6439f0864d",
+  "notes": "Transição única de chave: desinstale a versão antiga uma vez e instale esta pela malinha (desinstalar apaga os dados locais deste app); depois as atualizações voltam a ser por cima. Painel novo no = Mais: horário de Brasília sincronizado pela internet (reserva honesta pelo relógio do aparelho), bolinha verde/vermelha de verdade, Gmail/Google e Microsoft separados sem fingir conta conectada, Conectar Google (login oficial pelo servidor), Microsoft aguardando ativação Azure no servidor, Sincronizar agora e suporte técnico 84921591003 antes dos Termos. Resto igual."
+}

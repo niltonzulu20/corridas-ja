@@ -1,0 +1,13 @@
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "package": "com.nilton.gmailja",
+  "app": "E-mail Já",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.7/email-ja.apk",
+  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.7/email-ja-windows.zip",
+  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.7/email-ja-linux.deb",
+  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/email-ja-1.7/email-ja-linux.tar.gz",
+  "tamanho": 78921,
+  "sha256": "d95e810f1914ddefcdfe88d12059d0a674a34a2c616f37a50fca737123619842",
+  "notes": "🔄 E-mail Já 1.7: painel de sincronização na Conta, na Mais e nas Configurações, sem mudar a aba inferior E-mail/Vídeo/Reuniões. Horário de Brasília ao vivo conferido na internet pelo cabeçalho Date do servidor (sem confirmação, mostra o relógio do aparelho e avisa), Sempre online sincronizando só com internet ao abrir/voltar/quando a internet volta, sem deslogar, bolinha verde/vermelha conforme internet e sincronização, linhas Gmail/Google e Microsoft separadas. Google pelo OAuth oficial já existente: conectar/sincronizar e-mails e backup quando autorizado (100 GB e 1 TB são planos pagos do Google One; o app não libera espaço grátis). Microsoft aguardando ativação do Azure/Microsoft Graph, sem fingir sincronização. Sincronizar agora testa internet/servidor e só mostra Sincronizado às depois de sucesso real. Senha só na página oficial. Mesmo pacote, instala por cima da 1.6."
+}

@@ -1,0 +1,10 @@
+{
+  "versionCode": 43,
+  "versionName": "1.34",
+  "package": "com.nilton.autenticador.gesto",
+  "app": "Autenticador",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.34/autenticador-1.34.apk",
+  "tamanho": 324456,
+  "sha256": "3758f6780bb0b28767a98bb6cdc67299d3059fbdc200a7fede9ea4bfb4e55548",
+  "notes": "Painel de conexão corrigido: título e bolinhas mudam de verdade conforme internet/servidor, horário de Brasília ao vivo, Gmail/Google e Microsoft em linhas separadas distinguindo servidor online de conta conectada, Conectar Google/Microsoft (OAuth oficial, senha só na página oficial; Microsoft aguardando ativação Azure no servidor) e Sincronizar agora com confirmação real. TOTP/QR/códigos 30s, backup, admin, Pix, suporte e Termos preservados. Transição única de chave: desinstale a versão antiga uma vez e instale esta pela malinha; desinstalar apaga os dados locais (faça backup criptografado antes)."
+}

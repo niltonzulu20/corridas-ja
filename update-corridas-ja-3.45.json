@@ -1,0 +1,10 @@
+{
+  "app": "Corridas Já",
+  "package": "com.corridasja.app.novo",
+  "versionCode": 250,
+  "versionName": "3.45",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.45/corridas-ja-3.45.apk",
+  "tamanho": 24493721,
+  "sha256": "6b050911dfec7403d5aaad81df9204422dc3a843b5d6a2b4fa569925a2fa1a18",
+  "notes": "Painel de sincronização em Configurações > Internet e conexão: horário de Brasília sincronizado pela internet, bolinha verde/vermelha real, Gmail/Google e Microsoft com estado real, botão Sincronizar agora. Selfie piscar os olhos e abrir a boca preservada."
+}
