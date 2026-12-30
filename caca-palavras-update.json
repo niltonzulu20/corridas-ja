@@ -4,8 +4,8 @@
   "versionCode": 69,
   "versionName": "1.54",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.54/caca-palavras-a-z-1.54.apk",
-  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/caca-palavras-a-z.png?v=20261230-caca-enviado",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/caca-palavras-a-z.png?v=1.54",
   "tamanho": 356956,
   "sha256": "c1b77cd91285e430ae39ffba909cec0b8f79aaea70c12ec590fd671dcdd724c2",
-  "notes": "Caça Palavras A-Z 1.53: Padrão DRIVEJÁ na aba Mais: botão ☰ Mais primeiro no topo esquerdo, gaveta abre pela esquerda, ⚙️ Atualização automática clicável dentro da Mais, 🚪 Sair antes de 🛟 Suporte técnico: 84921591003 e 📜 Termos de uso da plataforma Corridas Já por último. Atualização automática em 1 segundo: confere ao abrir, repete em 1s, ao voltar ao app e quando a internet volta; faixa visível, baixa e instala dentro do app por cima (mesmo pacote e mesma assinatura, sem apagar dados), manifesto com cache-bust, maior versionCode válido em HTTPS. Relógio de Brasília sincronizado pela internet (fonte Google, header Date, com reserva honesta pelo relógio do aparelho se falhar), tickando a cada 1 segundo; painel de sincronização com bolinha 🟢 online/🔴 offline (verde prova internet/servidor, não prova conta Google conectada), linhas Google e Microsoft (Microsoft desativado no servidor, aviso honesto) e Sincronizar agora; sincroniza ao abrir, ao voltar e quando a internet volta. Logo novo preservado: ícone instalado e logo interno iguais aos atuais, nunca o logo antigo. Regras e funções anteriores preservadas. NÃO publicado ainda (stage)."
+  "notes": "Atualização com hora e clima."
 }
