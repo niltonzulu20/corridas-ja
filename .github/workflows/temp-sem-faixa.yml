@@ -1,0 +1,212 @@
+name: temp-sem-faixa
+"on":
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar releases e atualizar arquivos
+        run: |
+          cat > /tmp/publish.py <<'PY'
+          import os, re, json, hashlib, shutil, subprocess, glob, sys
+          from pathlib import Path
+          REPO=os.environ['GITHUB_REPOSITORY']
+          NOTES='Atualização sem faixa.'
+          TODAY='2026-12-30'
+          NOW='2026-12-30T19:45:00-03:00'
+          def run(cmd, check=True, capture=False):
+              print('+',' '.join(cmd), flush=True)
+              r=subprocess.run(cmd, capture_output=capture, text=not capture)
+              if check and r.returncode!=0:
+                  if capture: print(r.stdout); print(r.stderr, file=sys.stderr)
+                  raise SystemExit(f'falhou: {cmd} rc={r.returncode}')
+              return r
+          def gh_json(args):
+              r=run(['gh']+args, capture=True)
+              return json.loads(r.stdout.decode())
+          # localizar rascunho temporario com os 22 APKs
+          rels=gh_json(['api', f'repos/{REPO}/releases?per_page=100'])
+          draft=None
+          for rel in rels:
+              if rel.get('draft') and (rel.get('tag_name')=='temp-sem-faixa-20261230' or rel.get('name')=='temp-sem-faixa-20261230'):
+                  draft=rel; break
+          assert draft, 'rascunho temporario nao encontrado'
+          assets=[a for a in draft.get('assets',[]) if a['name'].endswith('.apk')]
+          print('assets no rascunho:', len(assets), [a['name'] for a in assets])
+          assert len(assets)==22, len(assets)
+          work=Path('/tmp/apks'); work.mkdir(exist_ok=True)
+          for a in assets:
+              p=work/a['name']
+              if not p.exists() or p.stat().st_size!=a['size']:
+                  r=run(['gh','api','-H','Accept: application/octet-stream', f"repos/{REPO}/releases/assets/{a['id']}"], capture=True)
+                  p.write_bytes(r.stdout)
+              assert p.stat().st_size==a['size'], a['name']
+          # aapt2 para versionCode/versionName reais
+          aapt=shutil.which('aapt2') or shutil.which('aapt')
+          if not aapt:
+              cands=sorted(glob.glob('/usr/local/lib/android/sdk/build-tools/*/aapt2')+glob.glob(os.path.expandvars('$ANDROID_HOME/build-tools/*/aapt2')))
+              aapt=cands[-1] if cands else None
+          print('aapt:', aapt)
+          def apk_meta(p):
+              if aapt:
+                  out=subprocess.run([aapt,'dump','badging',str(p)],capture_output=True,text=True).stdout
+                  m=re.search(r"package: name='([^']+)' versionCode='([^']+)' versionName='([^']+)'", out)
+                  if m: return int(m.group(2)), m.group(3), m.group(1)
+              # fallback androguard
+              subprocess.run([sys.executable,'-m','pip','install','-q','androguard'],check=True)
+              from androguard.core.apk import APK
+              apk=APK(str(p))
+              return int(apk.get_androidversion_code()), apk.get_androidversion_name(), apk.get_package()
+          apps=[]
+          for a in assets:
+              name=a['name']; p=work/name
+              m=re.match(r'^(.+)-([0-9]+(?:\.[0-9]+)+)\.apk$', name)
+              assert m, name
+              prefix, fver=m.group(1), m.group(2)
+              store=(prefix=='corridas-ja-store')
+              vc, vn, pkg=apk_meta(p)
+              sha=hashlib.sha256(p.read_bytes()).hexdigest()
+              tag='v'+fver if store else name[:-4]
+              asset_name='corridas-ja-store.apk' if store else name
+              url=f'https://github.com/{REPO}/releases/download/{tag}/{asset_name}'
+              apps.append(dict(name=name,prefix=prefix,fver=fver,store=store,vc=vc,vn=vn,pkg=pkg,sha=sha,size=p.stat().st_size,tag=tag,asset=asset_name,url=url,path=p))
+              print(name,'pkg=',pkg,'versionName=',vn,'versionCode=',vc,'size=',p.stat().st_size,'sha256=',sha)
+          # loja por ultimo (Latest); demais label None (--latest=false)
+          apps_sorted=sorted(apps, key=lambda x: x['store'])
+          for app in apps_sorted:
+              exists=subprocess.run(['gh','release','view',app['tag']],capture_output=True,text=True).returncode==0
+              if exists:
+                  print('release ja existe:',app['tag'])
+                  continue
+              src=app['path']
+              if app['store']:
+                  src=work/app['asset']; shutil.copyfile(app['path'],src)
+              run(['gh','release','create',app['tag'],str(src),'--title',app['tag'],'--notes',NOTES,'--latest=true' if app['store'] else '--latest=false'])
+          # verificar releases
+          for app in apps:
+              rel=gh_json(['release','view',app['tag'],'--json','tagName,name,isLatest,isDraft,assets'])
+              assert not rel['isDraft'], app['tag']
+              assert rel['isLatest']==app['store'], (app['tag'],rel['isLatest'])
+              cand=[x for x in rel['assets'] if x['name']==app['asset']]
+              assert cand, (app['tag'],[x['name'] for x in rel['assets']])
+              assert cand[0]['size']==app['size'], app['tag']
+              dig=cand[0].get('digest') or ''
+              if dig: assert dig=='sha256:'+app['sha'], (app['tag'],dig,app['sha'])
+              print('OK release',app['tag'],'latest=',rel['isLatest'],'asset=',app['asset'])
+          def matches_url(url, app):
+              if not isinstance(url,str): return False
+              if app['store']: return 'corridas-ja-store' in url
+              return re.search(r'/'+re.escape(app['prefix'])+r'-[0-9]', url) is not None
+          def tamanho(app): return f"{app['size']/1000000:.2f} MB"
+          # catalogo
+          cat_path=Path('corridas-ja-store/catalogo.json')
+          cat=json.loads(cat_path.read_text(encoding='utf-8'))
+          cat['atualizadoEm']=TODAY
+          for app in apps:
+              hit=None
+              for e in cat.get('apps',[]):
+                  if matches_url(e.get('apkUrl',''),app): hit=e; break
+              app['catalog_id']=hit.get('id') if hit else None
+              if not hit:
+                  print('sem entrada no catalogo:',app['name']); continue
+              hit['versao']=app['vn']
+              hit['versionCode']=app['vc']
+              hit['tamanho']=tamanho(app)
+              hit['sha256']=app['sha']
+              hit['apkUrl']=app['url']
+              hit['tamanhoBytes']=app['size']
+              hit['novidades']=NOTES
+              if 'descricaoAtualizadaEm' in hit: hit['descricaoAtualizadaEm']=NOW
+              if hit.get('logoUrl'): hit['logoUrl']=re.sub(r'\?v=[^&]*','?v='+app['vn'],hit['logoUrl'])
+              print('catalogo atualizado:',hit.get('id'),app['vn'],app['vc'])
+          cat_path.write_text(json.dumps(cat,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          # manifestos *-update.json (exceto teste)
+          def update_manifest(obj, app):
+              changed=False
+              if isinstance(obj,dict):
+                  url=None
+                  for k in ('apkUrl','urlApk','downloadUrl','url'):
+                      if isinstance(obj.get(k),str) and 'releases/download/' in obj[k]: url=obj[k]; uk=k; break
+                  if url and matches_url(url,app):
+                      obj[uk]=app['url']
+                      if 'versionCode' in obj: obj['versionCode']=app['vc']
+                      for k in ('versionName','versao'):
+                          if k in obj: obj[k]=app['vn']
+                      if isinstance(obj.get('version'),str) and re.fullmatch(r'[0-9.]+',obj['version']): obj['version']=app['vn']
+                      if 'sha256' in obj: obj['sha256']=app['sha']
+                      for k in ('sizeBytes','tamanhoBytes','size','tamanho'):
+                          if k in obj and isinstance(obj[k],(int,float)): obj[k]=app['size']
+                      for k in ('notes','novidades','changelog'):
+                          if k in obj: obj[k]=NOTES
+                      for k in ('atualizadoEm','updatedAt','dataAtualizacao'):
+                          if k in obj: obj[k]=NOW if isinstance(obj[k],str) and 'T' in obj[k] else TODAY
+                      changed=True
+                  for v in obj.values():
+                      changed=update_manifest(v,app) or changed
+              elif isinstance(obj,list):
+                  for v in obj: changed=update_manifest(v,app) or changed
+              return changed
+          manifest_hits={app['name']:[] for app in apps}
+          for path in sorted(Path('.').rglob('*update*.json')):
+              if '.git' in path.parts or 'teste' in path.name: continue
+              try: data=json.loads(path.read_text(encoding='utf-8'))
+              except Exception as e: print('ignorando',path,e); continue
+              changed=False
+              for app in apps:
+                  if update_manifest(data,app):
+                      changed=True; manifest_hits[app['name']].append(str(path))
+              if changed:
+                  path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+                  print('manifesto atualizado:',path)
+          for app in apps: print('manifestos de',app['name'],manifest_hits[app['name']])
+          # baixar.html por secao
+          alias={'filmes-e-series':'filmes-series','radio-natal-rn':'radio-natal','biblia-sagrada':'biblia','caca-palavras-a-z':'caca-palavras','wifi-2026-27-pago':'wifi-2026-27'}
+          baixar=Path('baixar.html'); html=baixar.read_text(encoding='utf-8')
+          for app in apps:
+              sid=alias.get(app.get('catalog_id') or app['prefix'], app.get('catalog_id') or app['prefix'])
+              pat=re.compile(r'(<section[^>]*id="'+re.escape(sid)+r'"[^>]*>.*?</section>)',re.S)
+              m=pat.search(html)
+              if not m:
+                  print('sem secao no baixar:',app['name'],sid); continue
+              sec=m.group(1)
+              sec=re.sub(r'Versão [0-9]+(?:\.[0-9]+)+','Versão '+app['vn'],sec)
+              sec=re.sub(r'https://github\.com/[^"\s]+/releases/download/[^"\s]+',app['url'],sec)
+              sec=re.sub(r'download="[^"]+"','download="'+app['asset']+'"',sec)
+              sec=re.sub(r'<code>[0-9a-f]{64}</code>','<code>'+app['sha']+'</code>',sec)
+              sec=re.sub(r'[0-9]+\.[0-9]+ MB',tamanho(app),sec)
+              sec=re.sub(r'Atualizado em [0-9]{2}/[0-9]{2}/[0-9]{4}','Atualizado em 30/12/2026',sec)
+              html=html[:m.start()]+sec+html[m.end():]
+              print('baixar atualizado:',sid,app['vn'])
+          baixar.write_text(html,encoding='utf-8')
+          # verificacao final dos arquivos
+          cat2=json.loads(cat_path.read_text(encoding='utf-8'))
+          for app in apps:
+              if app.get('catalog_id'):
+                  e=[x for x in cat2['apps'] if x.get('id')==app['catalog_id']][0]
+                  assert e['apkUrl']==app['url'] and e['sha256']==app['sha'] and e['versionCode']==app['vc'] and e['versao']==app['vn'], app['name']
+          html2=baixar.read_text(encoding='utf-8')
+          for app in apps:
+              if app['prefix']!='admin-corridas-ja':
+                  assert app['url'] in html2 and app['sha'] in html2, ('baixar',app['name'])
+          print('verificacao de arquivos OK')
+          # commit + remover workflow temporario
+          run(['git','config','user.name','github-actions[bot]'])
+          run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'])
+          run(['git','add','-A'])
+          wf=Path('.github/workflows/temp-sem-faixa.yml')
+          if wf.exists(): run(['git','rm','-q','--cached',str(wf)],check=False); wf.unlink(); run(['git','add','-A'])
+          st=subprocess.run(['git','status','--porcelain'],capture_output=True,text=True).stdout
+          print(st)
+          if st.strip():
+              run(['git','commit','-m','Publica atualizações sem faixa e loja 3.0.20'])
+              run(['git','push'])
+          # apagar rascunho temporario
+          run(['gh','api','-X','DELETE',f"repos/{REPO}/releases/{draft['id']}"],check=False)
+          print('CONCLUIDO 22 releases')
+          PY
+          python3 /tmp/publish.py
