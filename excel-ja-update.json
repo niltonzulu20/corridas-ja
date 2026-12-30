@@ -1,0 +1,14 @@
+{
+  "app": "EXCELJÁ",
+  "pacote": "com.nilton.excelja",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/excel-ja-1.0/excel-ja-1.0.apk",
+  "sha256": "bfa59f0023d43b32431776a7238f6486036a8a750d8603620e64527e37420e55",
+  "tamanho": 169033,
+  "tamanhoBytes": 169033,
+  "publicado": true,
+  "logoUrl": null,
+  "logoEsperado": "excel-ja.png",
+  "notes": "Correções e melhorias."
+}
