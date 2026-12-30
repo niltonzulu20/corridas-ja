@@ -1,10 +1,10 @@
 {
- "app": "WIFI 2026/27 (PAGO)",
- "package": "com.nilton.wifi.gesto",
- "versionCode": 66,
- "versionName": "3.37",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.37/wifi-2026-27-pago-3.37.apk",
- "tamanho": 349075,
- "sha256": "63163f96b3db346d4e73e52aae6a9c806321b5ac94cd0e84ab07ae39dc157f23",
- "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar; depois telefone + código pelo WhatsApp. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Sem cartão/texto visível de Admin/acesso livre (regra interna mantida). Cadastro com CPF validado, WhatsApp com DDD e e-mail; banido por hash de CPF/WhatsApp recusa novo cadastro/login mesmo com outro e-mail/senha, CPF/WhatsApp mascarados nas listas, bloquear/banir cliente separado no painel. Relógio de Brasília tickando e bolinhas Google/Microsoft. Pix corridasjastore@gmail.com, suporte técnico 84921591003 antes dos Termos (último no Mais), painel de clientes preservado. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
+  "app": "WIFI 2026/27 (PAGO)",
+  "package": "com.nilton.wifi.gesto",
+  "versionCode": 67,
+  "versionName": "3.38",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.38/wifi-2026-27-pago-3.38.apk",
+  "tamanho": 353171,
+  "sha256": "2e5abf8ad24204a61bb9400bf856d2191315d40d5139c259cc8de74467b696a9",
+  "notes": "Servidor online do painel: status Supabase com bolinha, clientes online/offline, Sincronizar agora, relógio de Brasília sincronizado pelo Google tickando a cada segundo, heartbeat de presença/ação a cada 30s. Honesto: APK não cria internet, precisa link contratado + roteador, sem promessa de 100% sem queda. Regras preservadas, mesmo pacote/assinatura, instala por cima."
 }
