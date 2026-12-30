@@ -1,0 +1,62 @@
+name: temp-pix-ajuste
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ajustar loja no catalogo e notas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, glob, urllib.request, datetime
+          NOTES='Atualização Pix clientes.'
+          req=urllib.request.Request('https://api.github.com/repos/niltonzulu20/corridas-ja/releases/tags/v3.0.18',headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+          rel=json.load(urllib.request.urlopen(req))
+          a=[x for x in rel['assets'] if x['name']=='corridas-ja-store.apk'][0]
+          now=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
+          for fn in glob.glob('*-update.json')+['update.json']:
+           if 'teste' in fn or fn=='controle-update.json': continue
+           d=json.load(open(fn,encoding='utf-8'))
+           for k in ('notas','notes','novidades'):
+            if k in d: d[k]=NOTES
+           json.dump(d,open(fn,'w',encoding='utf-8'),ensure_ascii=False,indent=2); open(fn,'a').write('\n')
+          p='corridas-ja-store/catalogo.json'
+          cat=json.load(open(p,encoding='utf-8'))
+          n=[0]
+          def walk(x):
+           if isinstance(x,dict):
+            if 'corridas-ja-store.apk' in (x.get('apkUrl') or ''):
+             print('loja antes',x.get('versao'),x.get('versionCode'))
+             if x.get('versao')=='3.0.17': x['versionCode']=int(x['versionCode'])+1
+             x['versao']='3.0.18'
+             x['apkUrl']='https://github.com/niltonzulu20/corridas-ja/releases/download/v3.0.18/corridas-ja-store.apk'
+             if x.get('logoUrl'): x['logoUrl']=x['logoUrl'].replace('?v=3.0.17','?v=3.0.18')
+             if 'tamanho' in x: x['tamanho']=f"{a['size']/1048576:.2f} MB"
+             if 'tamanhoBytes' in x: x['tamanhoBytes']=a['size']
+             x['sha256']=(a.get('digest') or '').replace('sha256:','')
+             if 'descricaoAtualizadaEm' in x: x['descricaoAtualizadaEm']=now
+             n[0]+=1
+            for k in ('notas','notes','novidades'):
+             if k in x and x.get('apkUrl'): x[k]=NOTES
+            for v in x.values(): walk(v)
+           elif isinstance(x,list):
+            for v in x: walk(v)
+          walk(cat)
+          print('loja atualizada',n[0])
+          assert n[0]==1
+          json.dump(cat,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=2); open(p,'a').write('\n')
+          os.remove('.github/workflows/temp-pix-ajuste.yml')
+          print('OK')
+          PY
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          git commit -m 'Atualiza loja 3.0.18 no catálogo e notas Pix clientes'
+          git push
