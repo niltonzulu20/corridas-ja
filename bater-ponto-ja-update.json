@@ -1,0 +1,14 @@
+{
+  "app": "BATERPONTOJÁ",
+  "pacote": "com.nilton.baterpontoja",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bater-ponto-ja-1.0/bater-ponto-ja-1.0.apk",
+  "sha256": "eb8dfe91eca1fbbbf725870bcfd56fafd077f98c57b26b4ce4340e4f62ed2996",
+  "tamanho": 369737,
+  "tamanhoBytes": 369737,
+  "publicado": true,
+  "logoUrl": null,
+  "logoEsperado": "bater-ponto-ja.png",
+  "notes": "Correções e melhorias."
+}
