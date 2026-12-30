@@ -99,17 +99,17 @@
       "id": "corridas-ja-store",
       "nome": "corridas já store",
       "categoria": "Geral",
-      "versao": "3.0.18",
-      "versionCode": 50,
+      "versao": "3.0.19",
+      "versionCode": 51,
       "descricao": "Loja de aplicativos do Corridas Já: veja os aplicativos de A a Z com logo e descrição, instale e receba atualizações. O administrador publica e edita os aplicativos.",
       "descricaoAtualizadaEm": "2026-12-30T20:23:03.000Z",
       "tamanho": "0.07 MB",
-      "sha256": "ffec7fb80bfe6ebf4cf954df6bbec11c5a80ac853e9502c405ddaaa3183a11cd",
+      "sha256": "dcd3c20809456128c3a6db99a39f7a5386ac8ad34c040100de793a8b9f19807c",
       "pacote": "br.com.corridasja.store",
       "instalacoes": 0,
       "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/corridas-ja-store.png?v=3.0.18",
-      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/v3.0.18/corridas-ja-store.apk",
-      "tamanhoBytes": 74597
+      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/v3.0.19/corridas-ja-store.apk",
+      "tamanhoBytes": 70302
     },
     {
       "id": "email-ja",
