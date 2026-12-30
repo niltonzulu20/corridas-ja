@@ -130,15 +130,15 @@
       "id": "leitor-url",
       "nome": "Leitor URL",
       "categoria": "Geral",
-      "versao": "4.46",
+      "versao": "4.47",
       "descricao": "Para colar e abrir qualquer link dentro do aplicativo, inclusive vídeo e canais ao vivo, com controle de áudio, tela cheia e opção de transmitir para a TV.",
       "descricaoAtualizadaEm": "2026-12-29T01:52:00Z",
-      "tamanho": 246107,
-      "sha256": "d747f67b17178b0f8d91697ac0ff5c665e6033ce908a4610b4295d50fa0b482b",
+      "tamanho": 275005,
+      "sha256": "61cc6a86f720bd050c1ec899707a95e6a43575b643494c0da302b15a91bba972",
       "pacote": "com.tvonline.rn.gesto",
       "instalacoes": 0,
       "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/leitor-url.png?v=20261229-logos",
-      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.46/leitor-url-4.46.apk"
+      "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.47/leitor-url-4.47.apk"
     },
     {
       "id": "nilton-natal-chat",
