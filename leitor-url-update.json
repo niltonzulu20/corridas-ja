@@ -2,11 +2,11 @@
   "app": "Leitor URL",
   "package": "com.tvonline.rn.gesto",
   "pacote": "com.tvonline.rn.gesto",
-  "versionCode": 82,
-  "versionName": "4.43",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.43/leitor-url-4.43.apk",
-  "tamanho": 254302,
-  "sha256": "8e40a9da156f446865ef2ede571d0261e6cfbecafc705c29042b6fefa1b03eec",
-  "notes": "Leitor URL 4.43: chave Pix nova corridasjastore@gmail.com com QR e copia-e-cola, recebedor NILSERVICEANTENAS Ribeiro. Acesso livre niltonzulu20@gmail.com. Mesmo pacote, instala por cima da 4.42.",
-  "nota": "Leitor URL 4.43: chave Pix nova corridasjastore@gmail.com com QR e copia-e-cola, recebedor NILSERVICEANTENAS Ribeiro. Acesso livre niltonzulu20@gmail.com. Mesmo pacote, instala por cima da 4.42."
+  "versionCode": 83,
+  "versionName": "4.44",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.44/leitor-url-4.44.apk",
+  "tamanho": 254299,
+  "sha256": "0c49f0a4866c7ee5fe9c8db43b33f4a0fe5e41f0bbf34fa781b2b905c76815f3",
+  "notes": "Leitor URL 4.44: e-mails do Admin exibidos niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (linha Admin: na Conta/Mais/Admin). Acesso livre sem pagar somente niltonzulu20@gmail.com; cliente cadastra/compra. Admin interno telefone 84921591003 + código WhatsApp. Pix corridasjastore@gmail.com e painel sync (bolinhas verde/vermelha, horário de Brasília) preservados. Player/Transmitir e painel sync preservados. Mesmo pacote e assinatura, instala por cima da 4.43.",
+  "nota": "Leitor URL 4.44: e-mails do Admin exibidos niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (linha Admin: na Conta/Mais/Admin). Acesso livre sem pagar somente niltonzulu20@gmail.com; cliente cadastra/compra. Admin interno telefone 84921591003 + código WhatsApp. Pix corridasjastore@gmail.com e painel sync (bolinhas verde/vermelha, horário de Brasília) preservados. Player/Transmitir e painel sync preservados. Mesmo pacote e assinatura, instala por cima da 4.43."
 }
