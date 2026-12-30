@@ -1,10 +1,10 @@
 {
  "app": "WIFI 2026/27 (PAGO)",
  "package": "com.nilton.wifi.gesto",
- "versionCode": 65,
- "versionName": "3.36",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.36/wifi-2026-27-pago-3.36.apk",
- "tamanho": 340684,
- "sha256": "cd1b437c899acf36039f9ebc7c4c83475b62063a7d9cf4d6367229a757932d35",
- "notes": "E-mails Admin exibidos: niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (cartão 👑 Admin no ☰ Mais). Acesso livre sem pagar somente para niltonzulu20@gmail.com; cliente cadastra/compra pelas regras atuais. Pix corridasjastore@gmail.com (QR Code, chave copiável e copia-e-cola), sincronização/bolinhas, Termos, suporte, nomes, logos e funções preservados. Mesmo pacote e mesma assinatura: atualiza por cima da anterior."
+ "versionCode": 66,
+ "versionName": "3.37",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.37/wifi-2026-27-pago-3.37.apk",
+ "tamanho": 349075,
+ "sha256": "63163f96b3db346d4e73e52aae6a9c806321b5ac94cd0e84ab07ae39dc157f23",
+ "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar; depois telefone + código pelo WhatsApp. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Sem cartão/texto visível de Admin/acesso livre (regra interna mantida). Cadastro com CPF validado, WhatsApp com DDD e e-mail; banido por hash de CPF/WhatsApp recusa novo cadastro/login mesmo com outro e-mail/senha, CPF/WhatsApp mascarados nas listas, bloquear/banir cliente separado no painel. Relógio de Brasília tickando e bolinhas Google/Microsoft. Pix corridasjastore@gmail.com, suporte técnico 84921591003 antes dos Termos (último no Mais), painel de clientes preservado. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
 }

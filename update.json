@@ -1,12 +1,11 @@
 {
-  "app": "Corridas Já",
-  "package": "com.corridasja.app.novo",
-  "pacote": "com.corridasja.app.novo",
-  "versionCode": 253,
-  "versionName": "3.48",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.48/corridas-ja-3.48.apk",
-  "tamanho": 24542837,
-  "sha256": "208a08bbb4411f6e386bb430d51e96ae6f01d5fd912958c2179ca3816f3103cd",
-  "notes": "Corridas Já 3.48: e-mails do Admin exibidos niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (linha Admin: na Conta/Mais/Admin). Acesso livre sem pagar somente niltonzulu20@gmail.com; cliente cadastra/compra. Admin interno telefone 84921591003 + código WhatsApp. Pix corridasjastore@gmail.com e painel sync (bolinhas verde/vermelha, horário de Brasília) preservados. Selfie, Pix da corrida, painel sync preservados. Mesmo pacote e assinatura, instala por cima da 3.47.",
-  "nota": "Corridas Já 3.48: e-mails do Admin exibidos niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (linha Admin: na Conta/Mais/Admin). Acesso livre sem pagar somente niltonzulu20@gmail.com; cliente cadastra/compra. Admin interno telefone 84921591003 + código WhatsApp. Pix corridasjastore@gmail.com e painel sync (bolinhas verde/vermelha, horário de Brasília) preservados. Selfie, Pix da corrida, painel sync preservados. Mesmo pacote e assinatura, instala por cima da 3.47."
+ "app": "Corridas Já",
+ "package": "com.corridasja.app.novo",
+ "pacote": "com.corridasja.app.novo",
+ "versionCode": 255,
+ "versionName": "3.50",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.50/corridas-ja-3.50.apk",
+ "tamanho": 24510069,
+ "sha256": "bd6f65f1ab1f15659c6bb0c9d7f4934d1927b542bd6350193debf1742440a482",
+ "notes": "Corridas Já 3.50: removida a caixa/texto visível de admin/acesso livre; regras internas mantidas. Tela Entrar como admin limpa (e-mail branco, senha branca, botão Entrar), CPF/WhatsApp/banidos, relógio de Brasília, atualizador automático e Pix preservados. Instala por cima da versão anterior."
 }

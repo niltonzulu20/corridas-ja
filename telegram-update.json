@@ -1,10 +1,10 @@
 {
  "app": "Telegram N",
  "package": "com.nilton.telegram",
- "versionCode": 45,
- "versionName": "1.44",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/telegram-n-1.44/telegram-n-1.44.apk",
- "tamanho": 238607,
- "sha256": "5ec0a0bfff13e84be83873e5dad3178bac432b73dbe6cf29b6fae994d14a5df3",
- "notes": "E-mails Admin exibidos: niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (cartão 👑 Admin no ☰ Mais). Acesso livre sem pagar somente para niltonzulu20@gmail.com; cliente cadastra/compra pelas regras atuais. Pix corridasjastore@gmail.com (QR Code, chave copiável e copia-e-cola), sincronização/bolinhas, Termos, suporte, nomes, logos e funções preservados. Mesmo pacote e mesma assinatura: atualiza por cima da anterior."
+ "versionCode": 46,
+ "versionName": "1.45",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/telegram-n-1.45/telegram-n-1.45.apk",
+ "tamanho": 246998,
+ "sha256": "26e8558a1485ecf412160ffdc2e828b12fb8917efe9aa918542706817e9cc6c1",
+ "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar (entrada no = Mais). Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Sem etapa telefone/código (não existia no admin do Telegram N; papel livre no perfil removido). Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais, sem texto visível dessa regra. Cadastro com CPF validado, WhatsApp com DDD e e-mail; banido por hash recusa outro e-mail/senha, CPF/WhatsApp mascarados. Heartbeat de presença/ação (online/conversando/digitando/ligação) no canal Supabase existente. Chave Pix corridasjastore@gmail.com com QR Code e copia e cola preservada. Relógio de Brasília, bolinhas Google, suporte/Termos preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
 }

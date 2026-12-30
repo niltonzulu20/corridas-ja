@@ -1,0 +1,10 @@
+{
+  "app": "Rádio Natal RN",
+  "package": "com.mycompany.radiosnatal.gesto",
+  "versionCode": 10084,
+  "versionName": "4.31",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-4.31/radio-natal-rn-4.31.apk",
+  "tamanho": 4867321,
+  "sha256": "d3e19c4f1292a8ef9a940b64d2277c6c5134667b0d5187232a8b5a009e041aec",
+  "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Depois do e-mail/senha, telefone 84921591003 + código de confirmação pelo WhatsApp mantido, como antes. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. Chave Pix corridasjastore@gmail.com com QR Code e copia e cola preservada. Plano cliente R$ 30,00/mês no QR/copia-e-cola Pix preservado. Sincronização, suporte/Termos preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
+}

@@ -1,0 +1,10 @@
+{
+  "app": "Autenticador",
+  "package": "com.nilton.autenticador.gesto",
+  "versionCode": 47,
+  "versionName": "1.38",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.38/autenticador-1.38.apk",
+  "tamanho": 336729,
+  "sha256": "f5ee9c791f5d500dbfad6a7a8487a518cba782f6c66f3ce25472c52085c14232",
+  "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Depois do e-mail/senha, telefone 84921591003 + código de confirmação pelo WhatsApp mantido, como antes. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. Chave Pix corridasjastore@gmail.com com QR Code e copia e cola preservada. TOTP/QR preservados. Sincronização, suporte/Termos preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
+}

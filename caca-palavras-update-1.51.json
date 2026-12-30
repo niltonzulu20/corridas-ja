@@ -1,0 +1,10 @@
+{
+  "app": "Caça Palavras A-Z",
+  "package": "com.cacapalavras.az.gesto",
+  "versionCode": 66,
+  "versionName": "1.51",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.51/caca-palavras-a-z-1.51.apk",
+  "tamanho": 139868,
+  "sha256": "e25f09f81289c4bdc949973e386be88f6506a7a3b2ec9b3010b9b93482a6d178",
+  "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Depois do e-mail/senha, telefone 84921591003 + código de confirmação pelo WhatsApp mantido, como antes. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. Chave Pix corridasjastore@gmail.com com QR Code e copia e cola preservada. 26 fases preservadas. Sincronização, suporte/Termos preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
+}

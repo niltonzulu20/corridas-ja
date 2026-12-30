@@ -1,0 +1,10 @@
+{
+  "app": "Bíblia Sagrada",
+  "package": "com.nilton.biblia.gesto",
+  "versionCode": 42,
+  "versionName": "1.33",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-sagrada-1.33/biblia-sagrada-1.33.apk",
+  "tamanho": 3109721,
+  "sha256": "464dd431fce36f98773258473ce8996a10fa153bbfb5cc8b6db860dc9c651970",
+  "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar. Admin: niltonribeirodasilva2026@outlook.com ou niltonzulu20@gmail.com. Senha criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Depois do e-mail/senha, telefone 84921591003 + código de confirmação pelo WhatsApp mantido, como antes. Acesso livre sem pagar nada só para niltonzulu20@gmail.com; clientes comuns cadastram/compram nas regras atuais. Chave Pix corridasjastore@gmail.com com QR Code e copia e cola preservada. 73 livros offline preservados. Sincronização, suporte/Termos preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
+}

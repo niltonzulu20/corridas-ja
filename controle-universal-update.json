@@ -1,15 +1,11 @@
 {
-  "app": "Controle Universal",
-  "package": "com.nilton.controleuniversal",
-  "pacote": "com.nilton.controleuniversal",
-  "versionCode": 11,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.10/controle-universal.apk",
-  "tamanho": 119643,
-  "sha256": "b2b7c9a45c14a7ae2c2854ac8b8150299c17eb467e2d23f9c34e0fe3d29a0f59",
-  "notes": "Controle Universal 1.10: e-mails do Admin exibidos niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (linha Admin: na Conta/Mais/Admin). Acesso livre sem pagar somente niltonzulu20@gmail.com; cliente cadastra/compra. Admin interno telefone 84921591003 + código WhatsApp. Pix corridasjastore@gmail.com e painel sync (bolinhas verde/vermelha, horário de Brasília) preservados. Cliente R$ 30,00/mês preservado. Desktop Windows/Linux 1.10 junto. Mesmo pacote e assinatura, instala por cima da 1.9.",
-  "nota": "Controle Universal 1.10: e-mails do Admin exibidos niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (linha Admin: na Conta/Mais/Admin). Acesso livre sem pagar somente niltonzulu20@gmail.com; cliente cadastra/compra. Admin interno telefone 84921591003 + código WhatsApp. Pix corridasjastore@gmail.com e painel sync (bolinhas verde/vermelha, horário de Brasília) preservados. Cliente R$ 30,00/mês preservado. Desktop Windows/Linux 1.10 junto. Mesmo pacote e assinatura, instala por cima da 1.9.",
-  "windowsUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.10/controle-universal-windows.zip",
-  "linuxUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.10/controle-universal-linux.deb",
-  "linuxTarUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.10/controle-universal-linux.tar.gz"
+ "app": "Controle Universal",
+ "package": "com.nilton.controleuniversal",
+ "pacote": "com.nilton.controleuniversal",
+ "versionCode": 13,
+ "versionName": "1.12",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.12/controle-universal.apk",
+ "tamanho": 123739,
+ "sha256": "2175779d58b4a340a9b2316ca9cac724b44c4ca75cd5b32986fb22f589f2b4e8",
+ "notes": "Controle Universal 1.12: removida a caixa/texto visível de admin/acesso livre; regras internas mantidas. Tela Entrar como admin limpa (e-mail branco, senha branca, botão Entrar), CPF/WhatsApp/banidos, relógio de Brasília, atualizador automático e Pix preservados. Instala por cima da versão anterior."
 }

@@ -1,12 +1,11 @@
 {
-  "app": "Leitor URL",
-  "package": "com.tvonline.rn.gesto",
-  "pacote": "com.tvonline.rn.gesto",
-  "versionCode": 83,
-  "versionName": "4.44",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.44/leitor-url-4.44.apk",
-  "tamanho": 254299,
-  "sha256": "0c49f0a4866c7ee5fe9c8db43b33f4a0fe5e41f0bbf34fa781b2b905c76815f3",
-  "notes": "Leitor URL 4.44: e-mails do Admin exibidos niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (linha Admin: na Conta/Mais/Admin). Acesso livre sem pagar somente niltonzulu20@gmail.com; cliente cadastra/compra. Admin interno telefone 84921591003 + código WhatsApp. Pix corridasjastore@gmail.com e painel sync (bolinhas verde/vermelha, horário de Brasília) preservados. Player/Transmitir e painel sync preservados. Mesmo pacote e assinatura, instala por cima da 4.43.",
-  "nota": "Leitor URL 4.44: e-mails do Admin exibidos niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (linha Admin: na Conta/Mais/Admin). Acesso livre sem pagar somente niltonzulu20@gmail.com; cliente cadastra/compra. Admin interno telefone 84921591003 + código WhatsApp. Pix corridasjastore@gmail.com e painel sync (bolinhas verde/vermelha, horário de Brasília) preservados. Player/Transmitir e painel sync preservados. Mesmo pacote e assinatura, instala por cima da 4.43."
+ "app": "Leitor URL",
+ "package": "com.tvonline.rn.gesto",
+ "pacote": "com.tvonline.rn.gesto",
+ "versionCode": 85,
+ "versionName": "4.46",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.46/leitor-url-4.46.apk",
+ "tamanho": 246107,
+ "sha256": "d747f67b17178b0f8d91697ac0ff5c665e6033ce908a4610b4295d50fa0b482b",
+ "notes": "Leitor URL 4.46: removida a caixa/texto visível de admin/acesso livre; regras internas mantidas. Tela Entrar como admin limpa (e-mail branco, senha branca, botão Entrar), CPF/WhatsApp/banidos, relógio de Brasília, atualizador automático e Pix preservados. Instala por cima da versão anterior."
 }

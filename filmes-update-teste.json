@@ -1,10 +1,10 @@
 {
  "app": "Filmes e Séries",
  "package": "com.nilton.filmes",
- "versionCode": 29,
- "versionName": "1.28",
- "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.28/filmes-e-series-1.28.apk",
- "tamanho": 86421,
- "sha256": "56a66b41373a4391595452d13b22f1069176f18d07d54edc059ee349ddc7a514",
- "notes": "E-mails Admin exibidos: niltonribeirodasilva2026@outlook.com e niltonzulu20@gmail.com (cartão 👑 Admin no ☰ Mais). Acesso livre sem pagar somente para niltonzulu20@gmail.com; cliente cadastra/compra pelas regras atuais. Pix corridasjastore@gmail.com (QR Code, chave copiável e copia-e-cola), sincronização/bolinhas, Termos, suporte, nomes, logos e funções preservados. Mesmo pacote e mesma assinatura: atualiza por cima da anterior."
+ "versionCode": 30,
+ "versionName": "1.29",
+ "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.29/filmes-e-series-1.29.apk",
+ "tamanho": 94613,
+ "sha256": "93baf9f80c962e34584aa0a7420004bb13b60ee4df0ca57575fe3f8025090e61",
+ "notes": "Tela admin limpa: título “Entrar como admin”, sem texto abaixo, campos brancos de e-mail/senha e botão Entrar. Senha do admin criada no app na primeira entrada e guardada só como hash+salt neste aparelho, nunca embutida no APK. Sem etapa telefone/código WhatsApp (não existia neste app). Sem caixa/texto informativo visível no = Mais (regras internas mantidas sem mostrar; cliente cadastra/compra nas regras atuais). Cadastro com CPF validado, WhatsApp com DDD e e-mail obrigatórios; banido guardado só como hash CPF/WhatsApp neste aparelho, recusa novo cadastro/login mesmo com outro e-mail/senha, CPF/WhatsApp mascarados. Pix corridasjastore@gmail.com com QR Code e copia e cola, relógio de Brasília tickando com bolinhas online/offline, suporte e Termos no = Mais preservados. Mesmo pacote e mesma assinatura, instala por cima pelo atualizador interno."
 }
