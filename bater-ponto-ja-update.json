@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "package": "com.nilton.baterpontoja",
   "pacote": "com.nilton.baterpontoja",
   "app": "BATERPONTOJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bater-ponto-ja-1.6/bater-ponto-ja-1.6.apk",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bater-ponto-ja-1.7/bater-ponto-ja-1.7.apk",
   "tamanho": 377890,
-  "sha256": "482053eda059e58233b8d81be33b6e187342eb6763f956235ff890f1f1d2c90f",
+  "sha256": "99dd0218adf6598378ab13ab9f67add52f3fae437a073c002bffe9836a167112",
   "publicado": true,
-  "notes": "Atualização Pix clientes."
+  "notes": "Atualização sem faixa."
 }

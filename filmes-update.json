@@ -2,12 +2,12 @@
   "app": "Filmes e Séries",
   "package": "com.nilton.filmes",
   "pacote": "com.nilton.filmes",
-  "versionCode": 36,
-  "versionName": "1.35",
-  "versao": "1.35",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.35/filmes-e-series-1.35.apk",
+  "versionCode": 37,
+  "versionName": "1.36",
+  "versao": "1.36",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/filmes-e-series-1.36/filmes-e-series-1.36.apk",
   "tamanho": 152217,
-  "sha256": "545d244c20a5d9e125d093d49daa212600f8d5058fed3ca3945a8508d51f4e6f",
-  "notes": "Atualização Pix clientes.",
+  "sha256": "1dbb2b5f577a9a84b1c9039461238b10e9b634c6935bbae67fe98136ae9b8a67",
+  "notes": "Atualização sem faixa.",
   "notas": "Atualização Pix clientes."
 }

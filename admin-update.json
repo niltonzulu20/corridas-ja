@@ -1,13 +1,13 @@
 {
   "app": "Admin Corridas Já",
-  "versao": "1.10",
-  "versionName": "1.10",
-  "versionCode": 11,
+  "versao": "1.11",
+  "versionName": "1.11",
+  "versionCode": 12,
   "pacote": "br.com.corridasja.admin",
   "package": "br.com.corridasja.admin",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.10/admin-corridas-ja-1.10.apk",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/admin-corridas-ja-1.11/admin-corridas-ja-1.11.apk",
   "tamanho": 62305,
-  "sha256": "8f559d7b7adc84e4fd8d16be1f434241b4a8b8e1852c9a10062e558a7ed0bf21",
+  "sha256": "594a9bfe05fda695457ea021e356741b6df85219ed69cd7a9feb899457df55e8",
   "publicado": true,
   "foraCatalogo": true,
   "notas": "Atualização Pix clientes."

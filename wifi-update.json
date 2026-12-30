@@ -1,11 +1,11 @@
 {
   "app": "WIFI 2026/27 (PAGO)",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 74,
-  "versionName": "3.45",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.45/wifi-2026-27-pago-3.45.apk",
-  "tamanho": 365459,
-  "sha256": "9ce4eca364df757a59ed0fa4c68c1779f726d013100c4a9bb7bec2ea024fee09",
+  "versionCode": 75,
+  "versionName": "3.46",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.46/wifi-2026-27-pago-3.46.apk",
+  "tamanho": 361363,
+  "sha256": "807cf1699d23d73383e83f8aaac4e0d1c322a267ba0d08603b56ff9d3a964766",
   "publicado": true,
-  "notes": "Atualização Pix clientes."
+  "notes": "Atualização sem faixa."
 }

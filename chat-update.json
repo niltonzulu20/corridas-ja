@@ -1,11 +1,11 @@
 {
   "app": "Natal Chat",
   "package": "com.nilton.chat.novo",
-  "versionCode": 171,
-  "versionName": "2.140",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/natal-chat-2.140/natal-chat-2.140.apk",
+  "versionCode": 172,
+  "versionName": "2.141",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/natal-chat-2.141/natal-chat-2.141.apk",
   "tamanho": 595219,
-  "sha256": "6c3c8e1b0c20c5e7e0b5abd9395e764b2f37ac59fed45b5e3da6a6dcdcd568fe",
+  "sha256": "765108fbb87326218594e2f4ff1ab5f957f0f609321889c10115962095ebd95e",
   "publicado": true,
-  "notes": "Atualização Pix clientes."
+  "notes": "Atualização sem faixa."
 }

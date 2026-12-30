@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "package": "com.nilton.worldja",
   "pacote": "com.nilton.worldja",
   "app": "WORLDJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/world-ja-1.6/world-ja-1.6.apk",
-  "tamanho": 189474,
-  "sha256": "a29b58f00dde9826640da7a9380f14c9aca494c55d287915d291028d930697de",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/world-ja-1.7/world-ja-1.7.apk",
+  "tamanho": 185378,
+  "sha256": "f0476bc48162b6d86d7d1ad5fe86325e68f294e350705b1d1ff1a767d8777a32",
   "publicado": true,
-  "notes": "Atualização Pix clientes."
+  "notes": "Atualização sem faixa."
 }

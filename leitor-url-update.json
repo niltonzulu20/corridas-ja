@@ -2,12 +2,12 @@
   "app": "Leitor URL",
   "package": "com.tvonline.rn.gesto",
   "pacote": "com.tvonline.rn.gesto",
-  "versionCode": 92,
-  "versionName": "4.53",
-  "versao": "4.53",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.53/leitor-url-4.53.apk",
+  "versionCode": 93,
+  "versionName": "4.54",
+  "versao": "4.54",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.54/leitor-url-4.54.apk",
   "tamanho": 303711,
-  "sha256": "5a6ddeee9071a7beb87e6f3ba2335751000b6ce34863f7fdde78885bb0924f81",
-  "notes": "Atualização Pix clientes.",
+  "sha256": "38b9e8ba94e5240fc35820e2702a706c67991969376f62bf29981c112a2bbd02",
+  "notes": "Atualização sem faixa.",
   "notas": "Atualização Pix clientes."
 }

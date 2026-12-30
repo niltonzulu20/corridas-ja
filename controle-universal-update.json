@@ -1,11 +1,11 @@
 {
   "app": "Controle Universal",
   "package": "com.nilton.controleuniversal",
-  "versionCode": 19,
-  "versionName": "1.18",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.18/controle-universal-1.18.apk",
+  "versionCode": 20,
+  "versionName": "1.19",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/controle-universal-1.19/controle-universal-1.19.apk",
   "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/controle-universal.png?v=1.18",
   "tamanho": 140322,
-  "sha256": "b20b06b4f09205397f65f8b8cc18dec66c0c1607ff8cfa9bf5fa2c9dc5fd59c1",
-  "notes": "Atualização Pix clientes."
+  "sha256": "68a893f73cbb76a23a5183ad2cb4ac492d9bd4b03e7857a3a6f3461a2a16b142",
+  "notes": "Atualização sem faixa."
 }

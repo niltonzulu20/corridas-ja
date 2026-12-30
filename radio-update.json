@@ -1,11 +1,11 @@
 {
   "app": "Rádio Natal RN",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10090,
-  "versionName": "4.37",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-natal-rn-4.37/radio-natal-rn-4.37.apk",
+  "versionCode": 10091,
+  "versionName": "4.38",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-natal-rn-4.38/radio-natal-rn-4.38.apk",
   "tamanho": 4875513,
-  "sha256": "8c017ceac29c9db90261410b30877e6931dafd5835f4a3865f60fb92898b7c46",
+  "sha256": "4ca1a1d3a4a4722a851d60611090832d6e2ae9f05513d144a89e59d010c5db59",
   "publicado": true,
-  "notes": "Atualização Pix clientes."
+  "notes": "Atualização sem faixa."
 }

@@ -2,12 +2,12 @@
   "app": "Corridas Já",
   "package": "com.corridasja.app.novo",
   "pacote": "com.corridasja.app.novo",
-  "versionCode": 261,
-  "versionName": "3.56",
-  "versao": "3.56",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.56/corridas-ja-3.56.apk",
+  "versionCode": 262,
+  "versionName": "3.57",
+  "versao": "3.57",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/corridas-ja-3.57/corridas-ja-3.57.apk",
   "tamanho": 24309564,
-  "sha256": "98aaac899f9c3007f15d839ad2ef4f3c00d4fad0cf91d29cb77a905fe7ad6f73",
-  "notes": "Atualização Pix clientes.",
+  "sha256": "aca26b628ced1873c9210f9ae007a46134df7147d86db5b0f4263ea042845895",
+  "notes": "Atualização sem faixa.",
   "notas": "Atualização Pix clientes."
 }

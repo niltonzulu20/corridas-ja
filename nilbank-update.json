@@ -1,11 +1,11 @@
 {
   "app": "Bank",
   "package": "com.nilton.nilbank",
-  "versionCode": 28,
-  "versionName": "1.27",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.27/bank-1.27.apk",
+  "versionCode": 29,
+  "versionName": "1.28",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bank-1.28/bank-1.28.apk",
   "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilbank.png?v=1.27",
-  "tamanho": 152098,
-  "sha256": "a6f58c77d98a41a6c12dcc6cfdad9c2f0d6df94396609f1f352586b11b979784",
-  "notes": "Atualização Pix clientes."
+  "tamanho": 148002,
+  "sha256": "a94d04ca258811af931ff54ca2c1337361f1fc05fb75ce23f3d6617660af3385",
+  "notes": "Atualização sem faixa."
 }
