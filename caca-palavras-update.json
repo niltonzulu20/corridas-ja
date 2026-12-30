@@ -1,11 +1,11 @@
 {
   "app": "Caça Palavras A-Z",
   "package": "com.cacapalavras.az.gesto",
-  "versionCode": 71,
-  "versionName": "1.56",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.56/caca-palavras-a-z-1.56.apk",
-  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/caca-palavras-a-z.png?v=1.56",
-  "tamanho": 356956,
-  "sha256": "b59757efb247473efc369fbfab983807f073b83e733aa8fdaa708f414677166a",
-  "notes": "Atualização de limpeza."
+  "versionCode": 72,
+  "versionName": "1.57",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/caca-palavras-a-z-1.57/caca-palavras-a-z-1.57.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/caca-palavras-a-z.png?v=1.57",
+  "tamanho": 361052,
+  "sha256": "01e18d1abbf291beb76c5da400a9740d38d60295a90db112f45d2f58c9645b9c",
+  "notes": "Atualização Pix clientes."
 }

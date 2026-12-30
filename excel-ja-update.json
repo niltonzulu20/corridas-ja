@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "package": "com.nilton.excelja",
   "pacote": "com.nilton.excelja",
   "app": "EXCELJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/excel-ja-1.5/excel-ja-1.5.apk",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/excel-ja-1.6/excel-ja-1.6.apk",
   "tamanho": 177186,
-  "sha256": "3c497bae0031545fefb720c59a50353d14841c678a13d055fcf6e221921313bb",
+  "sha256": "7d7bef97faa57c5a73c326a54e6173edb252ef21c7375ef1e8941abbbe7adfab",
   "publicado": true,
-  "notes": "Atualização de limpeza."
+  "notes": "Atualização Pix clientes."
 }

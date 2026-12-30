@@ -1,11 +1,11 @@
 {
   "app": "Telegram N",
   "package": "com.nilton.telegram",
-  "versionCode": 51,
-  "versionName": "1.50",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/telegram-n-1.50/telegram-n-1.50.apk",
+  "versionCode": 52,
+  "versionName": "1.51",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/telegram-n-1.51/telegram-n-1.51.apk",
   "tamanho": 292115,
-  "sha256": "d261ec4712eca806e5983f0313997011090d8d2b1404ef00d7eb62933c9059bb",
+  "sha256": "bc58bad38d9f2d85b6afa85c3ebc8f7d92cd1990df00c21bf21b5ed33a522fa2",
   "publicado": true,
-  "notes": "Atualização de limpeza."
+  "notes": "Atualização Pix clientes."
 }

@@ -1,11 +1,11 @@
 {
   "app": "Bíblia Sagrada",
   "package": "com.nilton.biblia.gesto",
-  "versionCode": 47,
-  "versionName": "1.38",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-sagrada-1.38/biblia-sagrada-1.38.apk",
-  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/biblia-sagrada.png?v=1.38",
+  "versionCode": 48,
+  "versionName": "1.39",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/biblia-sagrada-1.39/biblia-sagrada-1.39.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/biblia-sagrada.png?v=1.39",
   "tamanho": 3220313,
-  "sha256": "64eae5d931eb68e783566ae1399b8322254cc7e8afcbc16a34ea1c0050c282dc",
-  "notes": "Atualização de limpeza."
+  "sha256": "d896a346ba7a83ef7e71c4530c9220ac315efef11ce5c5361cd87b9de0f247a3",
+  "notes": "Atualização Pix clientes."
 }

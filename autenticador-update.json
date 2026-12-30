@@ -1,11 +1,11 @@
 {
   "app": "Autenticador",
   "package": "com.nilton.autenticador.gesto",
-  "versionCode": 53,
-  "versionName": "1.44",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.44/autenticador-1.44.apk",
-  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-autenticador.png?v=1.44",
-  "tamanho": 308057,
-  "sha256": "5dd971482e5e1a2b28d5b20aff184238a331b240452ec0bf2515d00d2adead9f",
-  "notes": "Atualização de limpeza."
+  "versionCode": 54,
+  "versionName": "1.45",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.45/autenticador-1.45.apk",
+  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-autenticador.png?v=1.45",
+  "tamanho": 312153,
+  "sha256": "81d55503c676dfe8221aac2521077d332ec6f0f8e02376dd7395d455c7d30a0e",
+  "notes": "Atualização Pix clientes."
 }

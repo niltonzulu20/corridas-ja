@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "package": "com.nilton.fotosja",
   "pacote": "com.nilton.fotosja",
   "app": "FOTOSJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/fotos-ja-1.5/fotos-ja-1.5.apk",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/fotos-ja-1.6/fotos-ja-1.6.apk",
   "tamanho": 283682,
-  "sha256": "6362aa6be3bd6db7c30fde7cf354f20040d3dd66cab874c724fd9cac381b5e76",
+  "sha256": "dbf3a40c36447b884fb424948df0a6b7f0d5f2400f5935f3435b056ec0721b74",
   "publicado": true,
-  "notes": "Atualização de limpeza."
+  "notes": "Atualização Pix clientes."
 }

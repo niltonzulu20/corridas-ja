@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "package": "com.nilton.driveja",
   "pacote": "com.nilton.driveja",
   "app": "DRIVEJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/drive-ja-1.5/drive-ja-1.5.apk",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/drive-ja-1.6/drive-ja-1.6.apk",
   "tamanho": 189474,
-  "sha256": "b6b226628ab0022bac871098866ea6288867f84e5ac618e33ec1b0408be0ed74",
+  "sha256": "1e4b60ee137f76aafd04620b6a3298449f5fcf04138af6e4fccb1fa4d3fd631b",
   "publicado": true,
-  "notes": "Atualização de limpeza."
+  "notes": "Atualização Pix clientes."
 }

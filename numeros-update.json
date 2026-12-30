@@ -1,11 +1,11 @@
 {
   "app": "Números Virtuais",
   "package": "com.nilton.numeros",
-  "versionCode": 49,
-  "versionName": "1.48",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/numeros-virtuais-1.48/numeros-virtuais-1.48.apk",
-  "tamanho": 205404,
-  "sha256": "2494c53674bd00b42bc4f10943d12af26a68b6e7c744513e9be6056c8e0d53eb",
+  "versionCode": 50,
+  "versionName": "1.49",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/numeros-virtuais-1.49/numeros-virtuais-1.49.apk",
+  "tamanho": 209500,
+  "sha256": "0bfe21ad5aa41ec80fc45a7cda4276a43bbbc85da13bb7c60315dbfe6139565d",
   "publicado": true,
-  "notes": "Atualização de limpeza."
+  "notes": "Atualização Pix clientes."
 }

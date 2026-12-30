@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "package": "com.nilton.baterpontoja",
   "pacote": "com.nilton.baterpontoja",
   "app": "BATERPONTOJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bater-ponto-ja-1.5/bater-ponto-ja-1.5.apk",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/bater-ponto-ja-1.6/bater-ponto-ja-1.6.apk",
   "tamanho": 377890,
-  "sha256": "d7f2cd727e2a7468af4b3b050b51460ecceb9fec1dd375d2d49869c1b4311307",
+  "sha256": "482053eda059e58233b8d81be33b6e187342eb6763f956235ff890f1f1d2c90f",
   "publicado": true,
-  "notes": "Atualização de limpeza."
+  "notes": "Atualização Pix clientes."
 }

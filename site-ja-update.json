@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "package": "com.nilton.siteja",
   "pacote": "com.nilton.siteja",
   "app": "SITEJÁ",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/site-ja-1.5/site-ja-1.5.apk",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/site-ja-1.6/site-ja-1.6.apk",
   "tamanho": 193570,
-  "sha256": "4b9e435c6c85f5366bcfef2301d6d2afdf0f44f320609857c579963010457a30",
+  "sha256": "d1207bdfa30d54cb28dc22ab73ad548af466b9bc18a33e5fe1baa5c7d47cb9ef",
   "publicado": true,
-  "notes": "Atualização de limpeza."
+  "notes": "Atualização Pix clientes."
 }
