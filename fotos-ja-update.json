@@ -1,0 +1,14 @@
+{
+  "app": "FOTOSJÁ",
+  "pacote": "com.nilton.fotosja",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/fotos-ja-1.0/fotos-ja-1.0.apk",
+  "sha256": "9c06189932345994a8c24718ef5c6d695b794f4f7bb169fbd87a1b52fa02afe9",
+  "tamanho": 275529,
+  "tamanhoBytes": 275529,
+  "publicado": true,
+  "logoUrl": null,
+  "logoEsperado": "fotos-ja.png",
+  "notes": "Correções e melhorias."
+}
