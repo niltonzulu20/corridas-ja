@@ -1,11 +1,11 @@
 {
-  "app": "Telegram N",
+  "app": "TELEGRAMJÁ",
   "package": "com.nilton.telegram",
-  "versionCode": 53,
-  "versionName": "1.52",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/telegram-n-1.52/telegram-n-1.52.apk",
-  "tamanho": 292115,
-  "sha256": "2e02d16ec6eb4aa6d0344858a5c710282f0e8f93ffd9c45499f931d4d0e8536f",
-  "publicado": true,
-  "notes": "Atualização sem faixa."
+  "versionCode": 49,
+  "versionName": "1.48",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/telegramja.apk",
+  "tamanho": 324851,
+  "size": 324851,
+  "sha256": "f0cc6cc98a176355a86d42a60dfb3202e03fc27ea0b96272bd3737981c61009a",
+  "notes": "31/12 noite login/cadastro: tela de entrada visivel com login (e-mail/usuario), senha mostrar/ocultar, Entrar, Cadastre-se cadastro completo salvo no aparelho (senha so hash local, nunca enviada), Esqueci senha/PIN com codigo pelo WhatsApp NORMAL (com.whatsapp); logado/sessao original entra direto sem expulsar, Sair no = Mais volta para a entrada sem apagar dados; visitante/usar sem conta onde abrir direto e o normal (Telegram/Biblia), entrada original preservada (Chat/Wi-Fi, admin continua entrando), gesto so no Telegram preservado, atualizador automatico e item antes do Sair preservados, Pix corridasjastore@gmail.com preservada. Mesmo pacote e mesma chave, instala por cima. Tempo indeterminado, APK nao vence. 31/12 noite: chave Pix nova corridasjastore@gmail.com em todos os lugares (constantes, textos, botoes e codigo copia-e-cola regenerado com CRC novo); chave alterada pelo admin salva no aparelho e preservada. TELEGRAMJÁ vc47/1.46, mesmo pacote e mesma chave, instala por cima sem perder dados nem sessao. Tempo indeterminado, APK nao vence. TELEGRAMJÁ vc46/1.45 - atualizador automatico conferido/corrigido 31/12/2026: verificador unico ao abrir/entrar/voltar a internet, aviso Atualizar agora/Depois sem expulsar nem deslogar, item Atualizacao automatica no = Mais antes do Sair, A Atualizacao no inicio. Mesmo pacote e mesma chave: instala por cima sem perder dados, conta nem sessao. Tempo indeterminado: o APK nao vence nunca."
 }

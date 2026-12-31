@@ -1,11 +1,11 @@
 {
-  "app": "WIFI 2026/27 (PAGO)",
+  "app": "WI-FIJÁ",
   "package": "com.nilton.wifi.gesto",
-  "versionCode": 75,
-  "versionName": "3.46",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/wifi-2026-27-pago-3.46/wifi-2026-27-pago-3.46.apk",
-  "tamanho": 361363,
-  "sha256": "807cf1699d23d73383e83f8aaac4e0d1c322a267ba0d08603b56ff9d3a964766",
-  "publicado": true,
-  "notes": "Atualização sem faixa."
+  "versionCode": 67,
+  "versionName": "3.38",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/wi-fija.apk",
+  "tamanho": 336736,
+  "size": 336736,
+  "sha256": "5d0eebbd2782f43d13a86fe387fc5dd96bef112a7f1dd0d8362b413f6f57efeb",
+  "notes": "31/12 noite login/cadastro: tela de entrada visivel com login (e-mail/usuario), senha mostrar/ocultar, Entrar, Cadastre-se cadastro completo salvo no aparelho (senha so hash local, nunca enviada), Esqueci senha/PIN com codigo pelo WhatsApp NORMAL (com.whatsapp); logado/sessao original entra direto sem expulsar, Sair no = Mais volta para a entrada sem apagar dados; visitante/usar sem conta onde abrir direto e o normal (Telegram/Biblia), entrada original preservada (Chat/Wi-Fi, admin continua entrando), gesto so no Telegram preservado, atualizador automatico e item antes do Sair preservados, Pix corridasjastore@gmail.com preservada. Mesmo pacote e mesma chave, instala por cima. Tempo indeterminado, APK nao vence. 31/12 noite: chave Pix nova corridasjastore@gmail.com em todos os lugares (constantes, textos, botoes e codigo copia-e-cola regenerado com CRC novo); chave alterada pelo admin salva no aparelho e preservada. WI-FIJÁ vc64/3.35, mesmo pacote e mesma chave, instala por cima sem perder dados nem sessao. Tempo indeterminado, APK nao vence. 31/12 noite: atualizador automatico conferido/corrigido - verificador unico ao abrir/entrar/voltar a internet (aviso Atualizar agora/Depois, sem expulsar/deslogar, sem internet sem erro) e item Atualizacao automatica no = Mais na reta final, depois de Avisos/Configuracoes/Termos e imediatamente antes de Sair, clicavel conferindo na hora. Mesmo pacote e mesma chave, instala por cima, sessao preservada (Android pede o toque em Instalar). Tempo indeterminado, APK nao vence. 31/12: nome novo WI-FIJÁ, principal limpa sem textos explicativos, nome inteiro sem cobertura do = Mais, icones/botoes clicaveis conferidos e corrigidos (rolagem nao congela, painel = Mais recebe toque, retorno visivel nos botoes). QR/nome da rede/senha preservados. Sem gesto, atualizacao sem expulsar. Tempo indeterminado, APK nao vence."
 }

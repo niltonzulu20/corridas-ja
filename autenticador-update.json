@@ -1,11 +1,11 @@
 {
-  "app": "Autenticador",
+  "app": "AUTENTICADORJÁ",
   "package": "com.nilton.autenticador.gesto",
-  "versionCode": 55,
-  "versionName": "1.46",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/autenticador-1.46/autenticador-1.46.apk",
-  "logoUrl": "https://raw.githubusercontent.com/niltonzulu20/corridas-ja/main/corridas-ja-store/logos/nilton-autenticador.png?v=1.45",
-  "tamanho": 308057,
-  "sha256": "94adafff32a832eab6f541e39ec9b1d4d29665965408fba290d0390cf55499ca",
-  "notes": "Atualização sem faixa."
+  "versionCode": 51,
+  "versionName": "1.42",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/autenticadorja.apk",
+  "tamanho": 226218,
+  "size": 226218,
+  "sha256": "5000849b156330ddce9207985af06fc4afc031a7ad1eb9076ad1dbd4e7c3eee4",
+  "notes": "31/12/2026 login/cadastro: entrada visivel e clicavel com e-mail/usuario, senha mostrar/ocultar, Entrar, Cadastre-se completo (nome, e-mail, WhatsApp real, senha, termos) guardado neste aparelho, senha nunca enviada, Esqueci senha/PIN pelo WhatsApp normal, logado entra direto sem expulsar, Sair no = Mais volta a entrada, item Cadastre-se/Minha conta no = Mais e atualizador antes do Sair. Autenticador/Filmes com usar sem conta (visitante); Autenticador nunca pede senha Gmail/Microsoft; BANCOJÁ mantem aviso NAO E BANCO REAL e cadastro demo. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Pix corridasjastore@gmail.com. Tempo indeterminado, APK nao vence. 31/12 noite: chave Pix nova corridasjastore@gmail.com em todos os lugares (constantes, textos, botoes e codigo copia-e-cola regenerado com CRC novo); chave alterada pelo admin salva no aparelho e preservada. AUTENTICADORJÁ vc48/1.39, mesmo pacote e mesma chave, instala por cima sem perder dados nem sessao. Tempo indeterminado, APK nao vence. AUTENTICADORJÁ vc47/1.38 - atualizador automatico conferido/corrigido 31/12/2026: verificador unico ao abrir/entrar/voltar a internet, aviso Atualizar agora/Depois sem expulsar nem deslogar, item Atualizacao automatica no = Mais antes do Sair, A Atualizacao no inicio. Mesmo pacote e mesma chave: instala por cima sem perder dados, conta nem sessao. Tempo indeterminado: o APK nao vence nunca."
 }

@@ -1,13 +1,11 @@
 {
-  "app": "Leitor URL",
+  "app": "LEITORJÁ",
   "package": "com.tvonline.rn.gesto",
-  "pacote": "com.tvonline.rn.gesto",
-  "versionCode": 93,
-  "versionName": "4.54",
-  "versao": "4.54",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/leitor-url-4.54/leitor-url-4.54.apk",
-  "tamanho": 303711,
-  "sha256": "38b9e8ba94e5240fc35820e2702a706c67991969376f62bf29981c112a2bbd02",
-  "notes": "Atualização sem faixa.",
-  "notas": "Atualização Pix clientes."
+  "versionCode": 86,
+  "versionName": "4.47",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitorja.apk",
+  "tamanho": 262755,
+  "size": 262755,
+  "sha256": "c91f7e1b15c8f6317601b1bcf91e701c143c59a1c94c706f8b77e8e36d4af146",
+  "notes": "31/12/2026 login/cadastro: LEITORJÁ vc86 (4.47): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
 }

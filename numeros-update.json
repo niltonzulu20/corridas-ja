@@ -1,11 +1,11 @@
 {
-  "app": "Números Virtuais",
+  "app": "NÚMEROSJÁ",
   "package": "com.nilton.numeros",
-  "versionCode": 51,
-  "versionName": "1.50",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/numeros-virtuais-1.50/numeros-virtuais-1.50.apk",
-  "tamanho": 209500,
-  "sha256": "f5b84d92c01bff39d302ad84732c98b01933b2fb408b81e12ea590914d53d5d6",
-  "publicado": true,
-  "notes": "Atualização sem faixa."
+  "versionCode": 46,
+  "versionName": "1.45",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/numerosja.apk",
+  "tamanho": 189029,
+  "size": 189029,
+  "sha256": "3ff74240e6f0830a0e4f05ef2c33abb2ce8b0ca7eca92ebcafa513fc1650baca",
+  "notes": "31/12/2026 login/cadastro: entrada visivel e clicavel com e-mail/usuario, senha mostrar/ocultar, Entrar, Cadastre-se completo (nome, e-mail, WhatsApp real, senha, termos) guardado neste aparelho, senha nunca enviada, Esqueci senha/PIN pelo WhatsApp normal, logado entra direto sem expulsar, Sair no = Mais volta a entrada, item Cadastre-se/Minha conta no = Mais e atualizador antes do Sair. Autenticador/Filmes com usar sem conta (visitante); Autenticador nunca pede senha Gmail/Microsoft; BANCOJÁ mantem aviso NAO E BANCO REAL e cadastro demo. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Pix corridasjastore@gmail.com. Tempo indeterminado, APK nao vence. 31/12: principal limpa, textos explicativos removidos da tela principal (importante movido para Avisos/Termos no = Mais). 31/12 noite: chave Pix nova corridasjastore@gmail.com em todos os lugares (constantes, textos, botoes e codigo copia-e-cola regenerado com CRC novo); chave alterada pelo admin salva no aparelho e preservada. NÚMEROSJÁ vc43/1.42, mesmo pacote e mesma chave, instala por cima sem perder dados nem sessao. Tempo indeterminado, APK nao vence. 31/12/2026 atualizador: NÚMEROSJÁ vc42 (1.41): item Atualizacao automatica antes do Sair no = Mais, codigo interno alinhado; aviso Atualizar agora/Depois sem expulsar/deslogar, instala por cima mesma chave, sessao preservada. Tempo indeterminado, APK nao vence. NÚMEROSJÁ vc41: nome novo sem Nilton, principal limpa, = Mais sem cobrir logo/nome, todos os ícones clicáveis (apagar conta, eSIM, Definições, notificações, busca de país), DDD 84 destaque, preço por número, e-mail virtual, Pix real sem agendamento. Atualização sem expulsar, tempo indeterminado."
 }
