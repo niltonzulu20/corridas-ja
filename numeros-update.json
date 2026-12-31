@@ -1,11 +1,11 @@
 {
   "app": "NÚMEROSJÁ",
   "package": "com.nilton.numeros",
-  "versionCode": 46,
-  "versionName": "1.45",
+  "versionCode": 47,
+  "versionName": "1.46",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/numerosja.apk",
   "tamanho": 189029,
   "size": 189029,
-  "sha256": "3ff74240e6f0830a0e4f05ef2c33abb2ce8b0ca7eca92ebcafa513fc1650baca",
+  "sha256": "c52a607abf3b2bb17f3826bec4ac97ce21a09dc666ef09b72ada291bc2ea372c",
   "notes": "31/12/2026 login/cadastro: entrada visivel e clicavel com e-mail/usuario, senha mostrar/ocultar, Entrar, Cadastre-se completo (nome, e-mail, WhatsApp real, senha, termos) guardado neste aparelho, senha nunca enviada, Esqueci senha/PIN pelo WhatsApp normal, logado entra direto sem expulsar, Sair no = Mais volta a entrada, item Cadastre-se/Minha conta no = Mais e atualizador antes do Sair. Autenticador/Filmes com usar sem conta (visitante); Autenticador nunca pede senha Gmail/Microsoft; BANCOJÁ mantem aviso NAO E BANCO REAL e cadastro demo. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Pix corridasjastore@gmail.com. Tempo indeterminado, APK nao vence. 31/12: principal limpa, textos explicativos removidos da tela principal (importante movido para Avisos/Termos no = Mais). 31/12 noite: chave Pix nova corridasjastore@gmail.com em todos os lugares (constantes, textos, botoes e codigo copia-e-cola regenerado com CRC novo); chave alterada pelo admin salva no aparelho e preservada. NÚMEROSJÁ vc43/1.42, mesmo pacote e mesma chave, instala por cima sem perder dados nem sessao. Tempo indeterminado, APK nao vence. 31/12/2026 atualizador: NÚMEROSJÁ vc42 (1.41): item Atualizacao automatica antes do Sair no = Mais, codigo interno alinhado; aviso Atualizar agora/Depois sem expulsar/deslogar, instala por cima mesma chave, sessao preservada. Tempo indeterminado, APK nao vence. NÚMEROSJÁ vc41: nome novo sem Nilton, principal limpa, = Mais sem cobrir logo/nome, todos os ícones clicáveis (apagar conta, eSIM, Definições, notificações, busca de país), DDD 84 destaque, preço por número, e-mail virtual, Pix real sem agendamento. Atualização sem expulsar, tempo indeterminado."
 }

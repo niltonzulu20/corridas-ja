@@ -1,11 +1,11 @@
 {
   "app": "LEITORJÁ",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 86,
-  "versionName": "4.47",
+  "versionCode": 87,
+  "versionName": "4.48",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitorja.apk",
   "tamanho": 262755,
   "size": 262755,
-  "sha256": "c91f7e1b15c8f6317601b1bcf91e701c143c59a1c94c706f8b77e8e36d4af146",
+  "sha256": "aa2a2edd6450c0aa453298877962721ca99d53767220d05c56b4b30ea3dbf39e",
   "notes": "31/12/2026 login/cadastro: LEITORJÁ vc86 (4.47): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
 }
