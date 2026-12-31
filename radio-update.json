@@ -1,11 +1,11 @@
 {
-  "app": "Rádio Natal RN",
+  "app": "RÁDIO NATAL RNJÁ",
   "package": "com.mycompany.radiosnatal.gesto",
-  "versionCode": 10091,
-  "versionName": "4.38",
-  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/radio-natal-rn-4.38/radio-natal-rn-4.38.apk",
-  "tamanho": 4875513,
-  "sha256": "4ca1a1d3a4a4722a851d60611090832d6e2ae9f05513d144a89e59d010c5db59",
-  "publicado": true,
-  "notes": "Atualização sem faixa."
+  "versionCode": 10080,
+  "versionName": "4.20",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/radio-natal-rnja.apk",
+  "tamanho": 4437238,
+  "size": 4437238,
+  "sha256": "7a843da4c578775bfec61bbec08abf864d3af94751545508d3312a4628e391d3",
+  "notes": "31/12 noite limpeza principal: RÁDIO NATAL RNJÁ vc10079 (4.20): textos explicativos removidos da pagina principal/entrada, principal limpa, = Mais sem cobrir o nome, icones clicaveis, Cadastre-se/login preservados. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 login/cadastro: RÁDIO NATAL RNJÁ vc10078 (4.20): entrada completa clicavel (login, mostrar/ocultar senha, Entrar, Cadastre-se completo, Esqueci senha pelo WhatsApp normal nao Business), logado entra direto sem expulsar, Sair volta para a entrada, cadastro neste aparelho sem enviar senha, teclado do celular, principal limpa, = Mais sem cobrir o nome, icones clicaveis, atualizador antes do Sair, chave Pix corridasjastore@gmail.com. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 chave Pix nova: RÁDIO NATAL RNJÁ vc10076 (4.20): chave Pix trocada para corridasjastore@gmail.com em todos os lugares do aplicativo (payload copia-e-cola regenerado, campo 26=2647, CRC recalculado; 1 ocorrencia antiga residual no classes.dex nao tocado, asset final so com a chave nova); mesma chave de assinatura, instala por cima sem desinstalar, sessao e dados preservados. Tempo indeterminado, APK nao vence."
 }

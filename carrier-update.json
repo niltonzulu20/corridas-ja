@@ -1,0 +1,11 @@
+{
+  "app": "MENSAGENSJÁ",
+  "package": "com.nilton.carrierservice",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/mensagensja.apk",
+  "tamanho": 57891,
+  "size": 57891,
+  "sha256": "5569cf9da6907e3b6bd573733777d0aad381b9ebd9f18bb8dc1ceff816ed8256",
+  "notes": "31/12/2026 login/cadastro: MENSAGENSJÁ vc7 (1.6): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
+}

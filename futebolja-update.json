@@ -1,0 +1,12 @@
+{
+  "app": "FUTEBOLJÁ",
+  "package": "com.nilton.futebolja",
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/futebolja.apk",
+  "tamanho": 90661,
+  "size": 90661,
+  "sha256": "43bb3b7a2c483b02bfa9237c6a9c0577f6f6780cd451358c2343418d311893f0",
+  "tempoIndeterminado": true,
+  "notas": "31/12/2026 login/cadastro Grupo 5: entrada com login, senha mostrar/ocultar, Entrar, Cadastre-se completo (nome, e-mail, WhatsApp com DDD, senha e confirmar) e Esqueci senha/PIN pelo WhatsApp NORMAL (com.whatsapp), tudo clicavel. Cadastro salvo neste aparelho, senha nunca enviada (guardada so como resumo local). Quem ja esta logado entra direto sem ser expulso; Sair no = Mais volta para a entrada; atualizador automatico imediatamente antes de Sair. Chave Pix corridasjastore@gmail.com. Mesmo pacote e mesma chave de assinatura: instala por cima sem apagar dados. Tempo indeterminado: o APK nao vence nunca. FUTEBOLJA: cadastro obrigatorio preservado, 30 dias gratis apos cadastro e depois R$ 5,00 por jogador no Pix por 30 dias, admin entra sem pagar, progresso e assinatura preservados ao instalar por cima, sem visitante para jogar. 31/12: pagina principal limpa, textos explicativos removidos (cadastro/login ficam; informacoes no = Mais/Avisos/Termos)."
+}
