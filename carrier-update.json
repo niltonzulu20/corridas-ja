@@ -1,11 +1,11 @@
 {
   "app": "MENSAGENSJÁ",
   "package": "com.nilton.carrierservice",
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/mensagensja.apk",
   "tamanho": 57891,
   "size": 57891,
-  "sha256": "3867f1909acd504193ed77e49a138f4f55713b91c5071d2333451917f09882ec",
+  "sha256": "b1637f69eaede95592e4954967bd64e9483cc15ee0905abf95d2f2a835b35ab7",
   "notes": "31/12/2026 correção instalação: MENSAGENSJÁ vc8 (1.7), mesmo pacote e mesma chave de assinatura de todas as versões desde a vc1, instala por cima; se o aparelho recusar por versão antiga de outra origem instalada, desinstalar só o MENSAGENSJÁ antigo uma vez e instalar este. Tempo indeterminado, APK não vence."
 }
