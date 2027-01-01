@@ -1,12 +1,12 @@
 {
   "app": "ADMIN CORRIDAS JÁ",
   "package": "com.nilton.admincorridasja",
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
-  "tamanho": 107045,
-  "size": 107045,
-  "sha256": "839e507aa2026f64a2e26cb82aa62d280d5cb0c10e63a8dbce491a8440c00e74",
+  "tamanho": 111141,
+  "size": 111141,
+  "sha256": "97d31c1bf1f13bf06600279b20837c2aca3e3ac76fa7acc61434acf5c8f8b423",
   "tempoIndeterminado": true,
-  "notas": "ADMIN CORRIDAS JÁ vc10/1.9: correcao da tela preta Carregando na atualizacao - download do proprio APK com barra de progresso %, watchdog com Tentar de novo e Baixar pelo navegador, sem window.open que abria a tela preta Voltar ao jogo. Mesmo pacote/chave do vc9, atualiza por cima sem reinstalar e sem sair da conta. Tempo indeterminado."
+  "notas": "ADMIN CORRIDAS JÁ vc11/2.0: atualizacao nao pede cadastro de novo - conta, login e sessao anteriores preservados ao atualizar por cima, entrar com login e senha ja criados, cadastro escondido para quem ja tem conta e pagina principal limpa sem texto de comando. Mesmo pacote/chave do vc10, sem reinstalar e sem sair da conta. Tempo indeterminado."
 }

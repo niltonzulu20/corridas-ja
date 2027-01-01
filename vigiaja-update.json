@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 20,
-  "versionName": "1.15",
+  "versionCode": 22,
+  "versionName": "1.17",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
-  "tamanho": 303793,
-  "size": 303793,
-  "sha256": "01ec6473f446164fdcfbfa42c080316c94f9f5ba481409469b503c4d16d4b376",
+  "tamanho": 311985,
+  "size": 311985,
+  "sha256": "082d161ca94828b9fce5a5901471a62aba44587861c85a5848bd129cf945530e",
   "tempoIndeterminado": true,
-  "notas": "VIGIAJA vc20/1.15: cameras como nos prints - Dispositivos, ao vivo com foto/falar/holofote/alerta/gravar e giro PTZ, Alertas (guarda inteligente) e Gravacoes/cartao SD 24h. Aceita todos os tipos de camera (Wi-Fi interna/externa, PTZ, dome, bullet, baba, campainha, lampada, solar, chip, DVR, NVR, ONVIF, RTSP, USB/webcam e celular como camera), Wi-Fi 2,4/5 GHz, chip 2G-5G de todas as operadoras e internet via radio/Wi-Fi. Camera deste celular com permissao: foto, gravacao e deteccao de movimento reais. Mesmo pacote/chave do vc19, atualiza por cima sem reinstalar e sem sair da conta. Tempo indeterminado."
+  "notas": "VIGIAJA vc22/1.17: NVR e todas as cameras do mercado com acesso local sem assinatura da marca; plano R$ 30/mes no Pix real, so libera depois que o dinheiro cair e o admin conferir (Pix agendado nao libera), admin liberado sem pagar, cameras cadastradas preservadas no vencimento. Mesmo pacote/chave do vc21, instala por cima sem sair da conta. Tempo indeterminado."
 }
