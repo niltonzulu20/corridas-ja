@@ -1,12 +1,12 @@
 {
   "app": "CORRIDASJASTORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
-  "tamanho": 164456,
-  "size": 164456,
-  "sha256": "0de25f5798f48f48797013b1cd4f75379340e4f10fec2c2356a4eb3183a73675",
+  "tamanho": 213541,
+  "size": 213541,
+  "sha256": "8a94e2dceb26705408c96c1f63717eaf44b5d0bdd7be431a4cc23efbe4ccafe8",
   "tempoIndeterminado": true,
-  "notas": "CORRIDASJASTORE vc10/1.9: logo novo enviado pelo Nilton (carro e sacola CORRIDASJA STORE) no icone, abertura, topo e banner. Atualizacao por cima sem reinstalar: mesmo pacote/chave, o app avisa Atualizar agora/Depois e a sessao continua. Malinha 27 aplicativos, Atualizar com progresso %. Tempo indeterminado."
+  "notas": "CORRIDASJASTORE vc12/2.1: acesso unico do dono niltonribeirodasilva2026@outlook.com sempre padrao, entra em qualquer lugar sem bloqueio de lugar ou rede, codigo no WhatsApp normal. Mesmo pacote/chave do vc11, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Malinha 27, Atualizar com progresso %. Tempo indeterminado."
 }

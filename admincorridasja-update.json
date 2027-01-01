@@ -1,12 +1,12 @@
 {
   "app": "ADMIN CORRIDAS JÁ",
   "package": "com.nilton.admincorridasja",
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
   "tamanho": 102949,
   "size": 102949,
-  "sha256": "b30162a654d99fe0b2705afdc093b5ac153ab109f111c8e182595eed1b23499a",
+  "sha256": "996263f6d6f937e4733b7b452846ae22c1614d2951005a7b45c7f514be238c94",
   "tempoIndeterminado": true,
-  "notas": "ADMIN CORRIDAS JA vc5/1.4: logo novo do Nilton (personagem roxo) no icone, abertura, topo, painel e menu, embutido na tela para nao quebrar. Mesmo pacote/chave do vc4, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta, tempo indeterminado. Acesso unico do dono niltonribeirodasilva2026@outlook.com."
+  "notas": "ADMIN CORRIDAS JA vc6/1.5: acesso unico do dono niltonribeirodasilva2026@outlook.com sempre padrao, entra em qualquer lugar sem bloqueio de lugar ou rede, codigo no WhatsApp normal. Mesmo pacote/chave do vc5, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Tempo indeterminado."
 }
