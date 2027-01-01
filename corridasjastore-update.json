@@ -1,12 +1,12 @@
 {
   "app": "CORRIDASJASTORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
-  "tamanho": 86632,
-  "size": 86632,
-  "sha256": "13bc008dcf67d4a19a2b829d57a96597fbe78c6f12bba764bfad6b72f48efba8",
+  "tamanho": 164456,
+  "size": 164456,
+  "sha256": "0de25f5798f48f48797013b1cd4f75379340e4f10fec2c2356a4eb3183a73675",
   "tempoIndeterminado": true,
-  "notas": "CORRIDASJASTORE vc9/1.8: Atualizar dos 27 corrigido - progresso % e erro visiveis na tela, um download por vez sem travar nos outros, URL estavel por versao para voltar da permissao de fontes e abrir o instalador sem baixar de novo, aviso com nome CORRIDASJASTORE. Mesmo pacote/chave, instala por cima, tempo indeterminado."
+  "notas": "CORRIDASJASTORE vc10/1.9: logo novo enviado pelo Nilton (carro e sacola CORRIDASJA STORE) no icone, abertura, topo e banner. Atualizacao por cima sem reinstalar: mesmo pacote/chave, o app avisa Atualizar agora/Depois e a sessao continua. Malinha 27 aplicativos, Atualizar com progresso %. Tempo indeterminado."
 }

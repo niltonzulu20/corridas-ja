@@ -1,12 +1,12 @@
 {
   "app": "ADMIN CORRIDAS JÁ",
   "package": "com.nilton.admincorridasja",
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
-  "tamanho": 143909,
-  "size": 143909,
-  "sha256": "46750545da6f0923dd7b34083d5b5621856a18d5c80d84bdc3a96a01c7ad0441",
+  "tamanho": 135784,
+  "size": 135784,
+  "sha256": "892965785b0321a98528099b21d02f0fbb3efe0155dccf9953697aeaf73b4a4c",
   "tempoIndeterminado": true,
-  "notas": "ADMIN CORRIDAS JA vc3/1.2: Atualizar dos 27 corrigido igual lojinha - progresso % e erro visiveis, um download por vez, URL estavel por versao para voltar da permissao de fontes e abrir o instalador sem baixar de novo, aviso com nome ADMIN CORRIDAS JA, icone/label no menu. Acesso unico do dono niltonribeirodasilva2026@outlook.com. Mesmo pacote/chave, instala por cima, tempo indeterminado."
+  "notas": "ADMIN CORRIDAS JA vc4/1.3: logo robo verde-limao do Nilton no icone, abertura, topo, painel e menu. Mesmo pacote/chave do vc3, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta, tempo indeterminado. Acesso unico do dono niltonribeirodasilva2026@outlook.com."
 }
