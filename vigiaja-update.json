@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 14,
-  "versionName": "1.9",
+  "versionCode": 15,
+  "versionName": "1.10",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
-  "tamanho": 53795,
-  "size": 53795,
-  "sha256": "7444a47452f0b0a8cd6916c75547150da89e7390edff28e893ed711abf7f3854",
+  "tamanho": 299697,
+  "size": 299697,
+  "sha256": "5115fc0b4638ceaa284ca453657b326ed50212d08fa4566e8191db0dafe03b40",
   "tempoIndeterminado": true,
-  "notas": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. Robô vigia da malinha: confere os 22 online, detecta bug e baixa a correção publicada. 31/12 seguranca: senha alfanumerica, PIN e entrar com a digital do telefone (BiometricPrompt, mesma digital registrada, sem guardar imagem); digitou senha/PIN certa entra direto sem OK; Esqueci WhatsApp normal. vc6: resources.arsc armazenado sem compressao (causa do nao instalado). 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: admin entra e-mail+senha e depois codigo de 6 digitos no WhatsApp normal/original (nao Business para admin), codigo aceito; tres modos senha alfanumerica PIN digital + codigo WhatsApp; cliente normal/Business preservado. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: administrador de todos os APKs e da malinha CORRIDASJASTORE, admin unico niltonribeirodasilva2026@outlook.com (Gmail nao e admin), painel admin identificado CORRIDASJASTORE, entrada admin e-mail+senha+codigo WhatsApp normal. Mesmo pacote/chave, instala por cima, tempo indeterminado."
+  "notas": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. Robô vigia da malinha: confere os 22 online, detecta bug e baixa a correção publicada. 31/12 seguranca: senha alfanumerica, PIN e entrar com a digital do telefone (BiometricPrompt, mesma digital registrada, sem guardar imagem); digitou senha/PIN certa entra direto sem OK; Esqueci WhatsApp normal. vc6: resources.arsc armazenado sem compressao (causa do nao instalado). 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: admin entra e-mail+senha e depois codigo de 6 digitos no WhatsApp normal/original (nao Business para admin), codigo aceito; tres modos senha alfanumerica PIN digital + codigo WhatsApp; cliente normal/Business preservado. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: administrador de todos os APKs e da malinha CORRIDASJASTORE, admin unico niltonribeirodasilva2026@outlook.com (Gmail nao e admin), painel admin identificado CORRIDASJASTORE, entrada admin e-mail+senha+codigo WhatsApp normal. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: logo novo APECAR VIGIA enviado pelo Nilton no icone, abertura e topo sem cobrir = Mais nem nome. Mesmo pacote/chave, instala por cima, tempo indeterminado."
 }
