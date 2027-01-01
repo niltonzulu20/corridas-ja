@@ -1,0 +1,12 @@
+{
+  "app": "ADMIN CORRIDAS JÁ",
+  "package": "com.nilton.admincorridasja",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
+  "tamanho": 143909,
+  "size": 143909,
+  "sha256": "a93f34defac55b0e170dfa7321793a64b43cd481aadc1d9b2354dc76183beb7e",
+  "tempoIndeterminado": true,
+  "notas": "ADMIN CORRIDAS JA vc1/1.0: APK separado so do administrador, nao e o aplicativo dos clientes/passageiros e sem cadastro de cliente. Acesso unico do dono niltonribeirodasilva2026@outlook.com com senha + codigo no WhatsApp normal, PIN e digital do mesmo telefone. Painel clientes, motoristas, corridas e APKs (27), alterar e-mail, = Mais com Atualizacao automatica antes do Sair. Tempo indeterminado."
+}
