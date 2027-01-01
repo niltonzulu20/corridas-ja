@@ -1,12 +1,12 @@
 {
   "app": "ADMIN CORRIDAS JÁ",
   "package": "com.nilton.admincorridasja",
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
-  "tamanho": 102949,
-  "size": 102949,
-  "sha256": "996263f6d6f937e4733b7b452846ae22c1614d2951005a7b45c7f514be238c94",
+  "tamanho": 107045,
+  "size": 107045,
+  "sha256": "d1a719a6b6ca4fcb5350d6a5189feddb95f1735ef19704b2331b02160debc66f",
   "tempoIndeterminado": true,
-  "notas": "ADMIN CORRIDAS JA vc6/1.5: acesso unico do dono niltonribeirodasilva2026@outlook.com sempre padrao, entra em qualquer lugar sem bloqueio de lugar ou rede, codigo no WhatsApp normal. Mesmo pacote/chave do vc5, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Tempo indeterminado."
+  "notas": "ADMIN CORRIDAS JÁ vc9/1.8: modulo de seguranca com alternativas separadas e individuais - WhatsApp normal, senha, PIN e digital, cada uma com seu botao Entrar de imediato, sem misturar. Mesmo pacote/chave do vc8, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Tempo indeterminado."
 }

@@ -1,12 +1,12 @@
 {
   "app": "ADMIN STORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
-  "tamanho": 397861,
-  "size": 397861,
-  "sha256": "c87e6f05716a14f673b4986d54b1497b699188a9f01649bae89e13357ccf751e",
+  "tamanho": 401957,
+  "size": 401957,
+  "sha256": "9239217f4d92e6eaa8995f454ecea8cc6b89419f2796a241c18b9fcb936404f4",
   "tempoIndeterminado": true,
-  "notas": "ADMIN STORE vc13/2.2 (malinha renomeada, era CORRIDASJASTORE): nome ADMIN STORE no icone, topo, banner, entrada e cartao, logo novo embutido. Mesmo pacote com.nilton.corridasjastore e mesma chave do vc12, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Acesso unico do dono Outlook, codigo WhatsApp normal. Malinha 27, Atualizar com progresso %. Tempo indeterminado."
+  "notas": "ADMIN STORE vc16/2.5: modulo de seguranca com alternativas separadas e individuais - WhatsApp normal, senha, PIN e digital, cada uma com seu botao Entrar de imediato, sem misturar. Mesmo pacote/chave do vc15, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Tempo indeterminado."
 }
