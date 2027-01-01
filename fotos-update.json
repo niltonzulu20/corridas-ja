@@ -1,11 +1,11 @@
 {
   "app": "FOTOSJÁ",
   "package": "com.nilton.fotos",
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/fotosja.apk",
-  "tamanho": 49701,
-  "size": 49701,
-  "sha256": "71d5cde9c80510e465d511517fe2cf4c17a35fb7d065c7b7cc7dbd80a0c2eb9a",
-  "notes": "31/12/2026 login/cadastro: FOTOSJÁ vc7 (1.6): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
+  "tamanho": 53797,
+  "size": 53797,
+  "sha256": "8fe3d00a5194f8a82d479feb37461506be45c7e024722bba767c6c549b09bed5",
+  "notes": "31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 auditoria icones clicaveis: icone/botao que nao respondia corrigido (resposta visivel ao toque), versao interna alinhada. Mesmo pacote e mesma chave: instala por cima sem apagar dados/sessao. Tempo indeterminado: nao vence nunca. 31/12/2026 login/cadastro: FOTOSJÁ vc7 (1.6): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
 }

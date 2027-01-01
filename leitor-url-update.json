@@ -1,11 +1,11 @@
 {
   "app": "LEITORJÁ",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 87,
-  "versionName": "4.48",
+  "versionCode": 89,
+  "versionName": "4.50",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitorja.apk",
-  "tamanho": 262755,
-  "size": 262755,
-  "sha256": "aa2a2edd6450c0aa453298877962721ca99d53767220d05c56b4b30ea3dbf39e",
-  "notes": "31/12/2026 login/cadastro: LEITORJÁ vc86 (4.47): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
+  "tamanho": 266851,
+  "size": 266851,
+  "sha256": "42eebb40b8d1c9153be670f66323f4ba2854ca1748160edc3dc8811292d62d23",
+  "notes": "31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 login/cadastro: LEITORJÁ vc86 (4.47): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
 }

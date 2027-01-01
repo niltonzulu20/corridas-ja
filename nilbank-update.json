@@ -1,11 +1,11 @@
 {
   "app": "BANCOJÁ",
   "package": "com.nilton.nilbank",
-  "versionCode": 24,
-  "versionName": "1.23",
+  "versionCode": 26,
+  "versionName": "1.25",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/bancoja.apk",
-  "tamanho": 90659,
-  "size": 90659,
-  "sha256": "44a7633cadb3f9797b427b7b8828661d0c54e4aa3903bace03c64e2679d9c381",
-  "notes": "31/12/2026 login/cadastro: entrada visivel e clicavel com e-mail/usuario, senha mostrar/ocultar, Entrar, Cadastre-se completo (nome, e-mail, WhatsApp real, senha, termos) guardado neste aparelho, senha nunca enviada, Esqueci senha/PIN pelo WhatsApp normal, logado entra direto sem expulsar, Sair no = Mais volta a entrada, item Cadastre-se/Minha conta no = Mais e atualizador antes do Sair. Autenticador/Filmes com usar sem conta (visitante); Autenticador nunca pede senha Gmail/Microsoft; BANCOJÁ mantem aviso NAO E BANCO REAL e cadastro demo. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Pix corridasjastore@gmail.com. Tempo indeterminado, APK nao vence. 31/12: principal limpa, textos explicativos removidos da tela principal (importante movido para Avisos/Termos no = Mais). 31/12/2026 chave Pix nova: BANCOJÁ vc20 (1.19): chave Pix trocada para corridasjastore@gmail.com em todos os lugares do aplicativo; mesma chave de assinatura, instala por cima sem desinstalar, sessao e dados preservados. Tempo indeterminado, APK nao vence."
+  "tamanho": 94755,
+  "size": 94755,
+  "sha256": "8f2b240f2cb0c9a1e6df5124d88c618bc01ab6b418ae9a1063424a72d7a04562",
+  "notes": "31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 login/cadastro: entrada visivel e clicavel com e-mail/usuario, senha mostrar/ocultar, Entrar, Cadastre-se completo (nome, e-mail, WhatsApp real, senha, termos) guardado neste aparelho, senha nunca enviada, Esqueci senha/PIN pelo WhatsApp normal, logado entra direto sem expulsar, Sair no = Mais volta a entrada, item Cadastre-se/Minha conta no = Mais e atualizador antes do Sair. Autenticador/Filmes com usar sem conta (visitante); Autenticador nunca pede senha Gmail/Microsoft; BANCOJÁ mantem aviso NAO E BANCO REAL e cadastro demo. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Pix corridasjastore@gmail.com. Tempo indeterminado, APK nao vence. 31/12: principal limpa, textos explicativos removidos da tela principal (importante movido para Avisos/Termos no = Mais). 31/12/2026 chave Pix nova: BANCOJÁ vc20 (1.19): chave Pix trocada para corridasjastore@gmail.com em todos os lugares do aplicativo; mesma chave de assinatura, instala por cima sem desinstalar, sessao e dados preservados. Tempo indeterminado, APK nao vence."
 }
