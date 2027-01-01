@@ -1,12 +1,12 @@
 {
   "app": "ADMIN STORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 30,
-  "versionName": "3.9",
+  "versionCode": 31,
+  "versionName": "4.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
   "tamanho": 414245,
   "size": 414245,
-  "sha256": "16dd6a17268a0edf3de314164f1bdcd90175caa1b63d4cb6ada5953149ed81a5",
+  "sha256": "e07a23f1b6e0ddd5580391016f546d10d7d3ed7588f64e0f2f9d7247cdf34e37",
   "tempoIndeterminado": true,
-  "notas": "ADMIN STORE vc30/3.9: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc29, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
+  "notas": "ADMIN STORE vc31/4.0: cartão AUTENTICADORJÁ vc73 exato, catálogo 30/30. Mesmo pacote/chave, instala por cima. Tempo indeterminado."
 }
