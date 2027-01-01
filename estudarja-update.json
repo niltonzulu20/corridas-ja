@@ -1,12 +1,12 @@
 {
   "app": "ESTUDARJÁ",
   "package": "com.nilton.estudarja",
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/estudarja.apk",
-  "tamanho": 78373,
-  "size": 78373,
-  "sha256": "3a2a7d070eee293128617250c27462396f28c492f81aa84bfa6fa4b02714c6ab",
+  "tamanho": 82469,
+  "size": 82469,
+  "sha256": "741987f9b88251f1382d18f07611c7c08914ce8fc8831c1c72d16cde46b08f7b",
   "tempoIndeterminado": true,
   "notas": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. ESTUDARJA vc2/1.1: ensino fundamental 1o ao 9o ano, todas as materias incluindo Literatura e Esportes ao ar livre, portal ao ar livre com clube de leitura, base BNCC vigente, calendario 2027, controle dos pais protegido, sem anuncios nem chat com estranhos. Tempo indeterminado. 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado."
 }

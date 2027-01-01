@@ -1,11 +1,11 @@
 {
   "app": "LEITORJÁ",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 92,
-  "versionName": "4.53",
+  "versionCode": 93,
+  "versionName": "4.54",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitorja.apk",
   "tamanho": 270947,
   "size": 270947,
-  "sha256": "b71ecee29710f08c79186f5c8169c8e91d96c4b8c1c13c0680b13746079cb6f7",
+  "sha256": "c2ad08d5f5565978f6cc297002edd3171badf800cc1382f26d5b18fb964a085a",
   "notes": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 login/cadastro: LEITORJÁ vc86 (4.47): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence. 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado."
 }
