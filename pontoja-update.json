@@ -1,12 +1,12 @@
 {
   "app": "PONTOJÁ",
   "package": "com.nilton.pontoja",
-  "versionCode": 13,
-  "versionName": "2.0",
+  "versionCode": 16,
+  "versionName": "2.3",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/pontoja.apk",
-  "tamanho": 78371,
-  "size": 78371,
-  "sha256": "7d1e88d7f597284a832a2fccc54b4dedb914bdf29dd5c60d4b59d1d5538f0e97",
+  "tamanho": 98851,
+  "size": 98851,
+  "sha256": "2caa8761c09b4223b31c13b3e4d65ef1c9bedbd856190b50f01b07a4314343b6",
   "tempoIndeterminado": true,
-  "notas": "PONTOJÁ vc13/2.0: previsao do tempo so do Brasil corrigida - aba fixada Natal/RN com clima atualizado, data e hora de Brasilia, demais estados passando em rotacao (todas as capitais), seletor de estado, minha localizacao com permissao (fora do Brasil ou sem permissao mostra Natal/RN), botao Atualizar. Mesmo pacote/chave do vc12, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Tempo indeterminado."
+  "notas": "PONTOJÁ vc16/2.3: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc15, sem reinstalar. Tempo indeterminado."
 }

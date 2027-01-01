@@ -1,12 +1,12 @@
 {
   "app": "NAVEGADORJÁ",
   "package": "com.nilton.navegadorja",
-  "versionCode": 16,
-  "versionName": "2.0",
+  "versionCode": 19,
+  "versionName": "2.3",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/navegadorja.apk",
-  "tamanho": 61989,
-  "size": 61989,
-  "sha256": "8111c6efa505fbb81dd423036cfb6092404a069020f956199e8c2aac7377e9dc",
-  "notas": "NAVEGADORJÁ vc16/2.0: previsao do tempo so do Brasil corrigida - aba fixada Natal/RN com clima atualizado, data e hora de Brasilia, demais estados passando em rotacao (todas as capitais), seletor de estado, minha localizacao com permissao (fora do Brasil ou sem permissao mostra Natal/RN), botao Atualizar. Mesmo pacote/chave do vc15, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Tempo indeterminado.",
+  "tamanho": 86565,
+  "size": 86565,
+  "sha256": "64225d79e4107e9f4f1f6fd0fdf2e03d6e22fcd3f84848fda11efd479967479b",
+  "notas": "NAVEGADORJÁ vc19/2.3: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc18, sem reinstalar. Tempo indeterminado.",
   "tempoIndeterminado": true
 }

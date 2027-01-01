@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 22,
-  "versionName": "1.17",
+  "versionCode": 24,
+  "versionName": "1.19",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
-  "tamanho": 311985,
-  "size": 311985,
-  "sha256": "082d161ca94828b9fce5a5901471a62aba44587861c85a5848bd129cf945530e",
+  "tamanho": 332465,
+  "size": 332465,
+  "sha256": "e21bcd009a94523660b859b6c11db074d2e35116024b5d344feb816132473dd3",
   "tempoIndeterminado": true,
-  "notas": "VIGIAJA vc22/1.17: NVR e todas as cameras do mercado com acesso local sem assinatura da marca; plano R$ 30/mes no Pix real, so libera depois que o dinheiro cair e o admin conferir (Pix agendado nao libera), admin liberado sem pagar, cameras cadastradas preservadas no vencimento. Mesmo pacote/chave do vc21, instala por cima sem sair da conta. Tempo indeterminado."
+  "notas": "VIGIAJÁ vc24/1.19: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc23, sem reinstalar. Tempo indeterminado."
 }
