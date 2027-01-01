@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
-  "tamanho": 41507,
-  "size": 41507,
-  "sha256": "be778ab203b6005616c662ef12841fc1b4bc628489c6c7af1482eea55e9ebe77",
+  "tamanho": 45603,
+  "size": 45603,
+  "sha256": "7fa0b34ac5807ff439d47e0515502cb880a86d16abc6f72f3f4929d497e47b0e",
   "tempoIndeterminado": true,
-  "notas": "Robô vigia da malinha: confere os 22 online, detecta bug e baixa a correção publicada."
+  "notas": "Robô vigia da malinha: confere os 22 online, detecta bug e baixa a correção publicada. 31/12 seguranca: senha alfanumerica, PIN e entrar com a digital do telefone (BiometricPrompt, mesma digital registrada, sem guardar imagem); digitou senha/PIN certa entra direto sem OK; Esqueci WhatsApp normal."
 }
