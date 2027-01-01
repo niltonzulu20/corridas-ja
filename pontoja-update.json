@@ -1,12 +1,12 @@
 {
   "app": "PONTOJÁ",
   "package": "com.nilton.pontoja",
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/pontoja.apk",
-  "tamanho": 66083,
-  "size": 66083,
-  "sha256": "6a6be10535c75fdd9c3101a212e5ef7608a00412bd7e2271aec049ac7ec08874",
+  "tamanho": 70179,
+  "size": 70179,
+  "sha256": "56a9fea44f25466f011d3a9373384fc092c8de0597ba1ddf46f444c78bfa8a39",
   "tempoIndeterminado": true,
-  "notas": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12: pagina principal limpa, textos explicativos removidos da entrada (cadastro/login ficam). 31/12 seguranca: senha alfanumerica, PIN e entrar com a digital do telefone (BiometricPrompt, mesma digital registrada, sem guardar imagem); digitou senha/PIN certa entra direto sem OK; Esqueci WhatsApp normal."
+  "notas": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12: pagina principal limpa, textos explicativos removidos da entrada (cadastro/login ficam). 31/12 seguranca: senha alfanumerica, PIN e entrar com a digital do telefone (BiometricPrompt, mesma digital registrada, sem guardar imagem); digitou senha/PIN certa entra direto sem OK; Esqueci WhatsApp normal. 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado."
 }
