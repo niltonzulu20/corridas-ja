@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NATAL CHAT BUSINESSJÁ Web</title>
+<style>body{font-family:Arial,sans-serif;background:#0b3d2e;color:#fff;margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center}main{background:#fff;color:#123;max-width:520px;width:92%;border-radius:20px;padding:28px;text-align:center;box-sizing:border-box}h1{color:#065f46}.cod{font-size:44px;font-weight:800;letter-spacing:6px;color:#065f46}img{width:240px;height:240px}button{background:#128c4a;color:#fff;border:0;border-radius:12px;padding:14px 20px;font-size:17px;cursor:pointer;width:100%;margin-top:12px}.mut{color:#567}</style></head>
+<body><main>
+<h1>💼 NATAL CHAT BUSINESSJÁ Web</h1>
+<p>No celular, abra o aplicativo e toque em <b>Aparelhos conectados → Conectar na Web</b>.</p>
+<p>Escaneie este QR com o aplicativo ou digite o código:</p>
+<img id="qr" alt="QR para conectar na Web">
+<div class="cod" id="codigo">------</div>
+<p class="mut">O código muda a cada 60 segundos. Você continua conectado no celular. Nunca pedimos senha, PIN ou digital aqui.</p>
+<button id="confirmar">Já confirmei no celular</button>
+<p id="estado" class="mut">Aguardando confirmação no celular…</p>
+<p class="mut">Limite: sem servidor de sincronização ligado, esta página registra a sessão neste navegador e não sincroniza conversas em tempo real com o celular.</p>
+</main>
+<script>
+function novoCodigo(){
+ var c=String(Math.floor(100000+Math.random()*900000));
+ document.getElementById('codigo').textContent=c.slice(0,3)+' '+c.slice(3);
+ var payload='https://niltonzulu20.github.io/corridas-ja/business-web.html?codigo='+c;
+ document.getElementById('qr').src='https://api.qrserver.com/v1/create-qr-code/?size=240x240&data='+encodeURIComponent(payload);
+ localStorage.setItem('biz_web_codigo',c);
+}
+novoCodigo();setInterval(novoCodigo,60000);
+document.getElementById('confirmar').onclick=function(){
+ localStorage.setItem('biz_web_conectado','1');
+ document.getElementById('estado').textContent='✅ Sessão Web registrada neste navegador. Para desconectar, use Aparelhos conectados no aplicativo.';
+};
+if(localStorage.getItem('biz_web_conectado'))document.getElementById('estado').textContent='✅ Sessão Web registrada neste navegador.';
+</script></body></html>

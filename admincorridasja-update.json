@@ -1,12 +1,12 @@
 {
   "app": "ADMIN CORRIDAS JÁ",
   "package": "com.nilton.admincorridasja",
-  "versionCode": 28,
-  "versionName": "3.7",
+  "versionCode": 29,
+  "versionName": "3.8",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
   "tamanho": 119333,
   "size": 119333,
-  "sha256": "827cda8dac95bee41c7ca901771f1eff2dd6238092a412703a32d644e0f246cd",
+  "sha256": "d92a4a2808807e6ddd11004f7eb6d2a8b7556a58d7f74fcb9d1ab4d65df03657",
   "tempoIndeterminado": true,
-  "notas": "ADMIN CORRIDAS JÁ vc28/3.7: entrou o TVJA, 31o titulo da malinha (31 aplicativos, 1 de cada, sem duplicar, existentes intactos), Biblia atualizada no cartao. Mesmo pacote/chave do vc27. Tempo indeterminado."
+  "notas": "ADMIN CORRIDAS JÁ vc29/3.8: cartão NATAL CHAT BUSINESSJÁ vc28/3.2 atualizado, 31 títulos 1 de cada sem duplicar, demais intactos. Atualiza por cima do vc28, mesmo pacote/chave. Tempo indeterminado."
 }
