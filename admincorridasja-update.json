@@ -1,12 +1,12 @@
 {
   "app": "ADMIN CORRIDAS JÁ",
   "package": "com.nilton.admincorridasja",
-  "versionCode": 25,
-  "versionName": "3.4",
+  "versionCode": 26,
+  "versionName": "3.5",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
   "tamanho": 119333,
   "size": 119333,
-  "sha256": "313a7eef1467cf0427e7d890b1982a4794ac6a08f7587386a6c660f175f25ac5",
+  "sha256": "57e0bbb58144bc72cbf6129028ba607e4bc514d3475f67f6c06a78c74d264a20",
   "tempoIndeterminado": true,
-  "notas": "ADMIN CORRIDAS JÁ vc25/3.4: cartão AUTENTICADORJÁ vc73 exato, catálogo 30/30. Mesmo pacote/chave, instala por cima. Tempo indeterminado."
+  "notas": "ADMIN CORRIDAS JÁ vc26/3.5: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc25, mesmo pacote/chave. Tempo indeterminado."
 }

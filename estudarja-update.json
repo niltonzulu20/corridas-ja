@@ -1,12 +1,12 @@
 {
   "app": "ESTUDARJÁ",
   "package": "com.nilton.estudarja",
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 20,
+  "versionName": "2.9",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/estudarja.apk",
   "tamanho": 94757,
   "size": 94757,
-  "sha256": "f19c30178576d176b9384fd5940ef845efb4756955277d886876af570e79c749",
+  "sha256": "5437a8cf783eb8434b0145db26a4837f9325f3b25629a94875f5322d1970097a",
   "tempoIndeterminado": true,
-  "notas": "ESTUDARJÁ vc19/2.8: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc18, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
+  "notas": "ESTUDARJÁ vc20/2.9: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc19, mesmo pacote/chave. Tempo indeterminado."
 }

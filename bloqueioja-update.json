@@ -1,12 +1,12 @@
 {
   "app": "BLOQUEIOJÁ",
   "package": "com.nilton.bloqueioja",
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/bloqueioja.apk",
   "tamanho": 74607,
   "size": 74607,
-  "sha256": "5d5c9a00788e8c7870e56561166fa0240ec05eadafcce3d47e708d58d74a7101",
+  "sha256": "7e98b9f60ce2893feb2550c22296cb5fc434db16aa1a54fd6cb933f68a4d6d49",
   "tempoIndeterminado": true,
-  "notas": "BLOQUEIOJÁ vc9/1.8: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc8, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
+  "notas": "BLOQUEIOJÁ vc10/1.9: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc9, mesmo pacote/chave. Tempo indeterminado."
 }
