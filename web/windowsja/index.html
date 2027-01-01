@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WINDOWSJÁ</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#0b5ed7">
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;margin:0;background:#eef4fb;color:#10233f}
+header{background:#0b5ed7;color:#fff;padding:22px;text-align:center}
+header h1{margin:0 0 6px}
+header p{margin:4px 0 14px}
+#busca{width:min(520px,92%);padding:12px;border:0;border-radius:999px;font:inherit}
+main{max-width:1100px;margin:auto;padding:16px}
+section{background:#fff;border-radius:14px;padding:16px;margin:14px 0;box-shadow:0 2px 8px #0002}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0}
+.card{background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 8px #0002}
+.card h3{margin:0 0 6px}
+.card a{display:inline-block;background:#65a30d;color:#fff;padding:9px 13px;border-radius:999px;text-decoration:none;font-weight:700;margin:4px 6px 0 0}
+.card a.baixar{background:#0b5ed7}
+button,input,textarea{font:inherit;padding:10px;border-radius:10px}
+button{background:#65a30d;color:#fff;border:0;font-weight:700;cursor:pointer}
+textarea{width:100%}
+footer{text-align:center;color:#456;padding:18px}
+</style>
+</head>
+<body>
+<header>
+<h1>WINDOWSJÁ</h1>
+<p>Para PC com Windows 10/11 e Chromebook. <span id="relogio"></span></p>
+<input id="busca" type="search" placeholder="Pesquisar aplicativo...">
+</header>
+<main>
+<section>
+<h2>Atualização do Windows</h2>
+<p>Quem atualiza o Windows 11 é o Windows Update oficial.</p>
+<p><a href="ms-settings:windowsupdate"><button type="button">Abrir Windows Update</button></a></p>
+<p>Drivers do Dell somente em <a href="https://www.dell.com/support" target="_blank" rel="noopener">dell.com/support</a>.</p>
+</section>
+<section>
+<h2>Memória e espaço</h2>
+<p>Nenhum programa cria memória física. Use a calculadora para organizar o espaço real do PC.</p>
+<label>Total GB <input id="total" type="number" value="300"></label>
+<label>Usado GB <input id="usado" type="number" value="0"></label>
+<button type="button" onclick="calc()">Calcular</button> <b id="livre"></b>
+</section>
+<div class="grid" id="apps"></div>
+<section>
+<h2>Utilidades</h2>
+<textarea id="nota" rows="4" placeholder="Anotações salvas neste PC"></textarea>
+</section>
+</main>
+<footer>Tempo indeterminado: os aplicativos não vencem nunca.</footer>
+<script>
+const REL="https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/";
+const APPS=[
+["ADMIN STORE","Malinhas dos clientes: todos os aplicativos com Atualizar.","corridasjastore.apk"],
+["ADMIN CORRIDAS JÁ","Aplicativo separado só do administrador.","admin-corridasja.apk"],
+["CORRIDAS JÁ","Corridas de carro, moto e bike.","corridasja.apk"],
+["NATAL CHATJÁ","Conversas, chamadas e backup.","natal-chatja.apk"],
+["TELEGRAMJÁ","Canais, grupos, histórias e bots.","telegramja.apk"],
+["WI-FIJÁ","Internet e rede Wi-Fi com QR.","wi-fija.apk"],
+["BÍBLIAJÁ","Bíblia Sagrada para ler e ouvir.","bibliaja.apk"],
+["AUTENTICADORJÁ","Códigos de segurança sincronizados.","autenticadorja.apk"],
+["FILMESJÁ","Filmes e séries organizados como TV.","filmesja.apk"],
+["NÚMEROSJÁ","Números virtuais do Brasil e e-mails virtuais.","numerosja.apk"],
+["BANCOJÁ","Organização financeira. Por enquanto não é banco real.","bancoja.apk"],
+["FOTOSJÁ","Fotos, álbuns e lembranças.","fotosja.apk"],
+["DRIVEJÁ","Arquivos, pastas, digitalizar e compartilhar.","driveja.apk"],
+["LEITORJÁ","Abrir links e conteúdos da internet.","leitorja.apk"],
+["MENSAGENSJÁ","Mensagens e SMS do aparelho.","mensagensja.apk"],
+["RÁDIO NATAL RNJÁ","Rádios de Natal, do RN e do Brasil.","radio-natal-rnja.apk"],
+["CAÇA-PALAVRASJÁ","Jogo de caça-palavras para se divertir.","caca-palavrasja.apk"],
+["CONTROLE UNIVERSALJÁ","Controle para TVs de todas as marcas. Assinatura R$ 50,00/mês.","controle-universalja.apk"],
+["GMAILJÁ","Caixa de entrada, escrever e organizar e-mails.","gmailja-nome.apk"],
+["NATAL CHAT BUSINESSJÁ","Atendimento, catálogo e pedidos da sua empresa.","natal-chat-businessja.apk"],
+["SISTEMAJÁ","Seu sistema por cima do Android, leve e organizado.","sistemaja.apk"],
+["NAVEGADORJÁ","Navegador com pesquisa no Google como padrão.","navegadorja.apk"],
+["FUTEBOLJÁ","Jogo de futebol 3D, ligas de 2000 a 2026. Cadastro obrigatório, 30 dias grátis, depois R$ 5,00 por jogador no Pix.","futebolja.apk"],
+["PONTOJÁ","Registro de ponto com um toque e relatório em PDF.","pontoja.apk"],
+["VIGIAJÁ","Câmeras e NVR com QR/MAC, online sempre.","vigiaja.apk"],
+["ESTUDARJÁ","Estudos do 1º ao 9º ano, com área dos pais.","estudarja.apk"],
+["QUEBRA-CABEÇAJÁ","Quebra-cabeça e pintura para crianças.","quebra-cabecaja.apk"],
+["BLOQUEIOJÁ","Bloqueie aplicativos com PIN, padrão, senha e digital.","bloqueioja.apk"],
+["EXCELJÁ","Planilhas com fórmulas e gráficos.","excelja.apk"],
+["WORDJÁ","Documentos com formatação, tabelas e desenho.","wordja.apk"]
+];
+const appsEl=document.getElementById('apps');
+function render(q=""){
+  appsEl.innerHTML=APPS.filter(a=>a.join(' ').toLowerCase().includes(q.toLowerCase()))
+    .map(a=>`<article class="card"><h3>${a[0]}</h3><p>${a[1]}</p><a href="${REL+a[2]}">Atualizar</a><a class="baixar" href="${REL+a[2]}">Baixar APK</a></article>`).join('');
+}
+render();
+const busca=document.getElementById('busca');
+busca.addEventListener('input',e=>render(e.target.value));
+function calc(){
+  const t=parseFloat(document.getElementById('total').value)||0;
+  const u=parseFloat(document.getElementById('usado').value)||0;
+  document.getElementById('livre').textContent='Livre: '+Math.max(0,t-u)+' GB';
+}
+calc();
+function relogio(){
+  document.getElementById('relogio').textContent=new Date().toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'});
+}
+relogio();setInterval(relogio,1000);
+const nota=document.getElementById('nota');
+nota.value=localStorage.windowsjaNota||'';
+nota.addEventListener('input',()=>localStorage.windowsjaNota=nota.value);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){busca.value='';render();}});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+</script>
+</body>
+</html>
