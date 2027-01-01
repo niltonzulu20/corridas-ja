@@ -1,12 +1,12 @@
 {
   "app": "CORRIDASJASTORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
   "tamanho": 86632,
   "size": 86632,
-  "sha256": "184857c3652dcc82a14a880e34e060ea1b1b486cc4fa10c507c0a74417a9bd33",
+  "sha256": "19be59d62401503b495ad976776b70bb6d68d568e8519819716fefcb32d5a9ca",
   "tempoIndeterminado": true,
-  "notas": "CORRIDASJASTORE vc7/1.6: corrigido o Atualizar dos 27 aplicativos - a tela chamava um metodo que nao existe na ponte nativa e caia em abrir o link do APK, tela preta Carregando e o app fechava; agora baixa pelo download nativo sem sair da malinha e abre o instalador. Nome CORRIDASJASTORE inteiro no topo. Mesmo pacote/chave, instala por cima, tempo indeterminado."
+  "notas": "CORRIDASJASTORE vc8/1.7: Atualizar dos 27 aplicativos corrigido - a URL permanente igual fazia o download nativo reinstalar o APK velho guardado; agora cada Atualizar baixa o arquivo novo (versao+instante na URL) e abre o instalador, sem sair da malinha. Cartoes com versao/tamanho dos manifestos atuais. Mesmo pacote/chave, instala por cima, tempo indeterminado."
 }
