@@ -1,12 +1,12 @@
 {
   "app": "ADMIN STORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 35,
-  "versionName": "4.4",
+  "versionCode": 36,
+  "versionName": "4.5",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
   "tamanho": 414245,
   "size": 414245,
-  "sha256": "0a2509c29f4decc55e57ec1d0a85f1b22db168d1150d5c200ec03b9d31e0ee86",
+  "sha256": "3230ab95d5e2937d191741c2f0493cdab02360b07da4da0979344d25e3008782",
   "tempoIndeterminado": true,
-  "notas": "ADMIN STORE vc35/4.4: cartão NATAL CHAT BUSINESSJÁ vc28/3.2 atualizado, 31 títulos 1 de cada sem duplicar, demais intactos. Atualiza por cima do vc34, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "ADMIN STORE vc36/4.5: cartões NATAL CHATJÁ vc189, BUSINESSJÁ vc29, TELEGRAMJÁ vc71 e MENSAGENSJÁ vc405 atualizados, 31 títulos 1 de cada sem duplicar, demais intactos. Atualiza por cima do vc35, mesmo pacote/chave. Tempo indeterminado."
 }
