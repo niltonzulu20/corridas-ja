@@ -1,12 +1,12 @@
 {
   "app": "CORRIDASJASTORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
-  "tamanho": 82536,
-  "size": 82536,
-  "sha256": "832cfdaf2cb805092405d7e11c8b4d4c82664dacd9c7b44cb06967ebb437dbeb",
+  "tamanho": 86632,
+  "size": 86632,
+  "sha256": "729d88cbb9a65aa2c82ff000b7f0e3b23d518fe45e503ca180550177d4b8e8aa",
   "tempoIndeterminado": true,
-  "notas": "CORRIDASJASTORE vc5/1.4: lojinha completa 27 titulos 1 de cada, adicionados CORRIDASJASTORE e ADMIN CORRIDAS JA que faltavam, com Atualizar e descricao. Admin unico niltonribeirodasilva2026@outlook.com. Mesmo pacote/chave, instala por cima, tempo indeterminado."
+  "notas": "CORRIDASJASTORE vc6/1.5: opcao Alterar e-mail dentro do admin da malinha e do ADMIN CORRIDAS JA; so o admin (senha + codigo no WhatsApp normal) altera, salva o novo e-mail e continua na conta sem sair; cliente nao ve nem altera. Lojinha completa 27 titulos 1 de cada. Mesmo pacote/chave, instala por cima, tempo indeterminado."
 }
