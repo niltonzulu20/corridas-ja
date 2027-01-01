@@ -1,11 +1,11 @@
 {
   "app": "FOTOSJÁ",
   "package": "com.nilton.fotos",
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/fotosja.apk",
   "tamanho": 53797,
   "size": 53797,
-  "sha256": "8fe3d00a5194f8a82d479feb37461506be45c7e024722bba767c6c549b09bed5",
-  "notes": "31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 auditoria icones clicaveis: icone/botao que nao respondia corrigido (resposta visivel ao toque), versao interna alinhada. Mesmo pacote e mesma chave: instala por cima sem apagar dados/sessao. Tempo indeterminado: nao vence nunca. 31/12/2026 login/cadastro: FOTOSJÁ vc7 (1.6): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
+  "sha256": "15ec20b3dfe36f83b49345a1e411b1ae084e12ea92ee880d7b1f7e82b87c8cc7",
+  "notes": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 auditoria icones clicaveis: icone/botao que nao respondia corrigido (resposta visivel ao toque), versao interna alinhada. Mesmo pacote e mesma chave: instala por cima sem apagar dados/sessao. Tempo indeterminado: nao vence nunca. 31/12/2026 login/cadastro: FOTOSJÁ vc7 (1.6): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
 }

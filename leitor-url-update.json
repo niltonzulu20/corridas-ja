@@ -1,11 +1,11 @@
 {
   "app": "LEITORJÁ",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 89,
-  "versionName": "4.50",
+  "versionCode": 90,
+  "versionName": "4.51",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitorja.apk",
   "tamanho": 266851,
   "size": 266851,
-  "sha256": "42eebb40b8d1c9153be670f66323f4ba2854ca1748160edc3dc8811292d62d23",
-  "notes": "31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 login/cadastro: LEITORJÁ vc86 (4.47): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
+  "sha256": "e97642142e7c90360a6e7b1f2ced9459accceb48995c967bef319a95f610ab7e",
+  "notes": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 login/cadastro: LEITORJÁ vc86 (4.47): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence."
 }
