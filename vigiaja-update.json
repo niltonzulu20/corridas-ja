@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 16,
-  "versionName": "1.11",
+  "versionCode": 18,
+  "versionName": "1.13",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
-  "tamanho": 279217,
-  "size": 279217,
-  "sha256": "23bf4fea353515d58ed8ac25a99e168fb38feffc524c414cfc73ff82d0170a3b",
+  "tamanho": 291505,
+  "size": 291505,
+  "sha256": "9fef6215b419c9702206e44d0cfbbcf23b1f46ba1d400af4beeb651cddfd41a6",
   "tempoIndeterminado": true,
-  "notas": "VIGIAJA vc16/1.11: logo novo APECAR VIGIA enviado pelo Nilton no icone, abertura, topo e painel. Mesmo pacote/chave do vc15, atualiza por cima pelo proprio app (aviso Atualizar agora/Depois ao abrir) sem reinstalar e sem sair da conta, tempo indeterminado. Robo vigia: confere manifestos/links/portal online, detecta bug e baixa a correcao publicada."
+  "notas": "VIGIAJA vc18/1.13: digital corrigida - depois de criar senha/PIN o aplicativo pede o dedo na hora para ativar a digital (antes so salvava e nao aparecia colocar o dedo), botao Entrar com a digital visivel na entrada e botao Ativar grande na Seguranca, erro real do Android na tela, ponte BiometricPrompt direto sem precheck com permissoes USE_BIOMETRIC+USE_FINGERPRINT, Android 7/8 pelo sensor FingerprintManager, resultado entregue em todas as telas. Mesmo pacote/chave do vc17, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta, tempo indeterminado."
 }
