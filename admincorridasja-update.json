@@ -1,12 +1,12 @@
 {
   "app": "ADMIN CORRIDAS JÁ",
   "package": "com.nilton.admincorridasja",
-  "versionCode": 26,
-  "versionName": "3.5",
+  "versionCode": 28,
+  "versionName": "3.7",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
   "tamanho": 119333,
   "size": 119333,
-  "sha256": "57e0bbb58144bc72cbf6129028ba607e4bc514d3475f67f6c06a78c74d264a20",
+  "sha256": "827cda8dac95bee41c7ca901771f1eff2dd6238092a412703a32d644e0f246cd",
   "tempoIndeterminado": true,
-  "notas": "ADMIN CORRIDAS JÁ vc26/3.5: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc25, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "ADMIN CORRIDAS JÁ vc28/3.7: entrou o TVJA, 31o titulo da malinha (31 aplicativos, 1 de cada, sem duplicar, existentes intactos), Biblia atualizada no cartao. Mesmo pacote/chave do vc27. Tempo indeterminado."
 }

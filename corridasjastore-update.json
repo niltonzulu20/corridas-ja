@@ -1,12 +1,12 @@
 {
   "app": "ADMIN STORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 32,
-  "versionName": "4.1",
+  "versionCode": 34,
+  "versionName": "4.3",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
   "tamanho": 414245,
   "size": 414245,
-  "sha256": "03710bd7c8caae8f0cdfc9c5b6a7f79d0f9bfb2cbc3a5b8562aac973b6513c7f",
+  "sha256": "2cfe70e5c6790d0036a8546af1793e423ad01031c32729b5355f62c66cd6cfc4",
   "tempoIndeterminado": true,
-  "notas": "ADMIN STORE vc32/4.1: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc31, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "ADMIN STORE vc34/4.3: entrou o TVJA, 31o titulo da malinha (31 aplicativos, 1 de cada, sem duplicar, existentes intactos), Biblia atualizada no cartao. Mesmo pacote/chave do vc33. Tempo indeterminado."
 }
