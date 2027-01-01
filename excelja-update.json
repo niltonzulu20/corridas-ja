@@ -1,12 +1,12 @@
 {
   "app": "EXCELJÁ",
   "package": "com.nilton.excelja",
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/excelja.apk",
-  "tamanho": 86563,
-  "size": 86563,
-  "sha256": "bb047c365a45bb51bdb7d6b70209b410eb25d2bccc218849011e7ae1ef3d9f2c",
+  "tamanho": 70179,
+  "size": 70179,
+  "sha256": "4c067fa99c38b3813c843f7cfdc9a1ddc70c2668f207fd97308224d506a2d54a",
   "tempoIndeterminado": true,
-  "notas": "EXCELJA vc1/1.0: planilhas com grade editavel, formulas SOMA/MEDIA/MAX/MIN, graficos de barras/rosca/pizza, ordenar e filtrar, desenho com caneta, comentarios e compartilhamento CSV/WhatsApp, abas, cadastro, seguranca PIN/padrao/senha/digital, clima Natal/RN na lateral. Tempo indeterminado."
+  "notas": "EXCELJÁ vc9/1.8: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc8, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
 }

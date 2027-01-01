@@ -1,12 +1,12 @@
 {
   "app": "FUTEBOLJÁ",
   "package": "com.nilton.futebolja",
-  "versionCode": 26,
-  "versionName": "1.25",
+  "versionCode": 33,
+  "versionName": "1.32",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/futebolja.apk",
-  "tamanho": 131621,
-  "size": 131621,
-  "sha256": "fad2dcdeaf3e58ad32573a01dcce44ea66c975dd6dbadf74c06c11eb11edefe3",
+  "tamanho": 115237,
+  "size": 115237,
+  "sha256": "84b32745f667b9874b000793c5f00df4136eab93460668d2a069840758964713",
   "tempoIndeterminado": true,
-  "notas": "FUTEBOLJÁ vc26/1.25: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc25, sem reinstalar. Tempo indeterminado."
+  "notas": "FUTEBOLJÁ vc33/1.32: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc32, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
 }

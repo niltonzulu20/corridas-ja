@@ -1,12 +1,12 @@
 {
   "app": "NAVEGADORJÁ",
   "package": "com.nilton.navegadorja",
-  "versionCode": 19,
-  "versionName": "2.3",
+  "versionCode": 26,
+  "versionName": "3.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/navegadorja.apk",
-  "tamanho": 86565,
-  "size": 86565,
-  "sha256": "64225d79e4107e9f4f1f6fd0fdf2e03d6e22fcd3f84848fda11efd479967479b",
-  "notas": "NAVEGADORJÁ vc19/2.3: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc18, sem reinstalar. Tempo indeterminado.",
+  "tamanho": 70181,
+  "size": 70181,
+  "sha256": "78eb44a897f09911f58a4933cdfd1370e64f4011d4df0ac0e23b6280a154467f",
+  "notas": "NAVEGADORJÁ vc26/3.0: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc25, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado.",
   "tempoIndeterminado": true
 }

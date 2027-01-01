@@ -1,12 +1,12 @@
 {
   "app": "ESTUDARJÁ",
   "package": "com.nilton.estudarja",
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/estudarja.apk",
-  "tamanho": 111141,
-  "size": 111141,
-  "sha256": "2bdd4bba1c1248e4a9db1695d355e90ff1207965790d7a4feda90a5e885ee1bf",
+  "tamanho": 94757,
+  "size": 94757,
+  "sha256": "f19c30178576d176b9384fd5940ef845efb4756955277d886876af570e79c749",
   "tempoIndeterminado": true,
-  "notas": "ESTUDARJÁ vc12/2.1: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc11, sem reinstalar. Tempo indeterminado."
+  "notas": "ESTUDARJÁ vc19/2.8: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc18, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
 }
