@@ -1,12 +1,12 @@
 {
   "app": "BLOQUEIOJÁ",
   "package": "com.nilton.bloqueioja",
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/bloqueioja.apk",
-  "tamanho": 86895,
-  "size": 86895,
-  "sha256": "dc4d0e472add94111b303a7ad8d82aa8fff01de10bb3b13d461870615cfeb98e",
+  "tamanho": 74607,
+  "size": 74607,
+  "sha256": "5d5c9a00788e8c7870e56561166fa0240ec05eadafcce3d47e708d58d74a7101",
   "tempoIndeterminado": true,
-  "notas": "BLOQUEIOJÁ vc2/1.1: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc1, sem reinstalar. Tempo indeterminado."
+  "notas": "BLOQUEIOJÁ vc9/1.8: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc8, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
 }

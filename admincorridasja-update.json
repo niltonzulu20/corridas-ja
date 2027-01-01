@@ -1,12 +1,12 @@
 {
   "app": "ADMIN CORRIDAS JÁ",
   "package": "com.nilton.admincorridasja",
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 24,
+  "versionName": "3.3",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
-  "tamanho": 131621,
-  "size": 131621,
-  "sha256": "64ba49a987d40f6f4727e8192a23e9dbeb3af9bf9843b98a846223b6ccf6de40",
+  "tamanho": 119333,
+  "size": 119333,
+  "sha256": "e2296d341436981bba4a0ac5a0de1dd3926bcce4f76a166557e35de6b14fdc3a",
   "tempoIndeterminado": true,
-  "notas": "ADMIN CORRIDAS JÁ vc17/2.6: entrou o WORDJA, 30o titulo da malinha (30 aplicativos, 1 de cada), com Atualizar e descricao. Mesmo pacote/chave do vc16, conta e sessao preservadas ao atualizar por cima. Tempo indeterminado."
+  "notas": "ADMIN CORRIDAS JÁ vc24/3.3: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc23, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
 }
