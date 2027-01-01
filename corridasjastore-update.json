@@ -1,12 +1,12 @@
 {
   "app": "CORRIDASJASTORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
   "tamanho": 86632,
   "size": 86632,
-  "sha256": "729d88cbb9a65aa2c82ff000b7f0e3b23d518fe45e503ca180550177d4b8e8aa",
+  "sha256": "184857c3652dcc82a14a880e34e060ea1b1b486cc4fa10c507c0a74417a9bd33",
   "tempoIndeterminado": true,
-  "notas": "CORRIDASJASTORE vc6/1.5: opcao Alterar e-mail dentro do admin da malinha e do ADMIN CORRIDAS JA; so o admin (senha + codigo no WhatsApp normal) altera, salva o novo e-mail e continua na conta sem sair; cliente nao ve nem altera. Lojinha completa 27 titulos 1 de cada. Mesmo pacote/chave, instala por cima, tempo indeterminado."
+  "notas": "CORRIDASJASTORE vc7/1.6: corrigido o Atualizar dos 27 aplicativos - a tela chamava um metodo que nao existe na ponte nativa e caia em abrir o link do APK, tela preta Carregando e o app fechava; agora baixa pelo download nativo sem sair da malinha e abre o instalador. Nome CORRIDASJASTORE inteiro no topo. Mesmo pacote/chave, instala por cima, tempo indeterminado."
 }
