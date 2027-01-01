@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 10,
+  "versionCode": 12,
   "versionName": "1.9",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
-  "tamanho": 49699,
-  "size": 49699,
-  "sha256": "0ded50ce6b31bf616de847b9d313057cc7ba0a9c261b37ac3254db8458f177a4",
+  "tamanho": 53795,
+  "size": 53795,
+  "sha256": "ff0df82ae349b49fc64ae01863ba11788458d1ae32094ef88a23ce2165f340d8",
   "tempoIndeterminado": true,
   "notas": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. Robô vigia da malinha: confere os 22 online, detecta bug e baixa a correção publicada. 31/12 seguranca: senha alfanumerica, PIN e entrar com a digital do telefone (BiometricPrompt, mesma digital registrada, sem guardar imagem); digitou senha/PIN certa entra direto sem OK; Esqueci WhatsApp normal. vc6: resources.arsc armazenado sem compressao (causa do nao instalado). 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado."
 }
