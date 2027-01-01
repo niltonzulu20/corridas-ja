@@ -1,12 +1,12 @@
 {
   "app": "PONTOJÁ",
   "package": "com.nilton.pontoja",
-  "versionCode": 12,
-  "versionName": "1.9",
+  "versionCode": 13,
+  "versionName": "2.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/pontoja.apk",
-  "tamanho": 74275,
-  "size": 74275,
-  "sha256": "74e531051216645690452449e3cca11fbfc6cdcebbf9880ef84746ba9ee097ed",
+  "tamanho": 78371,
+  "size": 78371,
+  "sha256": "7d1e88d7f597284a832a2fccc54b4dedb914bdf29dd5c60d4b59d1d5538f0e97",
   "tempoIndeterminado": true,
-  "notas": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12: pagina principal limpa, textos explicativos removidos da entrada (cadastro/login ficam). 31/12 seguranca: senha alfanumerica, PIN e entrar com a digital do telefone (BiometricPrompt, mesma digital registrada, sem guardar imagem); digitou senha/PIN certa entra direto sem OK; Esqueci WhatsApp normal. 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: admin entra e-mail+senha e depois codigo de 6 digitos no WhatsApp normal/original (nao Business para admin), codigo aceito; tres modos senha alfanumerica PIN digital + codigo WhatsApp; cliente normal/Business preservado. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: administrador de todos os APKs e da malinha CORRIDASJASTORE, admin unico niltonribeirodasilva2026@outlook.com (Gmail nao e admin), painel admin identificado CORRIDASJASTORE, entrada admin e-mail+senha+codigo WhatsApp normal. Mesmo pacote/chave, instala por cima, tempo indeterminado."
+  "notas": "PONTOJÁ vc13/2.0: previsao do tempo so do Brasil corrigida - aba fixada Natal/RN com clima atualizado, data e hora de Brasilia, demais estados passando em rotacao (todas as capitais), seletor de estado, minha localizacao com permissao (fora do Brasil ou sem permissao mostra Natal/RN), botao Atualizar. Mesmo pacote/chave do vc12, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Tempo indeterminado."
 }
