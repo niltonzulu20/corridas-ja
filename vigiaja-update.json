@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 19,
-  "versionName": "1.14",
+  "versionCode": 20,
+  "versionName": "1.15",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
-  "tamanho": 295601,
-  "size": 295601,
-  "sha256": "584a1d9d48f8ddd303941c5f6b60d0ecad06a7d40b0950b60add463289707b8b",
+  "tamanho": 303793,
+  "size": 303793,
+  "sha256": "01ec6473f446164fdcfbfa42c080316c94f9f5ba481409469b503c4d16d4b376",
   "tempoIndeterminado": true,
-  "notas": "VIGIAJÁ vc19/1.14: previsao do tempo so do Brasil corrigida - aba fixada Natal/RN com clima atualizado, data e hora de Brasilia, demais estados passando em rotacao (todas as capitais), seletor de estado, minha localizacao com permissao (fora do Brasil ou sem permissao mostra Natal/RN), botao Atualizar. Mesmo pacote/chave do vc18, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Tempo indeterminado."
+  "notas": "VIGIAJA vc20/1.15: cameras como nos prints - Dispositivos, ao vivo com foto/falar/holofote/alerta/gravar e giro PTZ, Alertas (guarda inteligente) e Gravacoes/cartao SD 24h. Aceita todos os tipos de camera (Wi-Fi interna/externa, PTZ, dome, bullet, baba, campainha, lampada, solar, chip, DVR, NVR, ONVIF, RTSP, USB/webcam e celular como camera), Wi-Fi 2,4/5 GHz, chip 2G-5G de todas as operadoras e internet via radio/Wi-Fi. Camera deste celular com permissao: foto, gravacao e deteccao de movimento reais. Mesmo pacote/chave do vc19, atualiza por cima sem reinstalar e sem sair da conta. Tempo indeterminado."
 }
