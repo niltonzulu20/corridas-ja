@@ -1,12 +1,12 @@
 {
   "app": "PONTOJÁ",
   "package": "com.nilton.pontoja",
-  "versionCode": 16,
-  "versionName": "2.3",
+  "versionCode": 23,
+  "versionName": "3.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/pontoja.apk",
-  "tamanho": 98851,
-  "size": 98851,
-  "sha256": "2caa8761c09b4223b31c13b3e4d65ef1c9bedbd856190b50f01b07a4314343b6",
+  "tamanho": 86563,
+  "size": 86563,
+  "sha256": "7941ec5cd8487b88cc339eed48b84a8f0777a156fbd95fc5e8804031ccadd958",
   "tempoIndeterminado": true,
-  "notas": "PONTOJÁ vc16/2.3: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc15, sem reinstalar. Tempo indeterminado."
+  "notas": "PONTOJÁ vc23/3.0: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc22, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
 }

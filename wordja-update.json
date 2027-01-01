@@ -1,12 +1,12 @@
 {
   "app": "WORDJÁ",
   "package": "com.nilton.wordja",
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/wordja.apk",
-  "tamanho": 82465,
-  "size": 82465,
-  "sha256": "5694bf0ff0822c0f5bd4d32ad0684c61287e0ae8b18ef056cd590bde6c395f89",
+  "tamanho": 70177,
+  "size": 70177,
+  "sha256": "1c95c89586b98272bfac1e752b1963f39e6a58699ce362a9e1da657258b15c14",
   "tempoIndeterminado": true,
-  "notas": "WORDJA vc1/1.0: documentos com formatacao Home (fonte, tamanho, negrito, italico, sublinhado, cores, marca-texto, listas, titulos), tabelas, imagens, links, desenho com caneta/marca-texto/borracha, revisao, buscar e substituir, leitura por voz, comentarios e compartilhamento WhatsApp, exportar .doc/.txt, imprimir/PDF, modelos Carta/Curriculo/Trabalho/Orcamento, cadastro, seguranca PIN/padrao/senha/digital, clima Natal/RN na lateral. Tempo indeterminado."
+  "notas": "WORDJÁ vc8/1.7: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc7, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
 }

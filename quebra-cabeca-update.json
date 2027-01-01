@@ -1,12 +1,12 @@
 {
   "app": "QUEBRA-CABEÇAJÁ",
   "package": "com.nilton.quebracabecaja",
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 20,
+  "versionName": "2.9",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/quebra-cabecaja.apk",
-  "tamanho": 90661,
-  "size": 90661,
-  "sha256": "afd61b8f579111f3f8e47e4d804aedf533632e24de619c112c52cc2f15bb1fe4",
+  "tamanho": 74277,
+  "size": 74277,
+  "sha256": "5c15eecd06abf2f1773fc3dc6f6dbd0b9992e16e7623cded44e0f8d55368e3d0",
   "tempoIndeterminado": true,
-  "notas": "QUEBRA-CABEÇAJÁ vc13/2.2: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc12, sem reinstalar. Tempo indeterminado."
+  "notas": "QUEBRA-CABEÇAJÁ vc20/2.9: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc19, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
 }

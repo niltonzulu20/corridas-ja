@@ -1,12 +1,12 @@
 {
   "app": "SISTEMAJÁ",
   "package": "com.nilton.sistemaja",
-  "versionCode": 20,
-  "versionName": "2.3",
+  "versionCode": 27,
+  "versionName": "3.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/sistemaja.apk",
-  "tamanho": 102949,
-  "size": 102949,
-  "sha256": "37231ed98af928a25ad0d78d01f948b9e1477fc42960f6e43e67f0cd2e8de8ea",
-  "notas": "SISTEMAJÁ vc20/2.3: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc19, sem reinstalar. Tempo indeterminado.",
+  "tamanho": 86565,
+  "size": 86565,
+  "sha256": "b1b12f6a74ec927cc41f3afa800cffa7578c0a2fc1c27bf632fee4864c0a403c",
+  "notas": "SISTEMAJÁ vc27/3.0: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc26, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado.",
   "tempoIndeterminado": true
 }

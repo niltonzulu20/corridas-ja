@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 24,
-  "versionName": "1.19",
+  "versionCode": 31,
+  "versionName": "1.26",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
-  "tamanho": 332465,
-  "size": 332465,
-  "sha256": "e21bcd009a94523660b859b6c11db074d2e35116024b5d344feb816132473dd3",
+  "tamanho": 316081,
+  "size": 316081,
+  "sha256": "c5c4cee48bf25af3996be0f8af39ee0b6f5e91bd6c597f6daf6e4cf63cb30768",
   "tempoIndeterminado": true,
-  "notas": "VIGIAJÁ vc24/1.19: Termos com monitoramento 24 horas e banimento sem aviso por erro/pirataria; modulo de seguranca e codigo do WhatsApp com cartao da foto do contato oficial do administrador para conferir antes de enviar o codigo, admin pode colocar a foto real dele. Conta, login e sessao preservados ao atualizar por cima. Mesmo pacote/chave do vc23, sem reinstalar. Tempo indeterminado."
+  "notas": "VIGIAJÁ vc31/1.26: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc30, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
 }
