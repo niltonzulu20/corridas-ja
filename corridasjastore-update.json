@@ -1,12 +1,12 @@
 {
   "app": "CORRIDASJASTORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
-  "tamanho": 53797,
-  "size": 53797,
-  "sha256": "3c6d66d2634a13c46a20eca5fb4b8387bd9ea68520ef6f95f1fe2d1b6f1cdb2d",
+  "tamanho": 82536,
+  "size": 82536,
+  "sha256": "832cfdaf2cb805092405d7e11c8b4d4c82664dacd9c7b44cb06967ebb437dbeb",
   "tempoIndeterminado": true,
-  "notas": "CORRIDASJASTORE vc3/1.2: correcao do crash 'parou' - autoridade do provedor e manifesto do atualizador nativo corrigidos para a propria CORRIDASJASTORE. Malinha separada 25 aplicativos, admin unico niltonribeirodasilva2026@outlook.com. Tempo indeterminado."
+  "notas": "CORRIDASJASTORE vc5/1.4: lojinha completa 27 titulos 1 de cada, adicionados CORRIDASJASTORE e ADMIN CORRIDAS JA que faltavam, com Atualizar e descricao. Admin unico niltonribeirodasilva2026@outlook.com. Mesmo pacote/chave, instala por cima, tempo indeterminado."
 }
