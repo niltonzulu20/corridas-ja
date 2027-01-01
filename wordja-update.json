@@ -1,0 +1,12 @@
+{
+  "app": "WORDJÁ",
+  "package": "com.nilton.wordja",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/wordja.apk",
+  "tamanho": 82465,
+  "size": 82465,
+  "sha256": "5694bf0ff0822c0f5bd4d32ad0684c61287e0ae8b18ef056cd590bde6c395f89",
+  "tempoIndeterminado": true,
+  "notas": "WORDJA vc1/1.0: documentos com formatacao Home (fonte, tamanho, negrito, italico, sublinhado, cores, marca-texto, listas, titulos), tabelas, imagens, links, desenho com caneta/marca-texto/borracha, revisao, buscar e substituir, leitura por voz, comentarios e compartilhamento WhatsApp, exportar .doc/.txt, imprimir/PDF, modelos Carta/Curriculo/Trabalho/Orcamento, cadastro, seguranca PIN/padrao/senha/digital, clima Natal/RN na lateral. Tempo indeterminado."
+}

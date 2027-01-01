@@ -1,0 +1,12 @@
+{
+  "app": "EXCELJÁ",
+  "package": "com.nilton.excelja",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/excelja.apk",
+  "tamanho": 86563,
+  "size": 86563,
+  "sha256": "bb047c365a45bb51bdb7d6b70209b410eb25d2bccc218849011e7ae1ef3d9f2c",
+  "tempoIndeterminado": true,
+  "notas": "EXCELJA vc1/1.0: planilhas com grade editavel, formulas SOMA/MEDIA/MAX/MIN, graficos de barras/rosca/pizza, ordenar e filtrar, desenho com caneta, comentarios e compartilhamento CSV/WhatsApp, abas, cadastro, seguranca PIN/padrao/senha/digital, clima Natal/RN na lateral. Tempo indeterminado."
+}

@@ -1,12 +1,12 @@
 {
   "app": "ADMIN STORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 23,
+  "versionName": "3.2",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
-  "tamanho": 401957,
-  "size": 401957,
-  "sha256": "9239217f4d92e6eaa8995f454ecea8cc6b89419f2796a241c18b9fcb936404f4",
+  "tamanho": 426533,
+  "size": 426533,
+  "sha256": "0956cc816c736f8731319ef9e722b73d34e79266e2a2d05c25b852a97dcfc591",
   "tempoIndeterminado": true,
-  "notas": "ADMIN STORE vc16/2.5: modulo de seguranca com alternativas separadas e individuais - WhatsApp normal, senha, PIN e digital, cada uma com seu botao Entrar de imediato, sem misturar. Mesmo pacote/chave do vc15, atualiza por cima pelo proprio app sem reinstalar e sem sair da conta. Tempo indeterminado."
+  "notas": "ADMIN STORE vc23/3.2: entrou o WORDJA, 30o titulo da malinha (30 aplicativos, 1 de cada), com Atualizar e descricao. Mesmo pacote/chave do vc22, conta e sessao preservadas ao atualizar por cima. Tempo indeterminado."
 }
