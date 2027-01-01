@@ -1,12 +1,12 @@
 {
   "app": "FUTEBOLJÁ",
   "package": "com.nilton.futebolja",
-  "versionCode": 33,
-  "versionName": "1.32",
+  "versionCode": 34,
+  "versionName": "1.33",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/futebolja.apk",
   "tamanho": 115237,
   "size": 115237,
-  "sha256": "84b32745f667b9874b000793c5f00df4136eab93460668d2a069840758964713",
+  "sha256": "76008792ae5d88be5d4f639a24c80d0a8000557b4e467c1074d000997a6c062b",
   "tempoIndeterminado": true,
-  "notas": "FUTEBOLJÁ vc33/1.32: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc32, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
+  "notas": "FUTEBOLJÁ vc34/1.33: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc33, mesmo pacote/chave. Tempo indeterminado."
 }

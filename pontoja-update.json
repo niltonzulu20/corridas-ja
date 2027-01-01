@@ -1,12 +1,12 @@
 {
   "app": "PONTOJÁ",
   "package": "com.nilton.pontoja",
-  "versionCode": 23,
-  "versionName": "3.0",
+  "versionCode": 24,
+  "versionName": "3.1",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/pontoja.apk",
   "tamanho": 86563,
   "size": 86563,
-  "sha256": "7941ec5cd8487b88cc339eed48b84a8f0777a156fbd95fc5e8804031ccadd958",
+  "sha256": "2646ef6bd6e7df9a003ea139dac0015ac614395210e07b4d7e615178a0536cf7",
   "tempoIndeterminado": true,
-  "notas": "PONTOJÁ vc23/3.0: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc22, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
+  "notas": "PONTOJÁ vc24/3.1: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc23, mesmo pacote/chave. Tempo indeterminado."
 }

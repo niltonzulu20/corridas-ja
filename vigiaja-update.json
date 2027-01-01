@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 31,
-  "versionName": "1.26",
+  "versionCode": 32,
+  "versionName": "1.27",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
   "tamanho": 316081,
   "size": 316081,
-  "sha256": "c5c4cee48bf25af3996be0f8af39ee0b6f5e91bd6c597f6daf6e4cf63cb30768",
+  "sha256": "fd0fe6ee22efd4f875996ab41180e38721997f61f25afc6ef12c0bb02456a46b",
   "tempoIndeterminado": true,
-  "notas": "VIGIAJÁ vc31/1.26: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc30, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado."
+  "notas": "VIGIAJÁ vc32/1.27: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc31, mesmo pacote/chave. Tempo indeterminado."
 }

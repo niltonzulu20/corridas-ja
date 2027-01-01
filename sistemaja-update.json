@@ -1,12 +1,12 @@
 {
   "app": "SISTEMAJÁ",
   "package": "com.nilton.sistemaja",
-  "versionCode": 27,
-  "versionName": "3.0",
+  "versionCode": 28,
+  "versionName": "3.1",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/sistemaja.apk",
   "tamanho": 86565,
   "size": 86565,
-  "sha256": "b1b12f6a74ec927cc41f3afa800cffa7578c0a2fc1c27bf632fee4864c0a403c",
-  "notas": "SISTEMAJÁ vc27/3.0: removidos o cartão/contato oficial do administrador, a foto do admin e a exibição da conta/e-mail do administrador para o cliente. Digital pede só o dedo já registrado no telefone (sem foto/selfie/rosto), sem botão desativar digital. Atualiza por cima do vc26, mesmo pacote/chave, conta/login/sessão preservados. Tempo indeterminado.",
+  "sha256": "09077bfbe08880710f856e54aeb25aed3d049e95a488f9b162c520154bd050fd",
+  "notas": "SISTEMAJÁ vc28/3.1: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc27, mesmo pacote/chave. Tempo indeterminado.",
   "tempoIndeterminado": true
 }
