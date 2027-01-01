@@ -1,11 +1,11 @@
 {
   "app": "MENSAGENSJÁ",
   "package": "com.nilton.carrierservice",
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/mensagensja.apk",
-  "tamanho": 57891,
-  "size": 57891,
-  "sha256": "b1637f69eaede95592e4954967bd64e9483cc15ee0905abf95d2f2a835b35ab7",
-  "notes": "31/12/2026 correção instalação: MENSAGENSJÁ vc8 (1.7), mesmo pacote e mesma chave de assinatura de todas as versões desde a vc1, instala por cima; se o aparelho recusar por versão antiga de outra origem instalada, desinstalar só o MENSAGENSJÁ antigo uma vez e instalar este. Tempo indeterminado, APK não vence."
+  "tamanho": 66083,
+  "size": 66083,
+  "sha256": "78e6c1a393d3baa054d2ffb51305196f5fac956c9fb63780265d32caf79aad9b",
+  "notes": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 auditoria icones clicaveis: icone/botao que nao respondia corrigido (resposta visivel ao toque), versao interna alinhada. Mesmo pacote e mesma chave: instala por cima sem apagar dados/sessao. Tempo indeterminado: nao vence nunca. 31/12/2026 correção instalação: MENSAGENSJÁ vc8 (1.7), mesmo pacote e mesma chave de assinatura de todas as versões desde a vc1, instala por cima; se o aparelho recusar por versão antiga de outra origem instalada, desinstalar só o MENSAGENSJÁ antigo uma vez e instalar este. Tempo indeterminado, APK não vence."
 }
