@@ -1,13 +1,13 @@
 {
   "app": "LEITORJÁ",
   "package": "com.tvonline.rn.gesto",
-  "versionCode": 107,
-  "versionName": "4.68",
+  "versionCode": 108,
+  "versionName": "4.69",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/leitorja.apk",
   "tamanho": 287331,
   "size": 287331,
-  "sha256": "781ae48b3fc5b07855641d8f3f7e330b828262df7bcbff4505e0efcc96498bc0",
+  "sha256": "6ba79e8024e7fe5216efac7d05628d3b87129dd7cf93c1ceb6b15a716f422f4e",
   "notes": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 login/cadastro: LEITORJÁ vc86 (4.47): entrada com e-mail/usuário, senha mostrar/ocultar, Entrar, Cadastre-se completo, Esqueci senha/PIN pelo WhatsApp normal (não o Business), admin entra, logado direto sem expulsar, Sair no = Mais volta para a entrada, cadastro neste aparelho e senha nunca enviada, Pix corridasjastore@gmail.com; mesma chave de assinatura e pacote, instala por cima sem desinstalar, sessão e dados preservados. Tempo indeterminado, APK não vence. 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: admin entra e-mail+senha e depois codigo de 6 digitos no WhatsApp normal/original (nao Business para admin), codigo aceito; tres modos senha alfanumerica PIN digital + codigo WhatsApp; cliente normal/Business preservado. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: administrador de todos os APKs e da malinha CORRIDASJASTORE, admin unico niltonribeirodasilva2026@outlook.com (Gmail nao e admin), painel admin identificado CORRIDASJASTORE, entrada admin e-mail+senha+codigo WhatsApp normal. Mesmo pacote/chave, instala por cima, tempo indeterminado.",
   "tempoIndeterminado": true,
-  "notas": "LEITORJÁ vc107/4.68: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc106, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "LEITORJÁ vc108/4.69: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc107, mesmo pacote/chave. Tempo indeterminado."
 }

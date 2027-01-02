@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 32,
-  "versionName": "1.27",
+  "versionCode": 33,
+  "versionName": "1.28",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
-  "tamanho": 316081,
-  "size": 316081,
-  "sha256": "fd0fe6ee22efd4f875996ab41180e38721997f61f25afc6ef12c0bb02456a46b",
+  "tamanho": 320177,
+  "size": 320177,
+  "sha256": "98cccda84aeb972d6abd3b1820b04cbcce092fc753d224ec6935029de8ae526e",
   "tempoIndeterminado": true,
-  "notas": "VIGIAJÁ vc32/1.27: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc31, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "VIGIAJÁ vc33/1.28: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc32, mesmo pacote/chave. Tempo indeterminado."
 }

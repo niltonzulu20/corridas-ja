@@ -1,12 +1,12 @@
 {
   "app": "TVJÁ",
   "package": "com.nilton.tvja",
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.1",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/tvja.apk",
   "tamanho": 61981,
   "size": 61981,
-  "sha256": "8e783199104b91b0a40d864f1aad0689c9a8a8cb410f718d019a8d03d2685fd9",
+  "sha256": "da61f34196095f8b25b911fcf747b74eaa2b644dd023982b1347f180eb4d0b6f",
   "tempoIndeterminado": true,
-  "notas": "TVJA vc1/1.0: videos, musicas, shows e diversao com busca/categorias/favoritos/compartilhar, cadastro e-mail principal+foto+telefone+CPF/data de nascimento, anuncios pagos 24h liberados apos Pix confirmado e codigo do admin, Wi-Fi/Bluetooth/transmitir, Android TV com controle. Tempo indeterminado."
+  "notas": "TVJÁ vc2/1.1: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. Modulo de seguranca auto-habilitado ao abrir/cadastrar, guia criar PIN/senha/digital sem travar. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc1, mesmo pacote/chave. Tempo indeterminado."
 }

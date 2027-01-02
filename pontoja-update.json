@@ -1,12 +1,12 @@
 {
   "app": "PONTOJÁ",
   "package": "com.nilton.pontoja",
-  "versionCode": 24,
-  "versionName": "3.1",
+  "versionCode": 25,
+  "versionName": "3.2",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/pontoja.apk",
   "tamanho": 86563,
   "size": 86563,
-  "sha256": "2646ef6bd6e7df9a003ea139dac0015ac614395210e07b4d7e615178a0536cf7",
+  "sha256": "12a58f0390443c7f27e6005f295c2b2a947928d1c920f9b0c554404997c8e013",
   "tempoIndeterminado": true,
-  "notas": "PONTOJÁ vc24/3.1: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc23, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "PONTOJÁ vc25/3.2: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc24, mesmo pacote/chave. Tempo indeterminado."
 }

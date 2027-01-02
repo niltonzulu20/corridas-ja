@@ -1,12 +1,12 @@
 {
   "app": "SISTEMAJÁ",
   "package": "com.nilton.sistemaja",
-  "versionCode": 28,
-  "versionName": "3.1",
+  "versionCode": 29,
+  "versionName": "3.2",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/sistemaja.apk",
-  "tamanho": 86565,
-  "size": 86565,
-  "sha256": "09077bfbe08880710f856e54aeb25aed3d049e95a488f9b162c520154bd050fd",
-  "notas": "SISTEMAJÁ vc28/3.1: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc27, mesmo pacote/chave. Tempo indeterminado.",
+  "tamanho": 90661,
+  "size": 90661,
+  "sha256": "e3aa1c3e942b5653cf847036f915b9196575aa7e8439c00a6f5266fba1fe15ca",
+  "notas": "SISTEMAJÁ vc29/3.2: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc28, mesmo pacote/chave. Tempo indeterminado.",
   "tempoIndeterminado": true
 }
