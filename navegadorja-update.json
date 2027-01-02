@@ -1,12 +1,12 @@
 {
   "app": "NAVEGADORJÁ",
   "package": "com.nilton.navegadorja",
-  "versionCode": 28,
-  "versionName": "3.2",
+  "versionCode": 29,
+  "versionName": "3.3",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/navegadorja.apk",
-  "tamanho": 70181,
-  "size": 70181,
-  "sha256": "20122716ef88ae795573d04d0803cdddb4fa8a635a5cc243bec40e55dee82a9f",
-  "notas": "NAVEGADORJÁ vc28/3.2: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc27, mesmo pacote/chave. Tempo indeterminado.",
+  "tamanho": 74277,
+  "size": 74277,
+  "sha256": "5b1b526a1b0dbd4ee80961a318c8304305249a5a294df8eb57a0d6e407e9e205",
+  "notas": "NAVEGADORJÁ vc29/3.3: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc28, mesmo pacote/chave. Tempo indeterminado.",
   "tempoIndeterminado": true
 }

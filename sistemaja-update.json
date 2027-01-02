@@ -1,12 +1,12 @@
 {
   "app": "SISTEMAJÁ",
   "package": "com.nilton.sistemaja",
-  "versionCode": 29,
-  "versionName": "3.2",
+  "versionCode": 30,
+  "versionName": "3.3",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/sistemaja.apk",
   "tamanho": 90661,
   "size": 90661,
-  "sha256": "e3aa1c3e942b5653cf847036f915b9196575aa7e8439c00a6f5266fba1fe15ca",
-  "notas": "SISTEMAJÁ vc29/3.2: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc28, mesmo pacote/chave. Tempo indeterminado.",
+  "sha256": "fdb578f82ac716dcfc83403696a486122cc304c8dcc3012c354f616ba34ae286",
+  "notas": "SISTEMAJÁ vc30/3.3: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc29, mesmo pacote/chave. Tempo indeterminado.",
   "tempoIndeterminado": true
 }

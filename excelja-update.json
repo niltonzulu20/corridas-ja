@@ -1,12 +1,12 @@
 {
   "app": "EXCELJÁ",
   "package": "com.nilton.excelja",
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/excelja.apk",
   "tamanho": 70179,
   "size": 70179,
-  "sha256": "0f994821a26cd052aa890ed5f18404dc06e0c7bc2f656eb29584c9241a14c5e5",
+  "sha256": "97133e741adb13cb8d91b9525a76dac2ba76d478ac8b155e9d176885efb18cf3",
   "tempoIndeterminado": true,
-  "notas": "EXCELJÁ vc11/2.0: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc10, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "EXCELJÁ vc12/2.1: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc11, mesmo pacote/chave. Tempo indeterminado."
 }

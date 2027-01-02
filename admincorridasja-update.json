@@ -1,12 +1,12 @@
 {
   "app": "ADMIN CORRIDAS JÁ",
   "package": "com.nilton.admincorridasja",
-  "versionCode": 32,
-  "versionName": "4.1",
+  "versionCode": 33,
+  "versionName": "4.2",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/admin-corridasja.apk",
   "tamanho": 123429,
   "size": 123429,
-  "sha256": "1d0d32049cbb071e074219d11c6f79480cca9dc5b0416fdc5e0d3a65b023211a",
+  "sha256": "820078563658c8785507afe96dad82ee01d6beb283ffe40fb61076117defa615",
   "tempoIndeterminado": true,
-  "notas": "ADMIN CORRIDAS JÁ vc32/4.1: Cartoes 31/31 atualizados sem duplicar. Acesso do dono, grupo/swipe direita salva esquerda exclui, icones, conta/sessao e PIN/digital preservados. Atualiza por cima do vc31, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "ADMIN CORRIDAS JÁ vc33/4.2: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc32, mesmo pacote/chave. Tempo indeterminado."
 }

@@ -1,12 +1,12 @@
 {
   "app": "VIGIAJÁ",
   "package": "com.nilton.vigiaja",
-  "versionCode": 33,
-  "versionName": "1.28",
+  "versionCode": 34,
+  "versionName": "1.29",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/vigiaja.apk",
   "tamanho": 320177,
   "size": 320177,
-  "sha256": "98cccda84aeb972d6abd3b1820b04cbcce092fc753d224ec6935029de8ae526e",
+  "sha256": "65ac483d640f08bb7672af2027a06e1480f139c4493eb3a4fb741935bcec332e",
   "tempoIndeterminado": true,
-  "notas": "VIGIAJÁ vc33/1.28: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc32, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "VIGIAJÁ vc34/1.29: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita. Principal so cameras: removida lista da malinha e Corrigir outros aplicativos. Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc33, mesmo pacote/chave. Tempo indeterminado."
 }

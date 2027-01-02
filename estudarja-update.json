@@ -1,12 +1,12 @@
 {
   "app": "ESTUDARJÁ",
   "package": "com.nilton.estudarja",
-  "versionCode": 21,
-  "versionName": "3.0",
+  "versionCode": 22,
+  "versionName": "3.1",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/estudarja.apk",
   "tamanho": 98853,
   "size": 98853,
-  "sha256": "7e0c8a0e24c8ea9d26ee7800fcecf6ad7521ad8b33816cd77779efc2012627ca",
+  "sha256": "35c7d28a055dac3ef1b71ac4cc1fa1b66fd84c84ec0a88db13c8afdf129ccffe",
   "tempoIndeterminado": true,
-  "notas": "ESTUDARJÁ vc21/3.0: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc20, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "ESTUDARJÁ vc22/3.1: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc21, mesmo pacote/chave. Tempo indeterminado."
 }

@@ -1,12 +1,12 @@
 {
   "app": "ADMIN STORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 38,
-  "versionName": "4.7",
+  "versionCode": 39,
+  "versionName": "4.8",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
   "tamanho": 414245,
   "size": 414245,
-  "sha256": "66e3859ff07e2d87b5f2c4f5c29b82d0da9e2861a30cead929abb4df12a465a0",
+  "sha256": "18fc360a5e90a4a902e82461346e3c74480cf2e855aadee8cda2f9f8fc61acf1",
   "tempoIndeterminado": true,
-  "notas": "ADMIN STORE vc38/4.7: Cartoes 31/31 atualizados sem duplicar. Acesso do dono, grupo/swipe direita salva esquerda exclui, icones, conta/sessao e PIN/digital preservados. Atualiza por cima do vc37, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "ADMIN STORE vc39/4.8: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc38, mesmo pacote/chave. Tempo indeterminado."
 }

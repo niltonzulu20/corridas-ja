@@ -1,13 +1,13 @@
 {
   "app": "BANCOJÁ",
   "package": "com.nilton.nilbank",
-  "versionCode": 45,
-  "versionName": "1.44",
+  "versionCode": 46,
+  "versionName": "1.45",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/bancoja.apk",
   "tamanho": 115235,
   "size": 115235,
-  "sha256": "7fd56b7c5a6abffac7de43b65e52625c3270c0028a9f14f07d67284f63fa8cc0",
+  "sha256": "3e9f1514ea789cc0aa319c03cd4875ff99bbedea08b7d8b598a1ff4579a58b44",
   "notes": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 conferencia qualidade loja: admin geral unico, versao interna alinhada sem loop. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Tempo indeterminado, APK nao vence. 31/12/2026 login/cadastro: entrada visivel e clicavel com e-mail/usuario, senha mostrar/ocultar, Entrar, Cadastre-se completo (nome, e-mail, WhatsApp real, senha, termos) guardado neste aparelho, senha nunca enviada, Esqueci senha/PIN pelo WhatsApp normal, logado entra direto sem expulsar, Sair no = Mais volta a entrada, item Cadastre-se/Minha conta no = Mais e atualizador antes do Sair. Autenticador/Filmes com usar sem conta (visitante); Autenticador nunca pede senha Gmail/Microsoft; BANCOJÁ mantem aviso NAO E BANCO REAL e cadastro demo. Mesmo pacote e mesma chave, instala por cima sem apagar dados/sessao. Pix corridasjastore@gmail.com. Tempo indeterminado, APK nao vence. 31/12: principal limpa, textos explicativos removidos da tela principal (importante movido para Avisos/Termos no = Mais). 31/12/2026 chave Pix nova: BANCOJÁ vc20 (1.19): chave Pix trocada para corridasjastore@gmail.com em todos os lugares do aplicativo; mesma chave de assinatura, instala por cima sem desinstalar, sessao e dados preservados. Tempo indeterminado, APK nao vence. 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: admin entra e-mail+senha e depois codigo de 6 digitos no WhatsApp normal/original (nao Business para admin), codigo aceito; tres modos senha alfanumerica PIN digital + codigo WhatsApp; cliente normal/Business preservado. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: administrador de todos os APKs e da malinha CORRIDASJASTORE, admin unico niltonribeirodasilva2026@outlook.com (Gmail nao e admin), painel admin identificado CORRIDASJASTORE, entrada admin e-mail+senha+codigo WhatsApp normal. Mesmo pacote/chave, instala por cima, tempo indeterminado.",
   "tempoIndeterminado": true,
-  "notas": "BANCOJÁ vc45/1.44: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc44, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "BANCOJÁ vc46/1.45: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc45, mesmo pacote/chave. Tempo indeterminado."
 }

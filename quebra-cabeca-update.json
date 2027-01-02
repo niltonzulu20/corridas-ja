@@ -1,12 +1,12 @@
 {
   "app": "QUEBRA-CABEÇAJÁ",
   "package": "com.nilton.quebracabecaja",
-  "versionCode": 22,
-  "versionName": "3.1",
+  "versionCode": 23,
+  "versionName": "3.2",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/quebra-cabecaja.apk",
   "tamanho": 78373,
   "size": 78373,
-  "sha256": "ffb8743e0800394d81a31363305525b5035628c433a3212447bd80c13d764417",
+  "sha256": "dc2bf0b8b1ff293caf6cf47680e96db4a67ec1a4d6912486efc07994aad385a8",
   "tempoIndeterminado": true,
-  "notas": "QUEBRA-CABEÇAJÁ vc22/3.1: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc21, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "QUEBRA-CABEÇAJÁ vc23/3.2: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc22, mesmo pacote/chave. Tempo indeterminado."
 }

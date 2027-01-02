@@ -1,12 +1,12 @@
 {
   "app": "PONTOJÁ",
   "package": "com.nilton.pontoja",
-  "versionCode": 25,
-  "versionName": "3.2",
+  "versionCode": 26,
+  "versionName": "3.3",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/pontoja.apk",
   "tamanho": 86563,
   "size": 86563,
-  "sha256": "12a58f0390443c7f27e6005f295c2b2a947928d1c920f9b0c554404997c8e013",
+  "sha256": "298c414f9268bcf529b52377bb4a4409d67dabc5f96da874d934e237a8e35dbc",
   "tempoIndeterminado": true,
-  "notas": "PONTOJÁ vc25/3.2: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc24, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "PONTOJÁ vc26/3.3: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc25, mesmo pacote/chave. Tempo indeterminado."
 }

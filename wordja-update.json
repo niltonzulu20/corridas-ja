@@ -1,12 +1,12 @@
 {
   "app": "WORDJÁ",
   "package": "com.nilton.wordja",
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/wordja.apk",
   "tamanho": 70177,
   "size": 70177,
-  "sha256": "34ba978fc109549a187554953045c1bcedea249ddf0e76c70873f460a3d26b58",
+  "sha256": "f8ed371eed370b47fa869175702d04487ee25251f5b5f40c7950530354c9ab87",
   "tempoIndeterminado": true,
-  "notas": "WORDJÁ vc10/1.9: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc9, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "WORDJÁ vc11/2.0: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita.  Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc10, mesmo pacote/chave. Tempo indeterminado."
 }

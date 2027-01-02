@@ -1,12 +1,12 @@
 {
   "app": "BLOQUEIOJÁ",
   "package": "com.nilton.bloqueioja",
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/bloqueioja.apk",
-  "tamanho": 74607,
-  "size": 74607,
-  "sha256": "ecf49d508a0cb4ceb3fe45c2388ec3036bfd96eb7af405d669068627784ec9dc",
+  "tamanho": 78784,
+  "size": 78784,
+  "sha256": "6427ee4a2915b58b86208ec565e279f4e672ec9d4fbe4af2ec6584b6d2413af2",
   "tempoIndeterminado": true,
-  "notas": "BLOQUEIOJÁ vc11/2.0: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc10, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "BLOQUEIOJÁ vc12/2.1: removida mensagem de cliente vigiado 24 horas dos Termos e telas, mantido banimento sem aviso previo; relogio de Brasilia na lateral esquerda vertical discreto sem cobrir parte inferior, clima na direita. Servico nativo de acessibilidade segura aplicativo protegido e pede PIN livre, padrao, senha ou digital; permissoes com estado real ligado/desligado e passos guiados; lista sincronizada com o servico. Acesso do dono, conta/sessao, PIN livre, digital, grupo/swipe e SMS preservados. Atualiza por cima do vc11, mesmo pacote/chave. Tempo indeterminado."
 }
