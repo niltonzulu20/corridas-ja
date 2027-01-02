@@ -1,12 +1,12 @@
 {
   "app": "FUTEBOLJÁ",
   "package": "com.nilton.futebolja",
-  "versionCode": 34,
-  "versionName": "1.33",
+  "versionCode": 35,
+  "versionName": "1.34",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/futebolja.apk",
-  "tamanho": 115237,
-  "size": 115237,
-  "sha256": "76008792ae5d88be5d4f639a24c80d0a8000557b4e467c1074d000997a6c062b",
+  "tamanho": 119333,
+  "size": 119333,
+  "sha256": "d809fbde8346f7a5ab48e49952fd46858f412feecfa50094e07820b868ef1bac",
   "tempoIndeterminado": true,
-  "notas": "FUTEBOLJÁ vc34/1.33: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc33, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "FUTEBOLJÁ vc35/1.34: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc34, mesmo pacote/chave. Tempo indeterminado."
 }

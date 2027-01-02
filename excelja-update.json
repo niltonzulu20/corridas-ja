@@ -1,12 +1,12 @@
 {
   "app": "EXCELJÁ",
   "package": "com.nilton.excelja",
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/excelja.apk",
   "tamanho": 70179,
   "size": 70179,
-  "sha256": "0e7ef2d9f491581004e3b1ae1e74242299599776e6aa7930fbcd893e3d4d679e",
+  "sha256": "0f994821a26cd052aa890ed5f18404dc06e0c7bc2f656eb29584c9241a14c5e5",
   "tempoIndeterminado": true,
-  "notas": "EXCELJÁ vc10/1.9: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc9, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "EXCELJÁ vc11/2.0: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc10, mesmo pacote/chave. Tempo indeterminado."
 }

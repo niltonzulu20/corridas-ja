@@ -1,12 +1,12 @@
 {
   "app": "BLOQUEIOJÁ",
   "package": "com.nilton.bloqueioja",
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/bloqueioja.apk",
   "tamanho": 74607,
   "size": 74607,
-  "sha256": "7e98b9f60ce2893feb2550c22296cb5fc434db16aa1a54fd6cb933f68a4d6d49",
+  "sha256": "ecf49d508a0cb4ceb3fe45c2388ec3036bfd96eb7af405d669068627784ec9dc",
   "tempoIndeterminado": true,
-  "notas": "BLOQUEIOJÁ vc10/1.9: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc9, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "BLOQUEIOJÁ vc11/2.0: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc10, mesmo pacote/chave. Tempo indeterminado."
 }

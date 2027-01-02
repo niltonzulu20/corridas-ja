@@ -1,12 +1,12 @@
 {
   "app": "ESTUDARJÁ",
   "package": "com.nilton.estudarja",
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/estudarja.apk",
-  "tamanho": 94757,
-  "size": 94757,
-  "sha256": "5437a8cf783eb8434b0145db26a4837f9325f3b25629a94875f5322d1970097a",
+  "tamanho": 98853,
+  "size": 98853,
+  "sha256": "7e0c8a0e24c8ea9d26ee7800fcecf6ad7521ad8b33816cd77779efc2012627ca",
   "tempoIndeterminado": true,
-  "notas": "ESTUDARJÁ vc20/2.9: PIN sem limites no modulo de seguranca, letras, numeros, simbolos e emojis (minimo 4), teclado completo. PIN antigo so de numeros continua entrando. Digital so dedo sem selfie, sem desativar, conta/login/sessao preservados. Atualiza por cima do vc19, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "ESTUDARJÁ vc21/3.0: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc20, mesmo pacote/chave. Tempo indeterminado."
 }

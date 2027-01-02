@@ -1,12 +1,12 @@
 {
   "app": "ADMIN STORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 36,
-  "versionName": "4.5",
+  "versionCode": 37,
+  "versionName": "4.6",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
   "tamanho": 414245,
   "size": 414245,
-  "sha256": "3230ab95d5e2937d191741c2f0493cdab02360b07da4da0979344d25e3008782",
+  "sha256": "e183b9bf0d1b2e01331d9164cfbfb5eb2f26dc518f142478ddd473f0a6fd532e",
   "tempoIndeterminado": true,
-  "notas": "ADMIN STORE vc36/4.5: cartões NATAL CHATJÁ vc189, BUSINESSJÁ vc29, TELEGRAMJÁ vc71 e MENSAGENSJÁ vc405 atualizados, 31 títulos 1 de cada sem duplicar, demais intactos. Atualiza por cima do vc35, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "ADMIN STORE vc37/4.6: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc36, mesmo pacote/chave. Tempo indeterminado."
 }
