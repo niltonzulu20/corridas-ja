@@ -1,13 +1,13 @@
 {
   "app": "MENSAGENSJÁ",
   "package": "com.nilton.mensagensjasimples",
-  "versionCode": 406,
-  "versionName": "7.6",
+  "versionCode": 407,
+  "versionName": "7.7",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/mensagensja-v400.apk",
-  "tamanho": 86633,
-  "size": 86633,
-  "sha256": "15ced68736c2c451e547a881d8a3d541d55932c891469b7dbc98d7efdbd14045",
+  "tamanho": 90729,
+  "size": 90729,
+  "sha256": "f29c7d853a73dca32805881fa37954bf9c78c76967db808a00b3ebcbd7197f60",
   "notes": "31/12/2026 backup Google Drive/Microsoft OneDrive sempre no = Mais, relogio Brasilia data e hora contando sempre ativo, pagina principal limpa. Mesmo pacote/chave instala por cima. Tempo indeterminado. 31/12/2026 auditoria icones clicaveis: icone/botao que nao respondia corrigido (resposta visivel ao toque), versao interna alinhada. Mesmo pacote e mesma chave: instala por cima sem apagar dados/sessao. Tempo indeterminado: nao vence nunca. 31/12/2026 correção instalação: MENSAGENSJÁ vc8 (1.7), mesmo pacote e mesma chave de assinatura de todas as versões desde a vc1, instala por cima; se o aparelho recusar por versão antiga de outra origem instalada, desinstalar só o MENSAGENSJÁ antigo uma vez e instalar este. Tempo indeterminado, APK não vence. 31/12 noite: Esqueci senha/PIN aceita WhatsApp normal e WhatsApp Business (comercial), cliente escolhe qual abrir; codigo 6 digitos persistente por login por 10 minutos, nao regenera ao voltar/reabrir, aceita com/sem espacos, admin e cliente. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: admin entra e-mail+senha e depois codigo de 6 digitos no WhatsApp normal/original (nao Business para admin), codigo aceito; tres modos senha alfanumerica PIN digital + codigo WhatsApp; cliente normal/Business preservado. Mesmo pacote/chave, instala por cima, tempo indeterminado. 31/12 noite: administrador de todos os APKs e da malinha CORRIDASJASTORE, admin unico niltonribeirodasilva2026@outlook.com (Gmail nao e admin), painel admin identificado CORRIDASJASTORE, entrada admin e-mail+senha+codigo WhatsApp normal. Mesmo pacote/chave, instala por cima, tempo indeterminado.",
   "tempoIndeterminado": true,
-  "notas": "MENSAGENSJÁ vc406/7.6: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc405, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "MENSAGENSJÁ vc407/7.7: SMS corrigido: cada APK manda por si, intent SMS oficial pre-preenchido sem permissao sensivel, numero normalizado DDD/+55, erro claro e registro do envio. Acesso do dono, grupo/swipe direita salva esquerda exclui, icones, conta/sessao e PIN/digital preservados. Atualiza por cima do vc406, mesmo pacote/chave. Tempo indeterminado."
 }

@@ -1,12 +1,12 @@
 {
   "app": "ADMIN STORE",
   "package": "com.nilton.corridasjastore",
-  "versionCode": 37,
-  "versionName": "4.6",
+  "versionCode": 38,
+  "versionName": "4.7",
   "apkUrl": "https://github.com/niltonzulu20/corridas-ja/releases/download/atualizacao-sem-vencimento/corridasjastore.apk",
   "tamanho": 414245,
   "size": 414245,
-  "sha256": "e183b9bf0d1b2e01331d9164cfbfb5eb2f26dc518f142478ddd473f0a6fd532e",
+  "sha256": "66e3859ff07e2d87b5f2c4f5c29b82d0da9e2861a30cead929abb4df12a465a0",
   "tempoIndeterminado": true,
-  "notas": "ADMIN STORE vc37/4.6: acesso livre do dono com e-mail dele + codigo de 6 digitos no WhatsApp normal (vale 10 minutos, aceita espacos), entra como admin/dono sem senha. PIN livre, digital so dedo, conta do cliente preservada. Atualiza por cima do vc36, mesmo pacote/chave. Tempo indeterminado."
+  "notas": "ADMIN STORE vc38/4.7: Cartoes 31/31 atualizados sem duplicar. Acesso do dono, grupo/swipe direita salva esquerda exclui, icones, conta/sessao e PIN/digital preservados. Atualiza por cima do vc37, mesmo pacote/chave. Tempo indeterminado."
 }
